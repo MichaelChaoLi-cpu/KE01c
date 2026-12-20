@@ -273,10 +273,22 @@ response content
 "Data Sources and Units of Analysis" only lists data types without explaining how data were obtained or processed, so readers cannot judge the reasonableness of sources and processing. This should be improved.
 
 **Response:**
-response content
+Thank you for pointing out that the original data inventory did not explain how we obtained or processed the data. “Data Sources and Units of Analysis” now explains where the data come from and how we assign them to grid cells, while the paragraphs following Equations (2), (4), and (6) explain how we measure building spacing, handle unconnected cells, and select fire bases, respectively.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"We downloaded 100 m urban land-use grids (2021, L03-b-u) and urban planning data (2024, A55) from the National Land Numerical Information portal of Japan’s Ministry of Land, Infrastructure, Transport and Tourism (MLIT). We merged the files by layer and used EPSG:6670 for area and distance calculations."
+(Page 10, Lines 194–198)
+
+"We use each cell’s census disclosure group code to assign the group’s share of residents aged 65 or older. We count only facility points with nonmissing identifiers and coordinates that fall within each cell."
+(Page 10, Lines 204–206)
+
+"For spacing and continuity, we assign buildings by an interior point and search for the nearest other footprint without restricting the search to the same cell. We compute the mean separation and the fraction of buildings with a neighbor within 6 m."
+(Page 13, Lines 258–261)
+
+"We connect bases and demand cells to retained edges at their mapped access points, using the edge speed to convert connector distance to travel time. The 48 populated cells without an accepted connection remain in the analysis at the 30-minute unmet-service cap in both deterministic scenarios and count as disconnected in the stochastic reliability analysis."
+(Page 15, Lines 305–309)
+
+"The 2012 roster contains 94 fire-service facility records. We exclude 13 headquarters records, 12 of which share a location with a retained base. All 81 retained bases (25 fire stations and 56 branches or outposts) have accepted network connections. Their inclusion does not establish operational availability in July 2026."
+(Page 18, Lines 357–360)
 
 ## Comment 6
 
