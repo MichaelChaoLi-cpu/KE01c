@@ -1,0 +1,299 @@
+# Response to reviewers and editors of manuscript number [MANUSCRIPT ID]
+
+# Revision Summary
+
+Thanks for the editor and reviewers' careful review. We hereby resubmit a substantially revised version of our manuscript that addresses all points raised by the editor and reviewers.
+
+The main changes in the revised manuscript are:
+
+- [Revision summary item 1: describe the major manuscript-level change.]
+- [Revision summary item 2: describe the major theoretical or conceptual change.]
+- [Revision summary item 3: describe the major methodological or robustness-check change.]
+- [Revision summary item 4: describe the major results, discussion, table, or figure change.]
+- [Revision summary item 5: describe language polishing, consistency checks, or formatting changes.]
+
+The revised manuscript also addresses the editor's and reviewers' other comments, and detailed responses to each reviewer follow.
+
+Finally, we would like to express our sincere gratitude to the editor and reviewers. We hope that these changes meet your expectations, and we look forward to receiving your decision on the improved version of our manuscript.
+
+# Editor
+
+Associate Editor: The paper addresses a topic relevant to the journal’s scope. However, the reviewers raised substantial concerns regarding the methodological contribution to conditional reliability assessment, the justification and calibration of key modelling assumptions, and the lack of independent validation of the proposed framework. Particular attention should be given to the formulation of fire-base criticality, the representation of interactions among the different infrastructure systems, and the robustness and practical significance of the reported intervention benefits. The authors should also clarify the original scientific contribution beyond the integration of existing methodologies and ensure that the conclusions are adequately supported by the numerical results. A major revision is therefore necessary. The authors are expected to thoroughly address all reviewer concerns and revise the manuscript accordingly. The revised manuscript will be sent to the same referees for re-review; a detailed point-by-point response to their comments and a version of the manuscript with highlighted changes must accompany the resubmission.
+
+Read your reviewers’ comments in our peer review platform.
+Before you can submit your revision, you must respond to reviews in our peer review platform.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+# Reviewer 1
+
+## Overall Comment
+
+Using the 2026 Kumamoto earthquake as a case study, this paper assesses how road disruption affects fire-service accessibility, fire-base criticality, and the benefits of emergency interventions. Two issues require particular attention. First, the manuscript provides no independent validation of the modeled post-earthquake road conditions or fire-engine travel times. Second, the water-supply term cancels out when the loss associated with removing a fire base is calculated. This limits the model’s ability to assess interactions among the road, water-supply, and firefighting systems. I recommend major revision.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 1
+
+Equation (5) estimates the probability that a fire engine can reach a grid cell within 10 minutes under a specified road-failure mechanism, assuming that the modeled bases are available and vehicles can depart immediately. Please state these conditions when the metric first appears and explain how vehicles already committed elsewhere, simultaneous fires, and turnout time affect its operational interpretation.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 2
+
+Lines 289–295 describe road closures and speed reductions based on road class, emergency transport route designation, and overlap with secondary-hazard zones. Please specify the date or period represented by this scenario. Report separately the total length of roads with closures documented during that period and the total length for which restrictions were inferred from model rules.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 3
+
+Fire-base criticality is defined as the increase in system loss when a base is removed. Under the additive formulation in Equation (6), the water-supply term is identical before and after removal when road conditions, exposure, and other parameters are held fixed. It therefore cancels out. Consequently, even a substantial change in water availability has no effect on either the loss attributed to removing a base or the resulting ranking of bases. Please explain this property explicitly and discuss its implications for interpreting fire-base criticality.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 4
+
+Equation (3) assigns a water-supply penalty of 1 to affected areas and 0 elsewhere. Please explain how the boundaries of the affected areas were determined and quantify the overlap among the sets of high-consequence grid cells under three water-supply conditions: normal supply, partial disruption, and complete unavailability.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 5
+
+Equation (3) defines facility exposure as R(Qj), the percentile rank of the sum of facility weights in cell j. Equation (2) assigns the average rank to tied values. If many cells contain no facilities, their tied values of Qj=0 may therefore produce a positive facility-exposure score. Please clarify how the calculation handles these cells.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 6
+
+Population already enters the exposure measure through the percentile transformation in Equation (3). Equation (6) then applies the weight qj when aggregating consequences across cells. For each of the three assessment objectives, please specify whether cells receive equal weights, population weights, or another set of weights, and explain what the resulting aggregate score represents.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 7
+
+Table B1 shows that omitting the firebreak component yields a rank correlation of 0.931 across all cells, yet the Jaccard similarity between the two sets of top-decile cells is only 0.378. Resource allocation depends on which areas receive the highest priority. The high overall correlation therefore provides limited evidence that the same areas would be selected under both specifications.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 8
+
+In Table 4, each base’s share uses the sum of all individual base-removal losses in that scenario as its denominator. This sum can differ between the normal-road and post-earthquake scenarios. An increase in a base’s share is therefore insufficient to establish that the absolute loss associated with its removal has also increased.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 9
+
+Lines 364–367 treat temporary staging sites as additional response origins. If vehicles and crews are reassigned from existing bases, the analysis should account for any loss of coverage in their original service areas. If they come from external reinforcements, please specify the additional resources and the conditions under which they are available. A comparison that holds total firefighting resources fixed would help distinguish the benefit of repositioning resources from that of adding capacity.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 10
+
+With a budget of three temporary staging sites, the prioritized plan and the population-based baseline reduce total modeled consequence by 1.009% and 1.007%, respectively, a difference of only 0.002 percentage points. Under the road-length budget of five units, the respective benefits are 21.363 and 21.368, with the prioritized plan performing slightly worse. Please report absolute differences alongside relative gains and revise the statement in the abstract that prioritized actions “matched or exceeded” the baselines to reflect the full set of results.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+# Reviewer 2
+
+## Overall Comment
+
+This paper presents a conditional scenario framework for assessing post-earthquake firefighting reliability and fire-base criticality in Kumamoto Prefecture. Several issues need to be addressed.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 1
+
+The text says "the earthquake sequence beginning on 28 July 2026." Is this a hypothetical scenario, a typo, or an event that occurred after submission?
+
+**Response:**
+Thank you for raising this question. The earthquake was an actual event that occurred before our original submission to *Reliability Engineering & System Safety*. The date is correct. We have revised the Abstract and the Study Area and Event-Specific Scope section to clarify the distinction between the observed earthquake and the modeled road disruption scenarios. The revised passages read as follows:
+
+"We assess conditional service reliability and fire-base criticality in Kumamoto Prefecture, Japan, under road disruption scenarios following the 28 July 2026 Kumamoto earthquake."
+(Page 1, Lines 9–11)
+
+"The 2026 Kumamoto earthquake sequence began with a magnitude 7.1 earthquake at 16:27 Japan Standard Time on 28 July 2026 (Fukuoka District Meteorological, 2026)."
+(Page 9, Lines 177–178)
+
+## Comment 2
+
+The paper uses τ = 10 min as the main backup threshold and reports coverage at that threshold, but there is no reference to fire-service standards, response-time studies, or local practice in Kumamoto. Is 10 minutes the local target? Is it a national standard? Is it chosen for comparability with other studies?
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 3
+
+Eq. (5) defines a length-dependent closure probability qs(λd) and calibrates λd to a nominal failed-length share d = 3%. Why 3%? Is this based on the event, on a generic fragility curve, or on a sensitivity choice?
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 4
+
+The paper says spatially clustered failures are one of the three mechanisms, and that clustered failures retained only 80% of the leading bases. But how is the clustering generated? Is it a Gaussian process, a block model, a distance-decay kernel, or a fixed correlation length?
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 5
+
+The abstract says fixed road-restoration plans retained as little as 11% of their event-case benefit in the worst tested state. This is a strong statement about the fragility of static plans under road uncertainty. It deserves a dedicated subsection with the retention distribution across all sampled states, not just the minimum. Please show the full distribution and identify which plan characteristics correlate with low retention.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 6
+
+The paper does not report the number of populated 125 m cells, the number of road sections, or the number of candidate staging and water-support actions. Without these, the reviewer cannot judge the computational scale or the granularity of the results.Please add a table of data counts in the manuscript.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 7
+
+The abstract reports coverage values for Amakusa, Kamiamakusa, Minamata, and Kumamoto City wards, but the main text does not explain why these particular municipalities are highlighted.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+# Reviewer 3
+
+## Comment 1
+
+This paper proposes a conditional reliability framework for post-earthquake firefighting in Kumamoto, linking population cells to fire bases and integrating consequence weighting, road accessibility, leave-one-out base criticality, and within-class intervention evaluation. The topic fits the journal. However, the contribution to "conditional reliability assessment" is insufficient: intervention budgets are comparable only within class, absolute benefits are small, some comparisons show almost no difference, and verification and uncertainty reporting are inadequate. Revision and re-review are required.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 2
+
+The Introduction states that no new sampling algorithm is introduced and no claim of first integration is made. This is commendable, but the contribution remains unclear: the three outputs are closer to an applied framework combination than a reliability methodological advance. The authors should clarify which outputs are reliability-relevant and what they contribute to conditional reliability under road disruption.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 3
+
+The Introduction says "incomplete post-disaster information can itself be modeled," but then states that the paper does not infer hidden states and instead makes scenario assumptions explicit. These statements cancel out the "modeling incomplete information" selling point; the paper performs scenario assumption, not information inference. The authors should clarify what the "conditional planning" pathway offers that partial node-state inference methods such as Zhu et al. (2025) cannot.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 4
+
+Core concepts such as "conditional service reliability," "fire-base criticality," and "within-class baselines" should be clearly defined.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 5
+
+"Data Sources and Units of Analysis" only lists data types without explaining how data were obtained or processed, so readers cannot judge the reasonableness of sources and processing. This should be improved.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 6
+
+A framework diagram or flowchart should be added to Methods to show how the three research questions and contributions map to and are realized by the Methods.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
+
+## Comment 7
+
+Key parameters lack sources or calibration explanations: the 10-minute threshold, 3% nominal failed-length share, 1,000 replicates, equal αk weighting, and λA/λW values. How are λA/λW dimensions and ranges determined, and are they covered by sensitivity analysis? Trade-offs among the three exposure objectives (population/vulnerability/facility) and cross-objective consistency are also unaddressed. In "Intervention Priorities and Protection Gains," at budget level 3, staging is 1.009% vs 1.007% and road restoration is 0.105% vs 0.027%; the former shows almost no substantive difference, while the latter has a very small absolute gain. The statement that budget units are "comparable only within action class" limits cross-resource ranking and may cause the abstract phrase "prioritized actions matched or exceeded baselines" to be overinterpreted. Effect-size uncertainty, multiple budget levels, and baseline selection rationale should be reported.
+
+**Response:**
+response content
+
+"[Exact revised manuscript text]"
+(Page XX, Lines XX–XX)
