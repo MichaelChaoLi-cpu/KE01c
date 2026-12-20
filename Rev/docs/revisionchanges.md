@@ -1050,3 +1050,348 @@ Broader empirical validation would require observed passability, travel, water, 
      - Before: "Empirical"
      - After: "Broader empirical"
 
+## reviewer-3/comment-3
+
+### P01
+
+- Location: Introduction > Post-Earthquake Fire and Response-System Reliability, before the Zhu citation (p. 5, line 80)
+- Reason: 把缺少观测界定为研究条件，不再暗示本文对缺失信息本身建模。
+- Kila decisions: KILA-D-20261221-002
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T23:04:09Z
+- Author: Kila
+- Markup SHA-256 before: `284495fc9fffb02829fc98d8d96da8a79fefb407939d38a75f951762e6ff6c72`
+- Markup SHA-256 after: `91772191bd4b4cf28fb802efafb83ef035e583cd3c57bff33ff7f7100b77f553`
+- Revision IDs: `242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T080417452205.reviewer-3-comment-3.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Incomplete post-disaster information can itself be modeled.
+~~~~
+
+- After:
+
+~~~~text
+When post-disaster observations are incomplete, estimating the current network state and evaluating a plan under assumed network states are distinct tasks.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Incomplete"
+     - After: "When"
+  2. `replace`
+     - Before: "information"
+     - After: "observations"
+  3. `replace`
+     - Before: "can"
+     - After: "are"
+  4. `replace`
+     - Before: "itself"
+     - After: "incomplete,"
+  5. `replace`
+     - Before: "be"
+     - After: "estimating"
+  6. `replace`
+     - Before: "modeled"
+     - After: "the current network state and evaluating a plan under assumed network states are distinct tasks"
+
+### P02
+
+- Location: Same paragraph, immediately after the existing Zhu et al. (2025) field (p. 5, lines 81–86)
+- Reason: 以部分节点观测和信念传播概括 Zhu 的任务，对应本研究的三个条件性问题；保留下一句对两者互补性的说明。
+- Kila decisions: KILA-D-20261221-002
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T23:04:56Z
+- Author: Kila
+- Markup SHA-256 before: `91772191bd4b4cf28fb802efafb83ef035e583cd3c57bff33ff7f7100b77f553`
+- Markup SHA-256 after: `b817d51317c2fdbfab2675bd3684497014f951f122573fd85dbf37d8ca0eed7b`
+- Revision IDs: `254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T080531915215.reviewer-3-comment-3.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+use probabilistic graphical models and partial node-state information for rapid infrastructure assessment, with importance measures oriented to information dissemination. Our analysis does not infer hidden operational states from partial observations. It instead makes scenario assumptions explicit and asks which locations, origins, and candidate actions remain consequential under them.
+~~~~
+
+- After:
+
+~~~~text
+use a probabilistic graphical model and belief propagation to assess infrastructure states from observations of a subset of nodes. Our analysis does not infer hidden operational states from partial observations. Instead, we specify how roads may fail and ask which neighborhoods lose timely access, which fire bases are difficult to replace, and how much benefit a fixed road restoration plan retains.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " a"
+  2. `replace`
+     - Before: "models"
+     - After: "model"
+  3. `replace`
+     - Before: "partial"
+     - After: "belief"
+  4. `replace`
+     - Before: "node-state"
+     - After: "propagation"
+  5. `replace`
+     - Before: "information"
+     - After: "to"
+  6. `replace`
+     - Before: "for rapid"
+     - After: "assess"
+  7. `replace`
+     - Before: "assessment,"
+     - After: "states"
+  8. `replace`
+     - Before: "with"
+     - After: "from"
+  9. `replace`
+     - Before: "importance"
+     - After: "observations"
+  10. `replace`
+     - Before: "measures"
+     - After: "of"
+  11. `replace`
+     - Before: "oriented"
+     - After: "a"
+  12. `replace`
+     - Before: "to"
+     - After: "subset"
+  13. `replace`
+     - Before: "information"
+     - After: "of"
+  14. `replace`
+     - Before: "dissemination"
+     - After: "nodes"
+  15. `replace`
+     - Before: "It"
+     - After: "Instead,"
+  16. `replace`
+     - Before: "instead"
+     - After: "we"
+  17. `replace`
+     - Before: "makes"
+     - After: "specify"
+  18. `replace`
+     - Before: "scenario"
+     - After: "how"
+  19. `replace`
+     - Before: "assumptions"
+     - After: "roads"
+  20. `replace`
+     - Before: "explicit"
+     - After: "may fail"
+  21. `replace`
+     - Before: "asks"
+     - After: "ask"
+  22. `replace`
+     - Before: "locations"
+     - After: "neighborhoods lose timely access"
+  23. `replace`
+     - Before: "origins"
+     - After: "which fire bases are difficult to replace"
+  24. `replace`
+     - Before: "candidate"
+     - After: "how"
+  25. `replace`
+     - Before: "actions"
+     - After: "much"
+  26. `replace`
+     - Before: "remain"
+     - After: "benefit"
+  27. `replace`
+     - Before: "consequential"
+     - After: "a"
+  28. `replace`
+     - Before: "under"
+     - After: "fixed"
+  29. `replace`
+     - Before: "them"
+     - After: "road restoration plan retains"
+
+### P03
+
+- Location: Discussion > Comparison with Contemporary Reliability and Decision Methods, fixed road bundle (p. 28, lines 590–592)
+- Reason: 说明状态估计本身没有给出的决策量：同一方案逐情景的有无干预差及相对参照情景的保留份额。不声称推断方法不能接入干预分析。
+- Kila decisions: KILA-D-20261221-002
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T23:06:06Z
+- Author: Kila
+- Markup SHA-256 before: `b817d51317c2fdbfab2675bd3684497014f951f122573fd85dbf37d8ca0eed7b`
+- Markup SHA-256 after: `e11fc125ac50b2239e6e48c2382a1e4ddfa60109c506cde9687443e2d602a533`
+- Revision IDs: `311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T080618233477.reviewer-3-comment-3.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Testing a fixed road bundle in additional states, rather than choosing a new bundle in each state, exposes transfer vulnerability.
+~~~~
+
+- After:
+
+~~~~text
+A network state estimate alone does not tell a planner how much benefit the same road restoration plan retains if other roads fail. We hold the selected sections fixed and compare modeled consequence with and without restoration in each simulated state. We express the resulting reduction as a share of the gain from the same plan under the event-specific road scenario.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Testing"
+     - After: "A network state estimate alone does not tell"
+  2. `replace`
+     - Before: "fixed"
+     - After: "planner how much benefit the same"
+  3. `replace`
+     - Before: "bundle"
+     - After: "restoration"
+  4. `replace`
+     - Before: "in"
+     - After: "plan"
+  5. `replace`
+     - Before: "additional"
+     - After: "retains"
+  6. `replace`
+     - Before: "states,"
+     - After: "if"
+  7. `replace`
+     - Before: "rather"
+     - After: "other"
+  8. `replace`
+     - Before: "than"
+     - After: "roads"
+  9. `replace`
+     - Before: "choosing"
+     - After: "fail."
+  10. `replace`
+     - Before: "a"
+     - After: "We"
+  11. `replace`
+     - Before: "new"
+     - After: "hold"
+  12. `replace`
+     - Before: "bundle"
+     - After: "the selected sections fixed and compare modeled consequence with and without restoration"
+  13. `insert`
+     - Before: ""
+     - After: "simulated "
+  14. `replace`
+     - Before: ","
+     - After: "."
+  15. `replace`
+     - Before: "exposes"
+     - After: "We"
+  16. `replace`
+     - Before: "transfer"
+     - After: "express"
+  17. `replace`
+     - Before: "vulnerability"
+     - After: "the resulting reduction as a share of the gain from the same plan under the event-specific road scenario"
+
+### P04
+
+- Location: Discussion > Interpretation Boundaries and Transferability, final sentence (p. 31, lines 661–663)
+- Reason: 明确模拟状态不是观测更新后的后验估计，保留上一句中观测与设定情景的区分。
+- Kila decisions: KILA-D-20261221-002
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T23:06:55Z
+- Author: Kila
+- Markup SHA-256 before: `e11fc125ac50b2239e6e48c2382a1e4ddfa60109c506cde9687443e2d602a533`
+- Markup SHA-256 after: `c7496c452c036a43cf3dbd1a0d3f9ba76bb7f9437f8e8c32a48eb9976218a8e9`
+- Revision IDs: `344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T080709696870.reviewer-3-comment-3.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+It permits analysis to begin under incomplete information while making later replacement of assumptions with verified local evidence straightforward.
+~~~~
+
+- After:
+
+~~~~text
+Planners can use these comparisons before field reports establish which roads are passable. The simulated states do not represent posterior estimates of road conditions given those reports.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "It"
+     - After: "Planners"
+  2. `replace`
+     - Before: "permits"
+     - After: "can"
+  3. `replace`
+     - Before: "analysis"
+     - After: "use"
+  4. `replace`
+     - Before: "to"
+     - After: "these"
+  5. `replace`
+     - Before: "begin"
+     - After: "comparisons"
+  6. `replace`
+     - Before: "under"
+     - After: "before"
+  7. `replace`
+     - Before: "incomplete"
+     - After: "field"
+  8. `replace`
+     - Before: "information"
+     - After: "reports"
+  9. `replace`
+     - Before: "while"
+     - After: "establish"
+  10. `replace`
+     - Before: "making"
+     - After: "which"
+  11. `replace`
+     - Before: "later"
+     - After: "roads"
+  12. `replace`
+     - Before: "replacement"
+     - After: "are passable. The simulated states do not represent posterior estimates"
+  13. `replace`
+     - Before: "assumptions"
+     - After: "road"
+  14. `replace`
+     - Before: "with"
+     - After: "conditions"
+  15. `replace`
+     - Before: "verified"
+     - After: "given"
+  16. `replace`
+     - Before: "local"
+     - After: "those"
+  17. `replace`
+     - Before: "evidence straightforward"
+     - After: "reports"
+

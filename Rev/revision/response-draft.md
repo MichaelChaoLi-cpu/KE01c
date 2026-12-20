@@ -265,10 +265,19 @@ response content
 The Introduction says "incomplete post-disaster information can itself be modeled," but then states that the paper does not infer hidden states and instead makes scenario assumptions explicit. These statements cancel out the "modeling incomplete information" selling point; the paper performs scenario assumption, not information inference. The authors should clarify what the "conditional planning" pathway offers that partial node-state inference methods such as Zhu et al. (2025) cannot.
 
 **Response:**
-response content
+Thank you for pointing out that our original wording conflated state inference with scenario analysis. We now distinguish the question addressed by Zhu et al. (2025), which is what partial observations tell us about the current network state, from our planning question: how much of a fixed restoration plan’s benefit remains if other roads fail? A network state estimate can inform that comparison, but it does not by itself quantify the benefit of restoration. We compare outcomes with and without the same intervention in each simulated state and express the reduction relative to the plan’s benefit in the event-specific road scenario. We clarify that these scenarios are assumptions, not posterior estimates, and that the two approaches are complementary.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"When post-disaster observations are incomplete, estimating the current network state and evaluating a plan under assumed network states are distinct tasks."
+(Page 5, Lines 80–81)
+
+"Zhu et al. (2025) use a probabilistic graphical model and belief propagation to assess infrastructure states from observations of a subset of nodes. Our analysis does not infer hidden operational states from partial observations. Instead, we specify how roads may fail and ask which neighborhoods lose timely access, which fire bases are difficult to replace, and how much benefit a fixed road restoration plan retains. This is a conditional planning task that complements state assessment rather than replacing it."
+(Page 5, Lines 81–87)
+
+"A network state estimate alone does not tell a planner how much benefit the same road restoration plan retains if other roads fail. We hold the selected sections fixed and compare modeled consequence with and without restoration in each simulated state. We express the resulting reduction as a share of the gain from the same plan under the event-specific road scenario."
+(Page 28, Lines 591–595)
+
+"Planners can use these comparisons before field reports establish which roads are passable. The simulated states do not represent posterior estimates of road conditions given those reports."
+(Page 31, Lines 665–667)
 
 ## Comment 4
 
