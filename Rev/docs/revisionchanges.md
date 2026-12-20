@@ -840,3 +840,213 @@ R0 normal roads; RE warning-zone edge exclusions; RF stochastic section failures
      - Before: "states"
      - After: "failures"
 
+## reviewer-1/overall-comment
+
+### P01
+
+- Location: Fire-Service Accessibility and Road-Section Reliability, end of the paragraph following Eq. (4)
+- Reason: Specify the geometric denominator, matching tolerances and treatment of overlapping candidates.
+- Kila decisions: KILA-D-20261220-008, KILA-D-20261220-009
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T13:29:04Z
+- Author: Kila
+- Markup SHA-256 before: `b5bc835299cac231a7e04a9b6d0f94ec9bca7087a448117e71215b2ee5c26283`
+- Markup SHA-256 after: `52d1d7179b5659183cac38273064bb770b5b13a2bbc2cc5523c08726b6725c9a`
+- Revision IDs: `235`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T222940863442.reviewer-1-overall-comment.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+It does not claim that physical damage is continuous along every meter of the removed section.
+~~~~
+
+- After:
+
+~~~~text
+It does not claim that physical damage is continuous along every meter of the removed section. For an independent spatial check, we measure all ten closure lines from the 2 August map in a common projection (JGD2011, Japan Plane Rectangular CS II). We match portions of each line to baseline road segments of the same class where a perpendicular of at most 20 m reaches the segment and the local headings differ by at most 30° after allowing for opposite travel directions. We count each portion once and distinguish matches to excluded edges only, retained edges only, both, or neither. We repeat the comparison at 10 and 30 m.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " For an independent spatial check, we measure all ten closure lines from the 2 August map in a common projection (JGD2011, Japan Plane Rectangular CS II). We match portions of each line to baseline road segments of the same class where a perpendicular of at most 20 m reaches the segment and the local headings differ by at most 30° after allowing for opposite travel directions. We count each portion once and distinguish matches to excluded edges only, retained edges only, both, or neither. We repeat the comparison at 10 and 30 m."
+
+### P02
+
+- Location: Post-Earthquake Fire-Service Accessibility and Reliability, opening sentence
+- Reason: Report the discrepancy as well as correspondence, without implying that retained roads were open.
+- Kila decisions: KILA-D-20261220-008, KILA-D-20261220-009
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T13:31:20Z
+- Author: Kila
+- Markup SHA-256 before: `52d1d7179b5659183cac38273064bb770b5b13a2bbc2cc5523c08726b6725c9a`
+- Markup SHA-256 after: `dde3f9371353dbf35f11b0d5086ca69652ed78c5b32686013738b92142902d3c`
+- Revision IDs: `236, 237, 238, 239`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T223147109370.reviewer-1-overall-comment.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Event-specific road disruption produced a spatially uneven combination of additional delay, backup loss, and unreliable timely arrival.
+~~~~
+
+- After:
+
+~~~~text
+Of the 27.11 km traced on the closure map, 9.18 km (33.9%) aligned only with roads excluded by the warning-zone rule and 17.35 km (64.0%) only with roads the model retained. A further 0.48 km aligned with both groups and 0.10 km with neither. The share aligned only with excluded roads was 34.0% at 10 m and 32.9% at 30 m. The modeled disruption produced a spatially uneven combination of additional delay, backup loss, and unreliable timely arrival.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Event-specific"
+     - After: "Of"
+  2. `replace`
+     - Before: "road"
+     - After: "the 27.11 km traced on the closure map, 9.18 km (33.9%) aligned only with roads excluded by the warning-zone rule and 17.35 km (64.0%) only with roads the model retained. A further 0.48 km aligned with both groups and 0.10 km with neither. The share aligned only with excluded roads was 34.0% at 10 m and 32.9% at 30 m. The modeled"
+
+### P03
+
+- Location: Interpretation Boundaries and Transferability, first paragraph after the opening sentence
+- Reason: The spatial comparison addresses known closures only; no network accuracy or observed travel times are available. Retain the original final period of insertion 210 unchanged; the complete approved sentences end with that period.
+- Kila decisions: KILA-D-20261220-008, KILA-D-20261220-009
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/comment-2#P04
+- Timestamp: 2026-12-20T13:37:16Z
+- Author: Kila
+- Markup SHA-256 before: `dde3f9371353dbf35f11b0d5086ca69652ed78c5b32686013738b92142902d3c`
+- Markup SHA-256 after: `9dfb8d5fd90294e1e2899d6df7e65c357916967f5a283d932c10df56b7beed09`
+- Revision IDs: `210`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T223738129290.reviewer-1-overall-comment.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The closure records do not establish a prefecture-wide total, and we have not matched the documented closures to individual model edges. The two sets of roads may overlap. Their lengths cannot be added, and the snapshot alone does not validate the modeled exclusions
+~~~~
+
+- After:
+
+~~~~text
+The closure records do not establish a prefecture-wide total. Most of the mapped closure length aligned only with roads the model retained, so the warning-zone scenario should not be used to reconstruct actual closures. Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: ". Most of the mapped closure length aligned only with roads the model retained"
+  2. `replace`
+     - Before: "and"
+     - After: "so"
+  3. `replace`
+     - Before: "we"
+     - After: "the"
+  4. `replace`
+     - Before: "have"
+     - After: "warning-zone scenario should"
+  5. `replace`
+     - Before: "matched"
+     - After: "be"
+  6. `replace`
+     - Before: "the documented closures"
+     - After: "used"
+  7. `replace`
+     - Before: "individual"
+     - After: "reconstruct"
+  8. `replace`
+     - Before: "model"
+     - After: "actual"
+  9. `replace`
+     - Before: "edges"
+     - After: "closures"
+  10. `replace`
+     - Before: "The"
+     - After: "Spatial"
+  11. `replace`
+     - Before: "two sets of roads may overlap. Their lengths"
+     - After: "alignment"
+  12. `replace`
+     - Before: "be"
+     - After: "confirm"
+  13. `replace`
+     - Before: "added"
+     - After: "road identity"
+  14. `replace`
+     - Before: "alone"
+     - After: "lacks"
+  15. `replace`
+     - Before: "does"
+     - After: "a"
+  16. `replace`
+     - Before: "not"
+     - After: "representative"
+  17. `replace`
+     - Before: "validate"
+     - After: "sample"
+  18. `replace`
+     - Before: "the"
+     - After: "of"
+  19. `replace`
+     - Before: "modeled"
+     - After: "open"
+  20. `replace`
+     - Before: "exclusions"
+     - After: "roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors"
+
+### P04
+
+- Location: Interpretation Boundaries and Transferability, second paragraph
+- Reason: Distinguish missing operational evidence from the completed spatial comparison.
+- Kila decisions: KILA-D-20261220-008, KILA-D-20261220-009
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T13:38:30Z
+- Author: Kila
+- Markup SHA-256 before: `9dfb8d5fd90294e1e2899d6df7e65c357916967f5a283d932c10df56b7beed09`
+- Markup SHA-256 after: `284495fc9fffb02829fc98d8d96da8a79fefb407939d38a75f951762e6ff6c72`
+- Revision IDs: `240, 241`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T223851870405.reviewer-1-overall-comment.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Empirical validation would require observed passability, travel, water, and dispatch outcomes; physical calibration would require hazard and component-fragility information and, for suppression, hydraulic and fire-process inputs.
+~~~~
+
+- After:
+
+~~~~text
+Broader empirical validation would require observed passability, travel, water, and dispatch outcomes; physical calibration would require hazard and component-fragility information and, for suppression, hydraulic and fire-process inputs.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Empirical"
+     - After: "Broader empirical"
+
