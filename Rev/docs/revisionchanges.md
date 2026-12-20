@@ -490,3 +490,353 @@ The 2012 roster contains 94 fire-service facility records. We exclude 13 headqua
      - Before: ""
      - After: " Their inclusion does not establish operational availability in July 2026."
 
+## reviewer-1/comment-2
+
+### P01
+
+- Location: Study Area and Event-Specific Scope，第 2 段，现有两组引文之后的末三句
+- Reason: 回答情景代表哪个时期。7 月 28 日至 8 月 2 日是服务中断资料的覆盖时间，并非假定道路连续封闭的时间。
+- Kila decisions: KILA-D-20261220-005, KILA-D-20261220-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T12:36:08Z
+- Author: Kila
+- Markup SHA-256 before: `28b48eb45cb5978476ab740d453e60ef5a1ba55e85550c666107e13c408df389`
+- Markup SHA-256 after: `f7da3842d76c2047c2dc332ac69903b77813d09876d5604ee265fcce66d7431b`
+- Revision IDs: `145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T213627584642.reviewer-1-comment-2.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+We use those reports to define affected contexts and bounded road and water scenarios, while treating passability, hydrant function, and response readiness as field-verification needs. We distinguish observed context from imposed analytical states. Ignition is conditioned rather than predicted; water status is bounded; road sections can be removed or penalized under declared rules; fire bases are removed one at a time for dependence analysis; and interventions are counterfactual planning actions.
+~~~~
+
+- After:
+
+~~~~text
+We use those reports to describe the earthquake and bound the water scenarios, while treating passability, hydrant function, and response readiness as field-verification needs. The road scenario is a conservative stress test for the early response to the 28 July 2026 earthquake, not a reconstruction of conditions on a particular day. Ignition is conditioned rather than predicted; water status is bounded; road availability follows the rules below; fire bases are removed one at a time for dependence analysis; and interventions are counterfactual planning actions.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "define"
+     - After: "describe"
+  2. `replace`
+     - Before: "affected"
+     - After: "the"
+  3. `replace`
+     - Before: "contexts"
+     - After: "earthquake"
+  4. `replace`
+     - Before: "bounded"
+     - After: "bound"
+  5. `replace`
+     - Before: "road and"
+     - After: "the"
+  6. `replace`
+     - Before: "We"
+     - After: "The"
+  7. `replace`
+     - Before: "distinguish"
+     - After: "road"
+  8. `replace`
+     - Before: "observed"
+     - After: "scenario"
+  9. `replace`
+     - Before: "context"
+     - After: "is"
+  10. `replace`
+     - Before: "from"
+     - After: "a"
+  11. `replace`
+     - Before: "imposed"
+     - After: "conservative"
+  12. `replace`
+     - Before: "analytical"
+     - After: "stress"
+  13. `replace`
+     - Before: "states"
+     - After: "test for the early response to the 28 July 2026 earthquake, not a reconstruction of conditions on a particular day"
+  14. `replace`
+     - Before: "sections"
+     - After: "availability"
+  15. `replace`
+     - Before: "can"
+     - After: "follows"
+  16. `replace`
+     - Before: "be removed or penalized under declared"
+     - After: "the"
+  17. `insert`
+     - Before: ""
+     - After: " below"
+
+### P02
+
+- Location: Analytical Framework and Scenario Design，Table 1 介绍段之后，第 2 句
+- Reason: 区分有封路记录与有官方长度字段。约 27.0 km 是可识别子集的估计，不是官方发布的全县合计或多日累计。
+- Kila decisions: KILA-D-20261220-005, KILA-D-20261220-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T12:36:46Z
+- Author: Kila
+- Markup SHA-256 before: `f7da3842d76c2047c2dc332ac69903b77813d09876d5604ee265fcce66d7431b`
+- Markup SHA-256 after: `f43f443727688cfe4303a9e698659d1ca61162fcaf9192318caae4601fafb194`
+- Revision IDs: `178, 179, 180, 181, 182, 183, 184, 185`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T213711605565.reviewer-1-comment-2.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Event-specific road rules indicate which mapped links are unavailable or penalized for analysis, but observed passability remains a field-verification need.
+~~~~
+
+- After:
+
+~~~~text
+The model determines which mapped links are unavailable for analysis, but observed passability remains a field-verification need. For an independent reference, we use the road restrictions reported by Japan’s Ministry of Land, Infrastructure, Transport and Tourism as of 14:00 Japan Standard Time on 2 August 2026. We count each mapped closure in Kumamoto Prefecture once and exclude reopened roads and sections open to emergency vehicles. The reported lengths of eight prefectural road sections sum to 7.20 km. For two expressway sections without reported lengths, we sum geodesic distances between successive map vertices on the WGS84 ellipsoid (19.79 km in total). The ten documented closures thus cover approximately 27.0 km in this snapshot.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Event-specific"
+     - After: "The"
+  2. `replace`
+     - Before: "road"
+     - After: "model"
+  3. `replace`
+     - Before: "rules indicate"
+     - After: "determines"
+  4. `delete`
+     - Before: " or penalized"
+     - After: ""
+  5. `insert`
+     - Before: ""
+     - After: " For an independent reference, we use the road restrictions reported by Japan’s Ministry of Land, Infrastructure, Transport and Tourism as of 14:00 Japan Standard Time on 2 August 2026. We count each mapped closure in Kumamoto Prefecture once and exclude reopened roads and sections open to emergency vehicles. The reported lengths of eight prefectural road sections sum to 7.20 km. For two expressway sections without reported lengths, we sum geodesic distances between successive map vertices on the WGS84 ellipsoid (19.79 km in total). The ten documented closures thus cover approximately 27.0 km in this snapshot."
+
+### P03
+
+- Location: Fire-Service Accessibility and Road-Section Reliability，式（4）后，紧接 48 个未接入网格说明的两句
+- Reason: 道路类别、宽度和状态用于基准速度。应急道路属性和窄路类别不触发单独的震后禁行或降速。式（5）的 3% 是另外一层随机输入。
+- Kila decisions: KILA-D-20261220-005, KILA-D-20261220-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T12:38:02Z
+- Author: Kila
+- Markup SHA-256 before: `f43f443727688cfe4303a9e698659d1ca61162fcaf9192318caae4601fafb194`
+- Markup SHA-256 after: `c2df1f98f9c2c5a2bee8b25cc9fbd8ae38260d462ec1222de862a90f03798f17`
+- Revision IDs: `186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T213816649357.reviewer-1-comment-2.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Event-specific rules remove or penalize affected edges using emergency-road status, narrow-road categories, and secondary-hazard overlap. Removing a junction-to-junction section makes all of its internal edges unavailable and triggers complete rerouting.
+~~~~
+
+- After:
+
+~~~~text
+The event-specific scenario excludes all eligible road edges classified as lying in a landslide warning zone or special warning zone. This rule alone removes 47,997 edges totaling 7,896.84 km, or 18.39% of the 42,949.40 km eligible network. Reported closures do not determine which edges we remove. Retained edges keep their baseline speeds. In the stochastic scenarios, failure of a junction-to-junction section makes all of its internal edges unavailable and triggers complete rerouting.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Event-specific"
+     - After: "The"
+  2. `replace`
+     - Before: "rules"
+     - After: "event-specific"
+  3. `replace`
+     - Before: "remove"
+     - After: "scenario excludes all eligible road edges classified as lying in a landslide warning zone"
+  4. `replace`
+     - Before: "penalize"
+     - After: "special"
+  5. `replace`
+     - Before: "affected"
+     - After: "warning zone. This rule alone removes 47,997"
+  6. `replace`
+     - Before: "using"
+     - After: "totaling"
+  7. `replace`
+     - Before: "emergency-road"
+     - After: "7,896.84"
+  8. `replace`
+     - Before: "status"
+     - After: "km"
+  9. `replace`
+     - Before: "narrow-road"
+     - After: "or"
+  10. `replace`
+     - Before: "categories"
+     - After: "18.39% of the 42,949.40 km eligible network. Reported closures do not determine which edges we remove. Retained edges keep their baseline speeds. In the stochastic scenarios"
+  11. `replace`
+     - Before: "and"
+     - After: "failure"
+  12. `replace`
+     - Before: "secondary-hazard overlap. Removing"
+     - After: "of"
+
+### P04
+
+- Location: Interpretation Boundaries and Transferability，首段首句
+- Reason: 明确 7,896.84 km 全部由规则生成，不等于剔除真实封路后的净新增里程。独立参照不能代替路网通行或消防出车验证。
+- Kila decisions: KILA-D-20261220-005, KILA-D-20261220-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T12:38:34Z
+- Author: Kila
+- Markup SHA-256 before: `c2df1f98f9c2c5a2bee8b25cc9fbd8ae38260d462ec1222de862a90f03798f17`
+- Markup SHA-256 after: `fb8aad9f2b2bb1271ba1dbf92614f824a92f0c91c3b27ff7525ce9de0485fc8c`
+- Revision IDs: `210`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T213857070189.reviewer-1-comment-2.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The principal limitations concern unobserved operational and physical conditions.
+~~~~
+
+- After:
+
+~~~~text
+The principal limitations concern unobserved operational and physical conditions. The closure records do not establish a prefecture-wide total, and we have not matched the documented closures to individual model edges. The two sets of roads may overlap. Their lengths cannot be added, and the snapshot alone does not validate the modeled exclusions.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " The closure records do not establish a prefecture-wide total, and we have not matched the documented closures to individual model edges. The two sets of roads may overlap. Their lengths cannot be added, and the snapshot alone does not validate the modeled exclusions."
+
+### P05
+
+- Location: Figure 3. Post-earthquake fire-service accessibility，Note 中 panels b–d 三句
+- Reason: 避免把 b、c 读成现场记录，或把 d 解读为仅使用警戒区排除规则的结果。
+- Kila decisions: KILA-D-20261220-005, KILA-D-20261220-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T12:39:34Z
+- Author: Kila
+- Markup SHA-256 before: `fb8aad9f2b2bb1271ba1dbf92614f824a92f0c91c3b27ff7525ce9de0485fc8c`
+- Markup SHA-256 after: `2d954365dc4a0295057c7b78cc6e884ac8720001fd7de5ed1dc3f52f23499731`
+- Revision IDs: `211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T214022440907.reviewer-1-comment-2.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c21d00426c037a67b0fba1fabff610e453e3a2a5424274c5287e40c65ce00d46`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Panel b maps additional response time under the event-specific road-disruption scenario. Panel c maps the number of backup fire bases lost within 10 minutes. Panel d maps the modelled chance of response within 10 minutes under added road-section uncertainty.
+~~~~
+
+- After:
+
+~~~~text
+Panel b maps additional response time when the model excludes road edges in landslide warning and special warning zones. Panel c maps the number of backup fire bases lost within 10 minutes under the same rule. Panel d maps the modelled chance of response within 10 minutes under additional random failures of junction-to-junction road sections.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "under"
+     - After: "when"
+  2. `replace`
+     - Before: "event-specific"
+     - After: "model"
+  3. `replace`
+     - Before: "road-disruption"
+     - After: "excludes"
+  4. `replace`
+     - Before: "scenario"
+     - After: "road edges in landslide warning and special warning zones"
+  5. `insert`
+     - Before: ""
+     - After: " under the same rule"
+  6. `replace`
+     - Before: "added"
+     - After: "additional"
+  7. `replace`
+     - Before: "road-section"
+     - After: "random"
+  8. `replace`
+     - Before: "uncertainty"
+     - After: "failures of junction-to-junction road sections"
+
+### P06
+
+- Location: Table 1. Scenario definitions and interpretation boundaries，How to read the symbols 行，Road 列
+- Reason: 把确定性路网边排除与随机整段失能分开，读者无需从表格猜测 RE 是否来自官方封路清单。
+- Kila decisions: KILA-D-20261220-005, KILA-D-20261220-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-20T12:41:09Z
+- Author: Kila
+- Markup SHA-256 before: `2d954365dc4a0295057c7b78cc6e884ac8720001fd7de5ed1dc3f52f23499731`
+- Markup SHA-256 after: `b5bc835299cac231a7e04a9b6d0f94ec9bca7087a448117e71215b2ee5c26283`
+- Revision IDs: `226, 227, 228, 229, 230, 231, 232, 233, 234`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261220T214126486551.reviewer-1-comment-2.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `8a71d560c629979c8cce2994521edd3ee6f670490213c58036a72c486069e7fe`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+R0 normal roads; RE event disruption; RF declared stochastic road states; RS selected sections restored
+~~~~
+
+- After:
+
+~~~~text
+R0 normal roads; RE warning-zone edge exclusions; RF stochastic section failures; RS selected sections restored
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "event"
+     - After: "warning-zone"
+  2. `replace`
+     - Before: "disruption"
+     - After: "edge exclusions"
+  3. `delete`
+     - Before: "declared "
+     - After: ""
+  4. `replace`
+     - Before: "road"
+     - After: "section"
+  5. `replace`
+     - Before: "states"
+     - After: "failures"
+

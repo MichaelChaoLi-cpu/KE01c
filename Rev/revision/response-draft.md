@@ -56,10 +56,22 @@ response content
 Lines 289–295 describe road closures and speed reductions based on road class, emergency transport route designation, and overlap with secondary-hazard zones. Please specify the date or period represented by this scenario. Report separately the total length of roads with closures documented during that period and the total length for which restrictions were inferred from model rules.
 
 **Response:**
-response content
+Thank you for asking us to distinguish documented closures from modeled restrictions. In Data and Methods, we now distinguish the ten documented closures we could identify in Kumamoto Prefecture at 14:00 Japan Standard Time on 2 August 2026 (approximately 27.0 km) from the 7,896.84 km excluded by the landslide warning-zone rule in our early-response stress test. We also correct the earlier description of speed reductions: retained roads keep their baseline speeds. Figure 3 and Table 1 distinguish this rule from additional random road-section failures.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"The road scenario is a conservative stress test for the early response to the 28 July 2026 earthquake, not a reconstruction of conditions on a particular day."
+(Page 9, Lines 183–185)
+
+"We count each mapped closure in Kumamoto Prefecture once and exclude reopened roads and sections open to emergency vehicles. The reported lengths of eight prefectural road sections sum to 7.20 km. For two expressway sections without reported lengths, we sum geodesic distances between successive map vertices on the WGS84 ellipsoid (19.79 km in total). The ten documented closures thus cover approximately 27.0 km in this snapshot."
+(Page 12, Lines 244–249)
+
+"The event-specific scenario excludes all eligible road edges classified as lying in a landslide warning zone or special warning zone. This rule alone removes 47,997 edges totaling 7,896.84 km, or 18.39% of the 42,949.40 km eligible network. Reported closures do not determine which edges we remove. Retained edges keep their baseline speeds."
+(Pages 15–16, Lines 316–319)
+
+"The closure records do not establish a prefecture-wide total, and we have not matched the documented closures to individual model edges. The two sets of roads may overlap. Their lengths cannot be added, and the snapshot alone does not validate the modeled exclusions."
+(Page 30, Lines 625–627)
+
+"Panel d maps the modelled chance of response within 10 minutes under additional random failures of junction-to-junction road sections."
+(Page 35, Lines 16–17)
 
 ## Comment 3
 
