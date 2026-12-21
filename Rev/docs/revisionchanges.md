@@ -4262,3 +4262,573 @@ Note: Positive values favor the priority plan. Event uses unrounded reductions o
      - Before: ""
      - After: "Appendix Table B4. Additional reduction in system loss from priority plans relative to simple baselines\nAction | Budget | Event (pp) | P5 (pp) | Median (pp) | P95 (pp) | Higher | Equal | Lower\nStaging | 1 | 0.02918 | 0.01392 | 0.02773 | 0.03457 | 293 | 0 | 7\nStaging | 3 | 0.00259 | −0.01148 | 0.00259 | 0.02868 | 222 | 0 | 78\nStaging | 4 | 0.05258 | 0.03360 | 0.05197 | 0.06505 | 295 | 0 | 5\nWater support | 2 | 0.05055 | 0.05005 | 0.05039 | 0.05050 | 300 | 0 | 0\nWater support | 3 | 0.04763 | 0.04715 | 0.04748 | 0.04758 | 300 | 0 | 0\nWater support | 4 | 0.03861 | 0.03822 | 0.03848 | 0.03856 | 300 | 0 | 0\nWater support | 5 | 0.04687 | 0.04640 | 0.04671 | 0.04682 | 300 | 0 | 0\nRoads: count | 1 | 0.06599 | 0.06106 | 0.06553 | 0.07700 | 293 | 0 | 7\nRoads: count | 2 | 0.07340 | 0.06793 | 0.07271 | 0.07425 | 293 | 1 | 6\nRoads: count | 3 | 0.07781 | 0.06626 | 0.07690 | 0.08161 | 294 | 0 | 6\nRoads: count | 4 | 0.08280 | 0.07137 | 0.08203 | 0.08498 | 300 | 0 | 0\nRoads: count | 5 | 0.08589 | 0.07402 | 0.08499 | 0.08707 | 300 | 0 | 0\nRoads: length | 2 | 0.07716 | 0.07215 | 0.07655 | 0.07868 | 293 | 0 | 7\nRoads: length | 3 | 0.00940 | 0.00332 | 0.00937 | 0.01172 | 290 | 1 | 9\nRoads: length | 4 | 0.01176 | 0.00567 | 0.01172 | 0.01404 | 296 | 0 | 4\nRoads: length | 5 | −0.00002 | −0.00009 | −0.00002 | 0.00235 | 122 | 0 | 178\nNote: Positive values favor the priority plan. Event uses unrounded reductions on the event road network. P5, median and P95 are the 5th, 50th and 95th percentiles of paired differences in percentage points (pp). Higher, Equal and Lower count states in which the priority plan provides more, the same or less benefit than the baseline (300 states per row). We count differences within 10⁻⁹ pp of zero as ties before rounding. Roads: count uses the number of sections; Roads: length uses normalized event-exposed length. Both rules select the same sites for staging at levels 2 and 5 and the same water-support area at level 1. No section fits the length budget at level 1. These four comparisons have zero differences in all 300 states."
 
+## reviewer-2/comment-6
+
+### P01
+
+- Location: Data Sources and Units of Analysis，第二段末句
+- Reason: 说明计数对象及预算筛选前的共同候选范围。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:21:11Z
+- Author: Kila
+- Markup SHA-256 before: `b8fd9b7a55c6940bfc27805f5f571cdff5ca10d2de41a86331a5aff0e8fae6f0`
+- Markup SHA-256 after: `650d761209c68069bc08b7a195b3029a051df3f2e34a11c1a3cb75cbb39bca40`
+- Revision IDs: `801`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162122704563.reviewer-2-comment-6.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+These decisions preserve provenance and prevent data absence from being converted into apparent capacity or failure.
+~~~~
+
+- After:
+
+~~~~text
+These decisions preserve provenance and prevent data absence from being converted into apparent capacity or failure. Table 1 summarizes the analysis units and the candidate actions available to both selection rules before a budget is applied.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " Table 1 summarizes the analysis units and the candidate actions available to both selection rules before a budget is applied."
+
+### P02
+
+- Location: Data Sources and Units of Analysis，P01 后、现有空段及下一标题 Analytical Framework and Scenario Design 之前
+- Reason: 让读者在数据定义处看到规模，区分候选与最终入选数。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:21:52Z
+- Author: Kila
+- Markup SHA-256 before: `650d761209c68069bc08b7a195b3029a051df3f2e34a11c1a3cb75cbb39bca40`
+- Markup SHA-256 after: `97c5733f030dcc35a51e16ca6aa7a06be64a2bec2edc3b2c6280ae7af2a89b9f`
+- Revision IDs: `802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162205527195.reviewer-2-comment-6.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5310d8f0461a62ae33a766431ffa8d19419e6a691cd8dd4e191f85357545c7d1`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+These decisions preserve provenance and prevent data absence from being converted into apparent capacity or failure. Table 1 summarizes the analysis units and the candidate actions available to both selection rules before a budget is applied.
+~~~~
+
+- After:
+
+~~~~text
+These decisions preserve provenance and prevent data absence from being converted into apparent capacity or failure. Table 1 summarizes the analysis units and the candidate actions available to both selection rules before a budget is applied.
+Table 1. Data scale and candidate intervention counts
+Component | Counting unit | Count
+Population | Populated 125 m cells | 62,945
+Road network | Routable edges | 390,234
+Road network | Junction-to-junction sections | 343,844
+Fire service | Eligible response bases | 81
+Staging | Candidate sites | 35
+Water support | Candidate area centers | 25
+Road restoration | Candidate sections | 16
+Note: Network counts precede event exclusions. Candidate counts refer to the choices available to both selection rules before applying a budget. Screening retains 35 of 4,645 network-eligible sites from 6,105 records and 25 centers from 2,985 populated cells in Minami Ward. Of 24 shortlisted road sections, 16 reduce modeled loss when restored individually.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Table 1. Data scale and candidate intervention counts\nComponent | Counting unit | Count\nPopulation | Populated 125 m cells | 62,945\nRoad network | Routable edges | 390,234\nRoad network | Junction-to-junction sections | 343,844\nFire service | Eligible response bases | 81\nStaging | Candidate sites | 35\nWater support | Candidate area centers | 25\nRoad restoration | Candidate sections | 16\nNote: Network counts precede event exclusions. Candidate counts refer to the choices available to both selection rules before applying a budget. Screening retains 35 of 4,645 network-eligible sites from 6,105 records and 25 centers from 2,985 populated cells in Minami Ward. Of 24 shortlisted road sections, 16 reduce modeled loss when restored individually."
+
+### P03
+
+- Location: Analytical Framework and Scenario Design，The normal-road reference, event-…
+- Reason: 引用仍指向同一张表，其他措辞和数字不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:22:18Z
+- Author: Kila
+- Markup SHA-256 before: `97c5733f030dcc35a51e16ca6aa7a06be64a2bec2edc3b2c6280ae7af2a89b9f`
+- Markup SHA-256 after: `268685b314b94e996a910b5bd4b8ca5dd29425c9a519ff55e264e567980c6084`
+- Revision IDs: `814, 815`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162228175248.reviewer-2-comment-6.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The normal-road reference, event-specific road disruption, bounded water constraint, combined event-and-water stress, stochastic road mechanisms, one-base removal, and resource interventions are defined separately in Table 1.
+~~~~
+
+- After:
+
+~~~~text
+The normal-road reference, event-specific road disruption, bounded water constraint, combined event-and-water stress, stochastic road mechanisms, one-base removal, and resource interventions are defined separately in Table 2.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "1"
+     - After: "2"
+
+### P04
+
+- Location: Intervention Evaluation，Table 5 evaluates every strategy …
+- Reason: 保留人口目标规则；避免在表 3–5 之前先引用表 6，后者由 P09 首引。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/comment-6#P03
+- Timestamp: 2026-12-21T07:22:38Z
+- Author: Kila
+- Markup SHA-256 before: `268685b314b94e996a910b5bd4b8ca5dd29425c9a519ff55e264e567980c6084`
+- Markup SHA-256 after: `19869cc8066a4a13fff0f7e946767bd06f44de7eef840e27b6a5d0ac7e35a185`
+- Revision IDs: `554`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162249023698.reviewer-2-comment-6.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 5 evaluates every strategy under the population objective.
+~~~~
+
+- After:
+
+~~~~text
+We evaluate every strategy under the population objective.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Table"
+     - After: "We"
+  2. `replace`
+     - Before: "5 evaluates"
+     - After: "evaluate"
+
+### P05
+
+- Location: Conditional Fire Consequence and Vulnerable Exposure，Table 2 ranks individual records …
+- Reason: 引用仍指向同一张表，其他措辞和数字不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/comment-5#P06
+- Timestamp: 2026-12-21T07:23:01Z
+- Author: Kila
+- Markup SHA-256 before: `19869cc8066a4a13fff0f7e946767bd06f44de7eef840e27b6a5d0ac7e35a185`
+- Markup SHA-256 after: `aac0c54cf3b63ef8980d96171855dcbf4fc9083ec9e8c74a1d0b0f37898250c6`
+- Revision IDs: `440`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162313457999.reviewer-2-comment-6.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 2 ranks individual records separately by the higher of two cell percentiles: population consequence under combined road and water stress and accessibility penalty.
+~~~~
+
+- After:
+
+~~~~text
+Table 3 ranks individual records separately by the higher of two cell percentiles: population consequence under combined road and water stress and accessibility penalty.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "2"
+     - After: "3"
+
+### P06
+
+- Location: Conditional Fire Consequence and Vulnerable Exposure，Table 2 reports municipality, mes…
+- Reason: 引用仍指向同一张表，其他措辞和数字不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:23:26Z
+- Author: Kila
+- Markup SHA-256 before: `aac0c54cf3b63ef8980d96171855dcbf4fc9083ec9e8c74a1d0b0f37898250c6`
+- Markup SHA-256 after: `dd0ff30e9f3a66280fda04f883293b9dca2ee89e8d59c98c193b136b3722a5f4`
+- Revision IDs: `816, 817`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162339095986.reviewer-2-comment-6.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 2 reports municipality, mesh, source capacity or designation, surrounding conditional consequence, disrupted response time, backup coverage, and the facility-priority score.
+~~~~
+
+- After:
+
+~~~~text
+Table 3 reports municipality, mesh, source capacity or designation, surrounding conditional consequence, disrupted response time, backup coverage, and the facility-priority score.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "2"
+     - After: "3"
+
+### P07
+
+- Location: Post-Earthquake Fire-Service Accessibility and Reliability，Table 3 shows that these deficits…
+- Reason: 引用仍指向同一张表，其他措辞和数字不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:23:51Z
+- Author: Kila
+- Markup SHA-256 before: `dd0ff30e9f3a66280fda04f883293b9dca2ee89e8d59c98c193b136b3722a5f4`
+- Markup SHA-256 after: `426abe4be29663ec7ef2abec39fd1419e671efe9f8656dab2675a75c4156f4b0`
+- Revision IDs: `818, 819`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162404888997.reviewer-2-comment-6.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 3 shows that these deficits coexist with substantial municipal differences in population exposure and aggregate conditional consequence.
+~~~~
+
+- After:
+
+~~~~text
+Table 4 shows that these deficits coexist with substantial municipal differences in population exposure and aggregate conditional consequence.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "3"
+     - After: "4"
+
+### P08
+
+- Location: Fire-Base Accessibility Dependence，For that objective, Table 4 shows…
+- Reason: 引用仍指向同一张表，其他措辞和数字不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:24:18Z
+- Author: Kila
+- Markup SHA-256 before: `426abe4be29663ec7ef2abec39fd1419e671efe9f8656dab2675a75c4156f4b0`
+- Markup SHA-256 after: `ba3acc2773e3bc4a2ea2bc9e30df764588de424807bbeb5b3e4df8332f8e0b46`
+- Revision IDs: `820, 821`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162434233573.reviewer-2-comment-6.P08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+For that objective, Table 4 shows that Yatsushiro Fire Station had the largest event-road share at 7.604%, followed by the Yatsushiro Shinkai branch at 5.902% and the Tamana West branch at 4.339%.
+~~~~
+
+- After:
+
+~~~~text
+For that objective, Table 5 shows that Yatsushiro Fire Station had the largest event-road share at 7.604%, followed by the Yatsushiro Shinkai branch at 5.902% and the Tamana West branch at 4.339%.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "4"
+     - After: "5"
+
+### P09
+
+- Location: Intervention Priorities and Protection Gains，Table 5 provides the paired benef…
+- Reason: 引用仍指向同一张表，其他措辞和数字不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:24:48Z
+- Author: Kila
+- Markup SHA-256 before: `ba3acc2773e3bc4a2ea2bc9e30df764588de424807bbeb5b3e4df8332f8e0b46`
+- Markup SHA-256 after: `a923342f9c3789a55c67b9072dcad5e8f7010b695f4cbd0753113dd151c761d3`
+- Revision IDs: `822, 823`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162507886816.reviewer-2-comment-6.P09.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 5 provides the paired benefits and clarifies that budget units are comparable only within action class.
+~~~~
+
+- After:
+
+~~~~text
+Table 6 provides the paired benefits and clarifies that budget units are comparable only within action class.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "5"
+     - After: "6"
+
+### P10
+
+- Location: Comparison with Contemporary Reliability and Decision Methods，The empirical comparison is limit…
+- Reason: 引用仍指向同一张表，其他措辞和数字不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:25:19Z
+- Author: Kila
+- Markup SHA-256 before: `a923342f9c3789a55c67b9072dcad5e8f7010b695f4cbd0753113dd151c761d3`
+- Markup SHA-256 after: `cc27a30d726aedc30c50a8f71a7234b1fcb5cf0d54d677f5f23d5b993b068f29`
+- Revision IDs: `824, 825`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162537165678.reviewer-2-comment-6.P10.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The empirical comparison is limited to the population and road-class rules reported in Table 5: at budget 3, staging reductions are 1.009% versus 1.007%, whereas section-count road restoration yields 0.105% versus 0.027%.
+~~~~
+
+- After:
+
+~~~~text
+The empirical comparison is limited to the population and road-class rules reported in Table 6: at budget 3, staging reductions are 1.009% versus 1.007%, whereas section-count road restoration yields 0.105% versus 0.027%.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "5"
+     - After: "6"
+
+### P11
+
+- Location: Tables，原表题 1
+- Reason: 与正文顺延后的表号一致，旧表内容和顺序不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:25:53Z
+- Author: Kila
+- Markup SHA-256 before: `cc27a30d726aedc30c50a8f71a7234b1fcb5cf0d54d677f5f23d5b993b068f29`
+- Markup SHA-256 after: `309f7fcc6bb429291cd0ce2922d6e0c1966bdd8379961eddedbd5c3245a762c9`
+- Revision IDs: `826, 827`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162606305782.reviewer-2-comment-6.P11.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5017784f5cca96911d02c75702284e2458f97a555bee88c1cf2aa939b54390c5`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 1. Scenario definitions and interpretation boundaries
+~~~~
+
+- After:
+
+~~~~text
+Table 2. Scenario definitions and interpretation boundaries
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "1"
+     - After: "2"
+
+### P12
+
+- Location: Tables，原表题 2
+- Reason: 与正文顺延后的表号一致，旧表内容和顺序不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:26:17Z
+- Author: Kila
+- Markup SHA-256 before: `309f7fcc6bb429291cd0ce2922d6e0c1966bdd8379961eddedbd5c3245a762c9`
+- Markup SHA-256 after: `63beb75ec7d0c2dddd28b859200b0da394813f50c30f0f436e3178bb21a2bff2`
+- Revision IDs: `828, 829`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162630668817.reviewer-2-comment-6.P12.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5017784f5cca96911d02c75702284e2458f97a555bee88c1cf2aa939b54390c5`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 2. Priority critical-facility screening summary
+~~~~
+
+- After:
+
+~~~~text
+Table 3. Priority critical-facility screening summary
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "2"
+     - After: "3"
+
+### P13
+
+- Location: Tables，原表题 3
+- Reason: 与正文顺延后的表号一致，旧表内容和顺序不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:26:42Z
+- Author: Kila
+- Markup SHA-256 before: `63beb75ec7d0c2dddd28b859200b0da394813f50c30f0f436e3178bb21a2bff2`
+- Markup SHA-256 after: `6463c0f727dbe205e9f87615771ff2782bd105197f65bd8a989a394034f82aeb`
+- Revision IDs: `830, 831`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162654318781.reviewer-2-comment-6.P13.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5017784f5cca96911d02c75702284e2458f97a555bee88c1cf2aa939b54390c5`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 3. Municipality fire consequence and accessibility summary
+~~~~
+
+- After:
+
+~~~~text
+Table 4. Municipality fire consequence and accessibility summary
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "3"
+     - After: "4"
+
+### P14
+
+- Location: Tables，原表题 4
+- Reason: 与正文顺延后的表号一致，旧表内容和顺序不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:27:09Z
+- Author: Kila
+- Markup SHA-256 before: `6463c0f727dbe205e9f87615771ff2782bd105197f65bd8a989a394034f82aeb`
+- Markup SHA-256 after: `d8258658b6a97b7b6579bbec7c1fa671ca7af83e33db4a54fbee4913077aa66d`
+- Revision IDs: `832, 833`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162740278919.reviewer-2-comment-6.P14.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5017784f5cca96911d02c75702284e2458f97a555bee88c1cf2aa939b54390c5`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 4. Fire-base leave-one-out criticality
+~~~~
+
+- After:
+
+~~~~text
+Table 5. Fire-base leave-one-out criticality
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "4"
+     - After: "5"
+
+### P15
+
+- Location: Tables，原表题 5
+- Reason: 与正文顺延后的表号一致，旧表内容和顺序不变。
+- Kila decisions: KILA-D-20261221-036, KILA-D-20261221-037
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T07:28:04Z
+- Author: Kila
+- Markup SHA-256 before: `d8258658b6a97b7b6579bbec7c1fa671ca7af83e33db4a54fbee4913077aa66d`
+- Markup SHA-256 after: `097a96b2101cf83aded1760883a69c8cdfb6a8b0441773b8ccb9806c14c20c90`
+- Revision IDs: `834, 835`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T162817942881.reviewer-2-comment-6.P15.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5017784f5cca96911d02c75702284e2458f97a555bee88c1cf2aa939b54390c5`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 5. Intervention performance by budget (staging assumes external reinforcement)
+~~~~
+
+- After:
+
+~~~~text
+Table 6. Intervention performance by budget (staging assumes external reinforcement)
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "5"
+     - After: "6"
+

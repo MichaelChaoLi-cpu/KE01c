@@ -71,22 +71,22 @@ The Discussion explains why an engine committed elsewhere or competing calls can
 Lines 289–295 describe road closures and speed reductions based on road class, emergency transport route designation, and overlap with secondary-hazard zones. Please specify the date or period represented by this scenario. Report separately the total length of roads with closures documented during that period and the total length for which restrictions were inferred from model rules.
 
 **Response:**
-Thank you for asking us to distinguish documented closures from modeled restrictions. In Data and Methods, we now distinguish the ten documented closures we could identify in Kumamoto Prefecture at 14:00 Japan Standard Time on 2 August 2026 (approximately 27.0 km) from the 7,896.84 km excluded by the landslide warning-zone rule in our early-response stress test. For the spatial comparison, we measure all ten lines on the same map (27.11 km), whereas the approximate total of 27.0 km uses reported lengths where available. Only 33.9% of the mapped length aligned exclusively with excluded roads. We also correct the earlier description of speed reductions: retained roads keep their baseline speeds. Figure 3 and Table 1 distinguish this rule from additional random road-section failures.
+Thank you for asking us to distinguish documented closures from modeled restrictions. In Data and Methods, we now distinguish the ten documented closures we could identify in Kumamoto Prefecture at 14:00 Japan Standard Time on 2 August 2026 (approximately 27.0 km) from the 7,896.84 km excluded by the landslide warning-zone rule in our early-response stress test. For the spatial comparison, we measure all ten lines on the same map (27.11 km), whereas the approximate total of 27.0 km uses reported lengths where available. Only 33.9% of the mapped length aligned exclusively with excluded roads. We also correct the earlier description of speed reductions: retained roads keep their baseline speeds. Figure 3 and Table 2 distinguish this rule from additional random road-section failures.
 
 "The road scenario is a conservative stress test for the early response to the 28 July 2026 earthquake, not a reconstruction of conditions on a particular day."
-(Page 9, Lines 183–185)
+(Pages 9–10, Lines 195–197)
 
 "We count each mapped closure in Kumamoto Prefecture once and exclude reopened roads and sections open to emergency vehicles. The reported lengths of eight prefectural road sections sum to 7.20 km. For two expressway sections without reported lengths, we sum geodesic distances between successive map vertices on the WGS84 ellipsoid (19.79 km in total). The ten documented closures thus cover approximately 27.0 km in this snapshot."
-(Page 12, Lines 244–249)
+(Page 13, Lines 263–268)
 
 "The event-specific scenario excludes all eligible road edges classified as lying in a landslide warning zone or special warning zone. This rule alone removes 47,997 edges totaling 7,896.84 km, or 18.39% of the 42,949.40 km eligible network. Reported closures do not determine which edges we remove. Retained edges keep their baseline speeds."
-(Pages 15–16, Lines 316–319)
+(Page 17, Lines 349–352)
 
 "The closure records do not establish a prefecture-wide total. Most of the mapped closure length aligned only with roads the model retained, so the warning-zone scenario should not be used to reconstruct actual closures. Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
-(Page 30, Lines 634–639)
+(Page 36, Lines 771–776)
 
 "Panel d maps the modelled chance of response within 10 minutes under additional random failures of junction-to-junction road sections."
-(Page 35, Lines 16–17)
+(Page 42, Lines 17–18)
 
 ## Comment 3
 
@@ -190,18 +190,18 @@ Thank you for asking us to clarify the role of qj. In Equation (6), qj equals on
 The Analytical Framework and Conditional Consequence sections now state how we aggregate cell scores:
 
 "In the grid analysis, each populated cell enters the sum once, with a weight of one."
-(Page 11, Lines 229–230)
+(Page 12, Lines 245–246)
 
 "For the population, older-population vulnerability, and critical-facility objectives, we set every cell weight to one. Equation 3 already accounts for exposure, so we apply no additional population or facility-count multiplier when summing the scores. Each sum is a dimensionless measure of total conditional consequence under the chosen objective, not a count of people or facilities. A cell without a matched facility contributes zero through its exposure, not through its aggregation weight."
-(Page 18, Lines 372–378)
+(Page 21, Lines 417–423)
 
 We also clarify how resident counts enter site selection in the Intervention Evaluation section and coverage percentages in the Results:
 
-"Table 5 evaluates every strategy under the population objective. The population-based comparison rules for staging and water support use resident counts to select sites or areas, not to weight the resulting cell scores. Percentage reductions use the same pre-intervention loss as their denominator."
-(Page 20, Lines 411–414)
+"We evaluate every strategy under the population objective. The population-based comparison rules for staging and water support use resident counts to select sites or areas, not to weight the resulting cell scores. Percentage reductions use the same pre-intervention loss as their denominator."
+(Page 23, Lines 466–469)
 
 "The coverage percentages weight cells by their resident counts, whereas the municipal consequence total sums the population-objective scores without further weighting."
-(Page 24, Lines 498–500)
+(Page 28, Lines 576–578)
 
 ## Comment 7
 
@@ -228,10 +228,10 @@ response content
 Lines 364–367 treat temporary staging sites as additional response origins. If vehicles and crews are reassigned from existing bases, the analysis should account for any loss of coverage in their original service areas. If they come from external reinforcements, please specify the additional resources and the conditions under which they are available. A comparison that holds total firefighting resources fixed would help distinguish the benefit of repositioning resources from that of adding capacity.
 
 **Response:**
-Thank you for pointing out that adding a response origin and relocating an existing one have different implications for coverage. We now distinguish these scenarios in the Methods, Results, and Discussion and identify external reinforcement as the assumption behind Figure 5 and Tables 1 and 5. The Intervention Evaluation section specifies the resources and their assumed availability:
+Thank you for pointing out that adding a response origin and relocating an existing one have different implications for coverage. We now distinguish these scenarios in the Methods, Results, and Discussion and identify external reinforcement as the assumption behind Figure 5 and Tables 2 and 6. The Intervention Evaluation section specifies the resources and their assumed availability:
 
 "In the main staging scenario, each selected site receives one additional fire engine and crew from outside the modeled 81-base system. We assume that the crew and engine are already on site and ready to depart immediately throughout the assessment period. No original base gives up an engine or crew. We do not model mobilization time or assume that such reinforcements were actually available after the earthquake."
-(Page 22, Lines 465–470)
+(Pages 23–24, Lines 479–484)
 
 We also compare the two scenarios at the same selected sites. Because we lack base-level fleet and staffing records, we hold the number of modeled response origins fixed, not a verified number of vehicles or personnel. Section B of the separate Appendix describes the comparison:
 
@@ -241,17 +241,17 @@ We also compare the two scenarios at the same selected sites. Because we lack ba
 We recompute travel times and backup coverage for all 62,945 populated cells and account for losses in areas served by the original base. The note to Table B3 in the separate Appendix explains how these losses enter the comparison:
 
 "Mean gain and mean loss are sums of cell-level decreases and increases in consequence scores, respectively, averaged across the listed removals. Mean net reduction (%) is the mean difference between gains and losses divided by pre-intervention system loss and multiplied by 100. Each removal has equal weight."
-(Page 11, Lines 8–9)
+(Page 12, Lines 8–9)
 
 The distinction matters because the road scenario excludes the access links of 17 bases. Replacing one of them increases the number of connected origins from 64 to 65. We report those 34 comparisons separately, without assuming that crews can leave disconnected bases. The Results compare reinforcement with the 128 relocations that keep 64 origins connected:
 
 "At budget level 1, we test 162 one-for-one relocations at the two selected sites (Table B3 in the separate Appendix). Across the 64 bases connected to the event road network, the mean reduction in system loss is 0.165% for the consequence rule and 0.137% for the population rule, compared with 0.356% and 0.327% under external reinforcement. In 74 of these 128 relocations, system loss falls but fewer residents are within a 10-minute drive of a response origin."
-(Pages 29–30, Lines 630–635)
+(Page 31, Lines 656–661)
 
 Of the 107 relocations that reduce system loss in this group, only 33 also increase the population covered within 10 minutes. The Discussion explains why the two measures can diverge:
 
 "Relocation also requires checking which neighborhoods lose coverage when a crew leaves its original base. Shorter trips or more backup options in high-consequence cells can lower system loss even if other neighborhoods lose their only response origin within a 10-minute drive. A lower score alone therefore cannot establish that a move protects more residents within the time threshold."
-(Page 34, Lines 728–732)
+(Page 36, Lines 759–763)
 
 ## Comment 10
 
@@ -359,10 +359,45 @@ response content
 The paper does not report the number of populated 125 m cells, the number of road sections, or the number of candidate staging and water-support actions. Without these, the reviewer cannot judge the computational scale or the granularity of the results.Please add a table of data counts in the manuscript.
 
 **Response:**
-response content
+Thank you for asking us to report the scale of the network and the number of choices available for each intervention. We add Table 1 to Data Sources and Units of Analysis. It distinguishes the 62,945 populated 125 m cells from the 390,234 routable edges and 343,844 junction-to-junction road sections. Edges carry travel times, whereas sections are the units of simulated closure and restoration. The model uses 81 eligible response bases. Before budget selection, both rules can choose among 35 staging sites, 25 water-support centers and 16 road sections for restoration.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"Table 1 summarizes the analysis units and the candidate actions available to both selection rules before a budget is applied."
+(Page 11, Lines 232–233)
+
+The table note explains how screening narrows these choices:
+
+"Note: Network counts precede event exclusions. Candidate counts refer to the choices available to both selection rules before applying a budget. Screening retains 35 of 4,645 network-eligible sites from 6,105 records and 25 centers from 2,985 populated cells in Minami Ward. Of 24 shortlisted road sections, 16 reduce modeled loss when restored individually."
+(Page 12, Lines 235–238)
+
+The number of candidates is distinct from the number selected under a given budget. The Methods and Results clarify the common evaluation objective and the limits of budget comparisons:
+
+"We evaluate every strategy under the population objective."
+(Page 23, Line 466)
+
+"Table 6 provides the paired benefits and clarifies that budget units are comparable only within action class."
+(Pages 30–31, Lines 640–641)
+
+We also distinguish the scale of the cell-level analysis from the municipal reporting units:
+
+"Table 4 shows that these deficits coexist with substantial municipal differences in population exposure and aggregate conditional consequence."
+(Page 28, Lines 575–576)
+
+With the new table first, the subsequent tables and their references follow the order in which readers encounter them:
+
+"Table 2. Scenario definitions and interpretation boundaries"
+(Page 45, Line 3)
+
+"Table 3. Priority critical-facility screening summary"
+(Page 46, Line 2)
+
+"Table 4. Municipality fire consequence and accessibility summary"
+(Page 47, Line 2)
+
+"Table 5. Fire-base leave-one-out criticality"
+(Page 49, Line 2)
+
+"Table 6. Intervention performance by budget (staging assumes external reinforcement)"
+(Page 50, Line 2)
 
 ## Comment 7
 
