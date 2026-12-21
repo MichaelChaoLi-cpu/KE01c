@@ -235,10 +235,32 @@ The Discussion explains why this sensitivity check cannot establish that resourc
 In Table 4, each base’s share uses the sum of all individual base-removal losses in that scenario as its denominator. This sum can differ between the normal-road and post-earthquake scenarios. An increase in a base’s share is therefore insufficient to establish that the absolute loss associated with its removal has also increased.
 
 **Response:**
-response content
+Thank you for pointing out that the denominator changes across road scenarios. We agree that a larger share does not establish a larger removal loss. We now report both measures in Table 5 (formerly Table 4) and distinguish them in the Abstract, Methods, Results, and Figure 4 note.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Methods clarify which measure supports each comparison:
+
+"For each exposure objective and road state, we divide each base’s removal loss by the sum of the 81 individual removal losses. Because this sum can change across road states, we use raw losses to compare the magnitude of the removal effect and shares to compare relative importance."
+(Page 22, Lines 456–459)
+
+The last two columns of Table 5 now give the removal losses on normal and event roads for each of the 20 bases, alongside their shares. The table appears under the following heading:
+
+"Table 5. Fire-base leave-one-out criticality"
+(Page 49, Line 2)
+
+For the population objective, the denominator fell by 21.0%. At ten of the 20 bases, the share rose even though the removal loss fell. The Results contrast two bases in Yatsushiro:
+
+"For the population objective, the sum of all 81 removal losses fell from 3,507.236 on normal roads to 2,770.279 on event roads. Among the 20 highest-ranked bases on event roads (Table 5), 19 gained share, but only nine had larger removal losses. At Yatsushiro Fire Station, removal loss fell from 214.001 to 210.646 even as its share rose from 6.102% to 7.604% (+1.502 percentage points). By contrast, at the Yatsushiro Shinkai branch, both removal loss (161.833 to 163.490) and share (4.614% to 5.902%) increased."
+(Pages 29–30, Lines 619–624)
+
+The Abstract now reports both changes for Yatsushiro Fire Station:
+
+"Yatsushiro Fire Station’s population-weighted removal loss fell under disruption (214.0 to 210.6), yet its share rose (6.1% to 7.6%)."
+(Page 1, Lines 18–20)
+
+Figure 4 continues to show shares. Its note clarifies the limit of that comparison:
+
+"Each road scenario has its own denominator, so a larger share does not necessarily mean a larger removal loss (Table 5)."
+(Page 43, Lines 24–25)
 
 ## Comment 9
 

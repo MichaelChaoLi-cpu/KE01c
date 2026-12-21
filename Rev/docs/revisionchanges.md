@@ -5159,3 +5159,1960 @@ When we omit the firebreak component, Spearman’s rank correlation across the 6
      - Before: "most likely to change local ordering"
      - After: "enter"
 
+## reviewer-1/comment-8
+
+### P01
+
+- Location: Abstract
+- Reason: 明确人口目标及道路受扰时两种指标的相反变化。
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:27:56Z
+- Author: Kila
+- Markup SHA-256 before: `f5d78300b85194406fceef22256f9610a88ad6182b2a3ffab99b6a7e3c570ef2`
+- Markup SHA-256 after: `3955447ce418a07cfedbae584bbaf0526eaa7c07f371f0d104c522c64eab79b7`
+- Revision IDs: `905, 906, 907, 908, 909, 910, 911, 912, 913`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192756735557.reviewer-1-comment-8.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Yatsushiro Fire Station accounted for 7.6% of summed base-removal loss under event roads and 6.1% under normal roads.
+~~~~
+
+- After:
+
+~~~~text
+Yatsushiro Fire Station’s population-weighted removal loss fell under disruption (214.0 to 210.6), yet its share rose (6.1% to 7.6%).
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Station"
+     - After: "Station’s"
+  2. `replace`
+     - Before: "accounted"
+     - After: "population-weighted"
+  3. `replace`
+     - Before: "for"
+     - After: "removal loss fell under disruption (214.0 to 210.6), yet its share rose (6.1% to"
+  4. `replace`
+     - Before: " of summed base-removal loss under event roads and 6"
+     - After: ")"
+  5. `delete`
+     - Before: "1% under normal roads."
+     - After: ""
+
+### P02
+
+- Location: Data and Methods > Conditional Consequence and Fire-Base Criticality
+- Reason: 给出逐目标、逐情景的分母和跨情景比较口径。表 5 不再报告两情景 IQR，因此去掉该句对它的引用；不改变干预收益的四分位数分析。
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:27:57Z
+- Author: Kila
+- Markup SHA-256 before: `3955447ce418a07cfedbae584bbaf0526eaa7c07f371f0d104c522c64eab79b7`
+- Markup SHA-256 after: `c7d0489f49c2e83e1c0b2eec1fd4a5a3f5653cd5517228c57a69c1468ae2e759`
+- Revision IDs: `914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192757378366.reviewer-1-comment-8.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Normal-road, event-road, and stochastic-state comparisons describe how network conditions alter substitutability, while rank correlation, membership retention, and interquartile ranges describe stability.
+~~~~
+
+- After:
+
+~~~~text
+For each exposure objective and road state, we divide each base’s removal loss by the sum of the 81 individual removal losses. Because this sum can change across road states, we use raw losses to compare the magnitude of the removal effect and shares to compare relative importance. We use rank correlation and membership retention to assess stability across road states.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Normal-road,"
+     - After: "For"
+  2. `replace`
+     - Before: "event-road,"
+     - After: "each exposure objective"
+  3. `replace`
+     - Before: "stochastic-state"
+     - After: "road"
+  4. `replace`
+     - Before: "comparisons describe how network conditions alter substitutability"
+     - After: "state"
+  5. `replace`
+     - Before: "while"
+     - After: "we divide each base’s removal loss by the sum of the 81 individual removal losses. Because this sum can change across road states, we use raw losses to compare the magnitude of the removal effect and shares to compare relative importance. We use"
+  6. `replace`
+     - Before: ","
+     - After: " and"
+  7. `delete`
+     - Before: ","
+     - After: ""
+  8. `replace`
+     - Before: "and"
+     - After: "to"
+  9. `replace`
+     - Before: "interquartile ranges describe"
+     - After: "assess"
+  10. `insert`
+     - Before: ""
+     - After: " across road states"
+
+### P03
+
+- Location: Results > Fire-Base Accessibility Dependence
+- Reason: 原有三句从份额推断多数基地依赖增加。以全体分母、前 20 的配对计数和两座基地的相反情况替代，避免把分母缩小误读为移除后果加大。
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:27:58Z
+- Author: Kila
+- Markup SHA-256 before: `c7d0489f49c2e83e1c0b2eec1fd4a5a3f5653cd5517228c57a69c1468ae2e759`
+- Markup SHA-256 after: `5947e159fd25b336c7c8a3c5c5b6265f620a34c443ea40fe503296dc09635f7e`
+- Revision IDs: `932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192758289124.reviewer-1-comment-8.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Event disruption increased dependence on most of the leading bases, but the magnitude varied by network context. Yatsushiro Fire Station rose from a 6.102% normal-road loss share to 7.604% under event roads, an increase of 1.502 percentage points. Aso Central Fire Station and the Yatsushiro Shinkai branch also showed increases above one percentage point, whereas Hitoyoshi–Shimokuma Central Fire Station decreased by 0.319 percentage points.
+~~~~
+
+- After:
+
+~~~~text
+For the population objective, the sum of all 81 removal losses fell from 3,507.236 on normal roads to 2,770.279 on event roads. Among the 20 highest-ranked bases on event roads (Table 5), 19 gained share, but only nine had larger removal losses. At Yatsushiro Fire Station, removal loss fell from 214.001 to 210.646 even as its share rose from 6.102% to 7.604% (+1.502 percentage points). By contrast, at the Yatsushiro Shinkai branch, both removal loss (161.833 to 163.490) and share (4.614% to 5.902%) increased.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Event"
+     - After: "For"
+  2. `replace`
+     - Before: "disruption"
+     - After: "the"
+  3. `replace`
+     - Before: "increased"
+     - After: "population"
+  4. `replace`
+     - Before: "dependence"
+     - After: "objective, the sum of all 81 removal losses fell from 3,507.236"
+  5. `replace`
+     - Before: "most"
+     - After: "normal"
+  6. `replace`
+     - Before: "of"
+     - After: "roads to 2,770.279 on event roads. Among"
+  7. `replace`
+     - Before: "leading"
+     - After: "20 highest-ranked"
+  8. `insert`
+     - Before: ""
+     - After: " on event roads (Table 5), 19 gained share"
+  9. `replace`
+     - Before: "the"
+     - After: "only"
+  10. `replace`
+     - Before: "magnitude"
+     - After: "nine"
+  11. `replace`
+     - Before: "varied"
+     - After: "had"
+  12. `replace`
+     - Before: "by"
+     - After: "larger"
+  13. `replace`
+     - Before: "network"
+     - After: "removal"
+  14. `replace`
+     - Before: "context"
+     - After: "losses"
+  15. `insert`
+     - Before: ""
+     - After: " At"
+  16. `insert`
+     - Before: ""
+     - After: ", removal loss fell from 214.001 to 210.646 even as its share"
+  17. `delete`
+     - Before: "a "
+     - After: ""
+  18. `delete`
+     - Before: " normal-road loss share"
+     - After: ""
+  19. `replace`
+     - Before: "under event roads, an increase of "
+     - After: "(+"
+  20. `insert`
+     - Before: ""
+     - After: ")"
+  21. `replace`
+     - Before: "Aso"
+     - After: "By"
+  22. `replace`
+     - Before: "Central"
+     - After: "contrast,"
+  23. `replace`
+     - Before: "Fire Station and"
+     - After: "at"
+  24. `delete`
+     - Before: " also showed increases above one percentage point"
+     - After: ""
+  25. `replace`
+     - Before: "whereas"
+     - After: "both"
+  26. `replace`
+     - Before: "Hitoyoshi"
+     - After: "removal"
+  27. `delete`
+     - Before: "–"
+     - After: ""
+  28. `delete`
+     - Before: "Shimokuma"
+     - After: ""
+  29. `replace`
+     - Before: "Central"
+     - After: "loss"
+  30. `replace`
+     - Before: "Fire"
+     - After: "(161.833"
+  31. `replace`
+     - Before: "Station"
+     - After: "to"
+  32. `replace`
+     - Before: "decreased"
+     - After: "163.490)"
+  33. `replace`
+     - Before: "by"
+     - After: "and"
+  34. `replace`
+     - Before: "0"
+     - After: "share (4"
+  35. `replace`
+     - Before: "319"
+     - After: "614%"
+  36. `replace`
+     - Before: "percentage"
+     - After: "to"
+  37. `replace`
+     - Before: "points"
+     - After: "5"
+  38. `insert`
+     - Before: ""
+     - After: "902%) increased."
+
+### P04
+
+- Location: Figure 4 > Note
+- Reason: 明确两个面板只画份额，原图、排序、色标和图题不动。
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:27:58Z
+- Author: Kila
+- Markup SHA-256 before: `5947e159fd25b336c7c8a3c5c5b6265f620a34c443ea40fe503296dc09635f7e`
+- Markup SHA-256 after: `411a1fb1670441f44b0f036b567fac465509c431c7a2c2b40446b4d195ef216c`
+- Revision IDs: `998, 999, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192758938731.reviewer-1-comment-8.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c21d00426c037a67b0fba1fabff610e453e3a2a5424274c5287e40c65ce00d46`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Note: Panel a maps each eligible fire base by its event-road share of leave-one-out system loss. Panel b compares normal-road and event-disrupted-road loss shares for the 20 most consequential bases under the event-specific scenario.
+~~~~
+
+- After:
+
+~~~~text
+Note: For the population objective, panel a maps each base’s share of summed removal losses on event roads. Panel b compares shares on normal and event roads for the 20 bases with the largest event-road shares. Each road scenario has its own denominator, so a larger share does not necessarily mean a larger removal loss (Table 5).
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Panel"
+     - After: "For the population objective, panel"
+  2. `replace`
+     - Before: "eligible fire base by its event-road"
+     - After: "base’s"
+  3. `replace`
+     - Before: "leave-one-out"
+     - After: "summed"
+  4. `replace`
+     - Before: "system"
+     - After: "removal"
+  5. `replace`
+     - Before: "loss"
+     - After: "losses on event roads"
+  6. `replace`
+     - Before: "normal-road"
+     - After: "shares on normal"
+  7. `replace`
+     - Before: "event-disrupted-road"
+     - After: "event"
+  8. `replace`
+     - Before: "loss shares"
+     - After: "roads"
+  9. `delete`
+     - Before: "most consequential "
+     - After: ""
+  10. `replace`
+     - Before: "under"
+     - After: "with"
+  11. `replace`
+     - Before: "event-specific"
+     - After: "largest event-road shares. Each road"
+  12. `insert`
+     - Before: ""
+     - After: " has its own denominator, so a larger share does not necessarily mean a larger removal loss (Table 5)"
+
+### P05-01
+
+- Location: Table 5, row 2, column 8 (Yatsushiro Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:27:59Z
+- Author: Kila
+- Markup SHA-256 before: `411a1fb1670441f44b0f036b567fac465509c431c7a2c2b40446b4d195ef216c`
+- Markup SHA-256 after: `1a56e408a580055f064d1cab19324201e1e44acf333c139bcd0cc3cdcaffcbba`
+- Revision IDs: `1020, 1021, 1022, 1023`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192759430483.reviewer-1-comment-8.P05-01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.751
+~~~~
+
+- After:
+
+~~~~text
+214.001
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "214"
+  2. `replace`
+     - Before: "751"
+     - After: "001"
+
+### P05-02
+
+- Location: Table 5, row 2, column 9 (Yatsushiro Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:27:59Z
+- Author: Kila
+- Markup SHA-256 before: `1a56e408a580055f064d1cab19324201e1e44acf333c139bcd0cc3cdcaffcbba`
+- Markup SHA-256 after: `00d7e17d08943670125d3168f99530568ae017bb85c9caf368f3949b68468989`
+- Revision IDs: `1024, 1025`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192759934173.reviewer-1-comment-8.P05-02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+210.646
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "210.646"
+
+### P05-03
+
+- Location: Table 5, row 3, column 8 (Yatsushiro FS — Shinkai branch)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:00Z
+- Author: Kila
+- Markup SHA-256 before: `00d7e17d08943670125d3168f99530568ae017bb85c9caf368f3949b68468989`
+- Markup SHA-256 after: `8448ae16138029dcddab8ebfe759fb44c83c1c5ab5cf449a6a874aec1a487726`
+- Revision IDs: `1026, 1027, 1028, 1029`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192800436892.reviewer-1-comment-8.P05-03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.644
+~~~~
+
+- After:
+
+~~~~text
+161.833
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "161"
+  2. `replace`
+     - Before: "644"
+     - After: "833"
+
+### P05-04
+
+- Location: Table 5, row 3, column 9 (Yatsushiro FS — Shinkai branch)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:00Z
+- Author: Kila
+- Markup SHA-256 before: `8448ae16138029dcddab8ebfe759fb44c83c1c5ab5cf449a6a874aec1a487726`
+- Markup SHA-256 after: `2d9139665fab762055368506bd884db22bcc71bdb3d734d39a768f253f165129`
+- Revision IDs: `1030, 1031`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192800948284.reviewer-1-comment-8.P05-04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+163.490
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "163.490"
+
+### P05-05
+
+- Location: Table 5, row 4, column 8 (Tamana FS — West branch)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:01Z
+- Author: Kila
+- Markup SHA-256 before: `2d9139665fab762055368506bd884db22bcc71bdb3d734d39a768f253f165129`
+- Markup SHA-256 after: `526e29bebf94e9374ec6b9d68c74b48b679e3e836b2c8ffd8ee8a8b92e8a976c`
+- Revision IDs: `1032, 1033, 1034, 1035`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192801460891.reviewer-1-comment-8.P05-05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.303
+~~~~
+
+- After:
+
+~~~~text
+130.897
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "130"
+  2. `replace`
+     - Before: "303"
+     - After: "897"
+
+### P05-06
+
+- Location: Table 5, row 4, column 9 (Tamana FS — West branch)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:01Z
+- Author: Kila
+- Markup SHA-256 before: `526e29bebf94e9374ec6b9d68c74b48b679e3e836b2c8ffd8ee8a8b92e8a976c`
+- Markup SHA-256 after: `fcb15690cb1dc379211d77d32d71e2ba7af1cc700cae2f3cf5fd1fc0101181a4`
+- Revision IDs: `1036, 1037`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192802006947.reviewer-1-comment-8.P05-06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+120.199
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "120.199"
+
+### P05-07
+
+- Location: Table 5, row 5, column 8 (Arao Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:02Z
+- Author: Kila
+- Markup SHA-256 before: `fcb15690cb1dc379211d77d32d71e2ba7af1cc700cae2f3cf5fd1fc0101181a4`
+- Markup SHA-256 after: `4b94fa7158bd3b7162bb41f4487ad22062c7ac07c09d1cc26adcb9bfbcc39b24`
+- Revision IDs: `1038, 1039, 1040, 1041`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192802525228.reviewer-1-comment-8.P05-07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.168
+~~~~
+
+- After:
+
+~~~~text
+115.538
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "115"
+  2. `replace`
+     - Before: "168"
+     - After: "538"
+
+### P05-08
+
+- Location: Table 5, row 5, column 9 (Arao Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:03Z
+- Author: Kila
+- Markup SHA-256 before: `4b94fa7158bd3b7162bb41f4487ad22062c7ac07c09d1cc26adcb9bfbcc39b24`
+- Markup SHA-256 after: `c06de3b0ced60c8f0f415cad3e260644cfd1723c52f9bc8879c477ddafbb8e05`
+- Revision IDs: `1042, 1043`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192803207651.reviewer-1-comment-8.P05-08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+100.574
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "100.574"
+
+### P05-09
+
+- Location: Table 5, row 6, column 8 (Uki Regional North Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:03Z
+- Author: Kila
+- Markup SHA-256 before: `c06de3b0ced60c8f0f415cad3e260644cfd1723c52f9bc8879c477ddafbb8e05`
+- Markup SHA-256 after: `31c6bfacb6e285305cb279af49795c00749ac7464b78ccd3690e3b610274434c`
+- Revision IDs: `1044, 1045, 1046, 1047`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192803732202.reviewer-1-comment-8.P05-09.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.405
+~~~~
+
+- After:
+
+~~~~text
+90.933
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "90"
+  2. `replace`
+     - Before: "405"
+     - After: "933"
+
+### P05-10
+
+- Location: Table 5, row 6, column 9 (Uki Regional North Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:04Z
+- Author: Kila
+- Markup SHA-256 before: `31c6bfacb6e285305cb279af49795c00749ac7464b78ccd3690e3b610274434c`
+- Markup SHA-256 after: `1e9cd7fa18a6a739ac9515c8bf526f8502f95bbdaa209c2ddc26f4ab8bce11aa`
+- Revision IDs: `1048, 1049`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192804246944.reviewer-1-comment-8.P05-10.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+94.260
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "94.260"
+
+### P05-11
+
+- Location: Table 5, row 7, column 8 (Arao FS — Midorigaoka branch)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:04Z
+- Author: Kila
+- Markup SHA-256 before: `1e9cd7fa18a6a739ac9515c8bf526f8502f95bbdaa209c2ddc26f4ab8bce11aa`
+- Markup SHA-256 after: `3b3de48087c10d5205376093d61f809368a4186955bb27eb83d720f47d28b983`
+- Revision IDs: `1050, 1051, 1052, 1053`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192804762537.reviewer-1-comment-8.P05-11.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.193
+~~~~
+
+- After:
+
+~~~~text
+103.520
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "103"
+  2. `replace`
+     - Before: "193"
+     - After: "520"
+
+### P05-12
+
+- Location: Table 5, row 7, column 9 (Arao FS — Midorigaoka branch)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:05Z
+- Author: Kila
+- Markup SHA-256 before: `3b3de48087c10d5205376093d61f809368a4186955bb27eb83d720f47d28b983`
+- Markup SHA-256 after: `25417f0b1469d9f49d38c8d51bcf42e8c9372a587f13a98c23d1ab9a7ac604d8`
+- Revision IDs: `1054, 1055`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192805305321.reviewer-1-comment-8.P05-12.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+92.448
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "92.448"
+
+### P05-13
+
+- Location: Table 5, row 8, column 8 (Aso Central Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:05Z
+- Author: Kila
+- Markup SHA-256 before: `25417f0b1469d9f49d38c8d51bcf42e8c9372a587f13a98c23d1ab9a7ac604d8`
+- Markup SHA-256 after: `249b385c55c669c0efc8e7fcb36bdff88e6c193a9dd82951adaee9b2ac4e7dba`
+- Revision IDs: `1056, 1057, 1058, 1059`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192805800521.reviewer-1-comment-8.P05-13.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.647
+~~~~
+
+- After:
+
+~~~~text
+67.803
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "67"
+  2. `replace`
+     - Before: "647"
+     - After: "803"
+
+### P05-14
+
+- Location: Table 5, row 8, column 9 (Aso Central Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:06Z
+- Author: Kila
+- Markup SHA-256 before: `249b385c55c669c0efc8e7fcb36bdff88e6c193a9dd82951adaee9b2ac4e7dba`
+- Markup SHA-256 after: `f131fba5bd4425a39695cbf7fa7c44ee77ad5a5e67d6fe1217a9130ae645ad24`
+- Revision IDs: `1060, 1061`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192806254692.reviewer-1-comment-8.P05-14.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+89.386
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "89.386"
+
+### P05-15
+
+- Location: Table 5, row 9, column 8 (Uki Regional South Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:06Z
+- Author: Kila
+- Markup SHA-256 before: `f131fba5bd4425a39695cbf7fa7c44ee77ad5a5e67d6fe1217a9130ae645ad24`
+- Markup SHA-256 after: `1fb8b8455c5acdb1f294b760eec8766c67d727b86306532df424335eb70d87bf`
+- Revision IDs: `1062, 1063, 1064, 1065`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192806734861.reviewer-1-comment-8.P05-15.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.446
+~~~~
+
+- After:
+
+~~~~text
+79.225
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "79"
+  2. `replace`
+     - Before: "446"
+     - After: "225"
+
+### P05-16
+
+- Location: Table 5, row 9, column 9 (Uki Regional South Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:07Z
+- Author: Kila
+- Markup SHA-256 before: `1fb8b8455c5acdb1f294b760eec8766c67d727b86306532df424335eb70d87bf`
+- Markup SHA-256 after: `d464957525f23ffa18b12a244bf19c35a0f8e0831863b0e3d9b78be0377815e4`
+- Revision IDs: `1066, 1067`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192807242472.reviewer-1-comment-8.P05-16.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+87.282
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "87.282"
+
+### P05-17
+
+- Location: Table 5, row 10, column 8 (Kamikuma Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:07Z
+- Author: Kila
+- Markup SHA-256 before: `d464957525f23ffa18b12a244bf19c35a0f8e0831863b0e3d9b78be0377815e4`
+- Markup SHA-256 after: `ea8e6d789670bcd73f43f5cf51e66c235d3ad9d507640ef89c1c65c1c53a0e36`
+- Revision IDs: `1068, 1069, 1070, 1071`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192807718289.reviewer-1-comment-8.P05-17.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.500
+~~~~
+
+- After:
+
+~~~~text
+70.049
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "70"
+  2. `replace`
+     - Before: "500"
+     - After: "049"
+
+### P05-18
+
+- Location: Table 5, row 10, column 9 (Kamikuma Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:08Z
+- Author: Kila
+- Markup SHA-256 before: `ea8e6d789670bcd73f43f5cf51e66c235d3ad9d507640ef89c1c65c1c53a0e36`
+- Markup SHA-256 after: `3b92ff368f7416520119372957030ef61d635b214c73759b8673309317a3f0b2`
+- Revision IDs: `1072, 1073`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192808196473.reviewer-1-comment-8.P05-18.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+83.052
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "83.052"
+
+### P05-19
+
+- Location: Table 5, row 11, column 8 (Kumamoto Central FS — Kusu branch)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:08Z
+- Author: Kila
+- Markup SHA-256 before: `3b92ff368f7416520119372957030ef61d635b214c73759b8673309317a3f0b2`
+- Markup SHA-256 after: `79935a74c8a65f41fb6ceb39126d7f591b21df0ef50e971318b741ffeabec212`
+- Revision IDs: `1074, 1075, 1076, 1077`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192808644918.reviewer-1-comment-8.P05-19.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.575
+~~~~
+
+- After:
+
+~~~~text
+60.079
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "60"
+  2. `replace`
+     - Before: "575"
+     - After: "079"
+
+### P05-20
+
+- Location: Table 5, row 11, column 9 (Kumamoto Central FS — Kusu branch)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:09Z
+- Author: Kila
+- Markup SHA-256 before: `79935a74c8a65f41fb6ceb39126d7f591b21df0ef50e971318b741ffeabec212`
+- Markup SHA-256 after: `b51ea57396c296d8c7e1bde2e9f0c85d77dcd74173b4466d0184a7c7cc31c9e7`
+- Revision IDs: `1078, 1079`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192809097318.reviewer-1-comment-8.P05-20.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+79.301
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "79.301"
+
+### P05-21
+
+- Location: Table 5, row 12, column 8 (Kagami Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:09Z
+- Author: Kila
+- Markup SHA-256 before: `b51ea57396c296d8c7e1bde2e9f0c85d77dcd74173b4466d0184a7c7cc31c9e7`
+- Markup SHA-256 after: `11670260a4d4ed33a8b96d023ba39d3091aedfdaa99bc4600cd5b092882af4d1`
+- Revision IDs: `1080, 1081, 1082, 1083`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192809544737.reviewer-1-comment-8.P05-21.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.164
+~~~~
+
+- After:
+
+~~~~text
+87.234
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "87"
+  2. `replace`
+     - Before: "164"
+     - After: "234"
+
+### P05-22
+
+- Location: Table 5, row 12, column 9 (Kagami Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:09Z
+- Author: Kila
+- Markup SHA-256 before: `11670260a4d4ed33a8b96d023ba39d3091aedfdaa99bc4600cd5b092882af4d1`
+- Markup SHA-256 after: `ed0f913c59a85ae912ad95223dde983dc54f1adc9a1c63a865c0ae65763e4985`
+- Revision IDs: `1084, 1085`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192810027529.reviewer-1-comment-8.P05-22.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+77.965
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "77.965"
+
+### P05-23
+
+- Location: Table 5, row 13, column 8 (Tamana Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:10Z
+- Author: Kila
+- Markup SHA-256 before: `ed0f913c59a85ae912ad95223dde983dc54f1adc9a1c63a865c0ae65763e4985`
+- Markup SHA-256 after: `35d8626df863f593b5c6bafb02f87434a708977625eda9788a740238b51bb83b`
+- Revision IDs: `1086, 1087, 1088, 1089`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192810505989.reviewer-1-comment-8.P05-23.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.046
+~~~~
+
+- After:
+
+~~~~text
+86.883
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "86"
+  2. `replace`
+     - Before: "046"
+     - After: "883"
+
+### P05-24
+
+- Location: Table 5, row 13, column 9 (Tamana Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:10Z
+- Author: Kila
+- Markup SHA-256 before: `35d8626df863f593b5c6bafb02f87434a708977625eda9788a740238b51bb83b`
+- Markup SHA-256 after: `1827e66f390110d1a46333c9463d82f82c50553f31ad407a9add685c2c9d7ab2`
+- Revision IDs: `1090, 1091`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192810953996.reviewer-1-comment-8.P05-24.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+71.177
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "71.177"
+
+### P05-25
+
+- Location: Table 5, row 14, column 8 (Izumigaoka Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:11Z
+- Author: Kila
+- Markup SHA-256 before: `1827e66f390110d1a46333c9463d82f82c50553f31ad407a9add685c2c9d7ab2`
+- Markup SHA-256 after: `506862f4d4aab4c765243d5ad94a5f9bae00c3232254e0e714880652504b6559`
+- Revision IDs: `1092, 1093, 1094, 1095`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192811438651.reviewer-1-comment-8.P05-25.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.354
+~~~~
+
+- After:
+
+~~~~text
+63.674
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "63"
+  2. `replace`
+     - Before: "354"
+     - After: "674"
+
+### P05-26
+
+- Location: Table 5, row 14, column 9 (Izumigaoka Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:11Z
+- Author: Kila
+- Markup SHA-256 before: `506862f4d4aab4c765243d5ad94a5f9bae00c3232254e0e714880652504b6559`
+- Markup SHA-256 after: `2b873259db158515514d413196096bec0ed928289dfac6f9dd6640fecc1a0939`
+- Revision IDs: `1096, 1097`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192811916804.reviewer-1-comment-8.P05-26.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+69.895
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "69.895"
+
+### P05-27
+
+- Location: Table 5, row 15, column 8 (Arao FS — Nagasu branch)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:12Z
+- Author: Kila
+- Markup SHA-256 before: `2b873259db158515514d413196096bec0ed928289dfac6f9dd6640fecc1a0939`
+- Markup SHA-256 after: `06879bcc92a57ed4767c2a862ccd6282181de074cebf182e37279ff131d55f58`
+- Revision IDs: `1098, 1099, 1100, 1101`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192812432873.reviewer-1-comment-8.P05-27.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.250
+~~~~
+
+- After:
+
+~~~~text
+70.170
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "70"
+  2. `replace`
+     - Before: "250"
+     - After: "170"
+
+### P05-28
+
+- Location: Table 5, row 15, column 9 (Arao FS — Nagasu branch)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:12Z
+- Author: Kila
+- Markup SHA-256 before: `06879bcc92a57ed4767c2a862ccd6282181de074cebf182e37279ff131d55f58`
+- Markup SHA-256 after: `3630f5ce07924240cf12f92447b53c6714111be720fa0372dbfb2449f48f3f6e`
+- Revision IDs: `1102, 1103`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192812919129.reviewer-1-comment-8.P05-28.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+69.303
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "69.303"
+
+### P05-29
+
+- Location: Table 5, row 16, column 8 (Kumamoto East FS — Oyama branch)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:13Z
+- Author: Kila
+- Markup SHA-256 before: `3630f5ce07924240cf12f92447b53c6714111be720fa0372dbfb2449f48f3f6e`
+- Markup SHA-256 after: `6a4e9eb6c539977a15017a3cfe5ac8e05911d6773bfb073cf01b5872af0a0a33`
+- Revision IDs: `1104, 1105, 1106, 1107`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192813399241.reviewer-1-comment-8.P05-29.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.309
+~~~~
+
+- After:
+
+~~~~text
+63.242
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "63"
+  2. `replace`
+     - Before: "309"
+     - After: "242"
+
+### P05-30
+
+- Location: Table 5, row 16, column 9 (Kumamoto East FS — Oyama branch)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:13Z
+- Author: Kila
+- Markup SHA-256 before: `6a4e9eb6c539977a15017a3cfe5ac8e05911d6773bfb073cf01b5872af0a0a33`
+- Markup SHA-256 after: `fc645b17e56d805adf1819319d2fc3d9e645d0a3baf325964164447c86f36e7e`
+- Revision IDs: `1108, 1109`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192813849237.reviewer-1-comment-8.P05-30.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+67.088
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "67.088"
+
+### P05-31
+
+- Location: Table 5, row 17, column 8 (Kikuchi Regional South Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:14Z
+- Author: Kila
+- Markup SHA-256 before: `fc645b17e56d805adf1819319d2fc3d9e645d0a3baf325964164447c86f36e7e`
+- Markup SHA-256 after: `7fdbb152917452eeb7d06d830c832bcae7d06fe3c102112f8c9a5a7e1c556ea0`
+- Revision IDs: `1110, 1111, 1112, 1113`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192814333042.reviewer-1-comment-8.P05-31.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.191
+~~~~
+
+- After:
+
+~~~~text
+71.476
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "71"
+  2. `replace`
+     - Before: "191"
+     - After: "476"
+
+### P05-32
+
+- Location: Table 5, row 17, column 9 (Kikuchi Regional South Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:14Z
+- Author: Kila
+- Markup SHA-256 before: `7fdbb152917452eeb7d06d830c832bcae7d06fe3c102112f8c9a5a7e1c556ea0`
+- Markup SHA-256 after: `0c3645e6dfa1ed5a923ad9e93e74a7774cfe60ccd2311f60effbe710a80251c3`
+- Revision IDs: `1114, 1115`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192814816773.reviewer-1-comment-8.P05-32.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+67.054
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "67.054"
+
+### P05-33
+
+- Location: Table 5, row 18, column 8 (Hitoyoshi–Shimokuma Central Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:15Z
+- Author: Kila
+- Markup SHA-256 before: `0c3645e6dfa1ed5a923ad9e93e74a7774cfe60ccd2311f60effbe710a80251c3`
+- Markup SHA-256 after: `82d5039a85026bc2f225880d71b27a9ae1b3053b2f96e62f94b3872dd1c93e24`
+- Revision IDs: `1116, 1117, 1118, 1119`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192815288736.reviewer-1-comment-8.P05-33.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.160
+~~~~
+
+- After:
+
+~~~~text
+90.153
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "90"
+  2. `replace`
+     - Before: "160"
+     - After: "153"
+
+### P05-34
+
+- Location: Table 5, row 18, column 9 (Hitoyoshi–Shimokuma Central Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:15Z
+- Author: Kila
+- Markup SHA-256 before: `82d5039a85026bc2f225880d71b27a9ae1b3053b2f96e62f94b3872dd1c93e24`
+- Markup SHA-256 after: `8c7fa29925e8820ea842d2f8c7dcac1440840effdfb3f492433e0691efdeb5c2`
+- Revision IDs: `1120, 1121`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192815731528.reviewer-1-comment-8.P05-34.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↓
+~~~~
+
+- After:
+
+~~~~text
+62.364
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↓"
+     - After: "62.364"
+
+### P05-35
+
+- Location: Table 5, row 19, column 8 (Kumamoto East Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:16Z
+- Author: Kila
+- Markup SHA-256 before: `8c7fa29925e8820ea842d2f8c7dcac1440840effdfb3f492433e0691efdeb5c2`
+- Markup SHA-256 after: `0e4c0386a8c6e86eff0e083682f9241e22e43295a6bbac1f40094e4d5b53b95c`
+- Revision IDs: `1122, 1123, 1124, 1125`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192816212319.reviewer-1-comment-8.P05-35.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.235
+~~~~
+
+- After:
+
+~~~~text
+60.780
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "60"
+  2. `replace`
+     - Before: "235"
+     - After: "780"
+
+### P05-36
+
+- Location: Table 5, row 19, column 9 (Kumamoto East Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:16Z
+- Author: Kila
+- Markup SHA-256 before: `0e4c0386a8c6e86eff0e083682f9241e22e43295a6bbac1f40094e4d5b53b95c`
+- Markup SHA-256 after: `6dabf03cb60daa4d9a0dc8804189febd0acd3a132683c6d6fe885d2b77c19345`
+- Revision IDs: `1126, 1127`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192816693187.reviewer-1-comment-8.P05-36.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+61.021
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "61.021"
+
+### P05-37
+
+- Location: Table 5, row 20, column 8 (Amakusa Central Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:17Z
+- Author: Kila
+- Markup SHA-256 before: `6dabf03cb60daa4d9a0dc8804189febd0acd3a132683c6d6fe885d2b77c19345`
+- Markup SHA-256 after: `a6fd16b5a211c93641d4989a5ea4c59e22d4d45c2ef6a4faed84271b74be19f4`
+- Revision IDs: `1128, 1129, 1130, 1131`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192817207175.reviewer-1-comment-8.P05-37.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.029
+~~~~
+
+- After:
+
+~~~~text
+68.940
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "68"
+  2. `replace`
+     - Before: "029"
+     - After: "940"
+
+### P05-38
+
+- Location: Table 5, row 20, column 9 (Amakusa Central Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:17Z
+- Author: Kila
+- Markup SHA-256 before: `a6fd16b5a211c93641d4989a5ea4c59e22d4d45c2ef6a4faed84271b74be19f4`
+- Markup SHA-256 after: `90a697c855880677a8424741f05aa03a9421ea3d0b24c692f4122575d83c107f`
+- Revision IDs: `1132, 1133`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192817652616.reviewer-1-comment-8.P05-38.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+56.049
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "56.049"
+
+### P05-39
+
+- Location: Table 5, row 21, column 8 (Kikuchi Regional North Fire Station)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:18Z
+- Author: Kila
+- Markup SHA-256 before: `90a697c855880677a8424741f05aa03a9421ea3d0b24c692f4122575d83c107f`
+- Markup SHA-256 after: `31318f433c2425cece1aaed6e1ee28a5aed1f69df1ca7ca59bc2613df0f9f541`
+- Revision IDs: `1134, 1135, 1136, 1137`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192818134355.reviewer-1-comment-8.P05-39.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+0.064
+~~~~
+
+- After:
+
+~~~~text
+65.127
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "0"
+     - After: "65"
+  2. `replace`
+     - Before: "064"
+     - After: "127"
+
+### P05-40
+
+- Location: Table 5, row 21, column 9 (Kikuchi Regional North Fire Station)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:18Z
+- Author: Kila
+- Markup SHA-256 before: `31318f433c2425cece1aaed6e1ee28a5aed1f69df1ca7ca59bc2613df0f9f541`
+- Markup SHA-256 after: `19ee3275454803606aaf4e2532af7a4340bf26327b953c4ca1f3d9d6c2231943`
+- Revision IDs: `1138, 1139`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192818549419.reviewer-1-comment-8.P05-40.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5b211c1bf2dffdbd8b15bcdebbe471d903db421cbec51833ed934d3db4e28b0a`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+↑
+~~~~
+
+- After:
+
+~~~~text
+54.983
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "↑"
+     - After: "54.983"
+
+### P05-41
+
+- Location: Table 5, row 1, column 8 (heading)
+- Reason: Report the raw population-weighted removal loss under normal roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:18Z
+- Author: Kila
+- Markup SHA-256 before: `19ee3275454803606aaf4e2532af7a4340bf26327b953c4ca1f3d9d6c2231943`
+- Markup SHA-256 after: `59c80d0676899f6cced014aeb7c467d255049c405d5b1471aa1d60c2288c1647`
+- Revision IDs: `1140, 1141, 1142, 1143`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192819028487.reviewer-1-comment-8.P05-41.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `771c9ca03e3fb9a42ede45014756065ce1a8b12ac4b670a87d6dfdccf49fc4be`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Two-Scenario
+IQR (pp)
+~~~~
+
+- After:
+
+~~~~text
+Normal
+loss
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Two-Scenario"
+     - After: "Normal"
+  2. `replace`
+     - Before: "IQR (pp)"
+     - After: "loss"
+
+### P05-42
+
+- Location: Table 5, row 1, column 9 (heading)
+- Reason: Report the raw population-weighted removal loss under event roads alongside within-scenario shares.
+- Kila decisions: KILA-D-20261221-041, KILA-D-20261221-042
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T10:28:19Z
+- Author: Kila
+- Markup SHA-256 before: `59c80d0676899f6cced014aeb7c467d255049c405d5b1471aa1d60c2288c1647`
+- Markup SHA-256 after: `9e9340717b941659642e4524c07e44a0610d3b80b864a7371bcf88ee382d63b2`
+- Revision IDs: `1144, 1145, 1146, 1147`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T192819512163.reviewer-1-comment-8.P05-42.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `771c9ca03e3fb9a42ede45014756065ce1a8b12ac4b670a87d6dfdccf49fc4be`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Road
+Effect
+~~~~
+
+- After:
+
+~~~~text
+Event
+loss
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Road"
+     - After: "Event"
+  2. `replace`
+     - Before: "Effect"
+     - After: "loss"
+
