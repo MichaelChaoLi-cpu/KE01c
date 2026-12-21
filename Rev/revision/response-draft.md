@@ -278,10 +278,17 @@ The Results section now reports population coverage at all three thresholds, dis
 Eq. (5) defines a length-dependent closure probability qs(λd) and calibrates λd to a nominal failed-length share d = 3%. Why 3%? Is this based on the event, on a generic fragility curve, or on a sensitivity choice?
 
 **Response:**
-response content
+Thank you for asking how we chose 3%. We selected it as the intermediate scenario between 1% and 5%, not as an estimate of damage from the Kumamoto earthquake or a value derived from a generic fragility curve. In Equation (5), we set the target share of failed road length and solve for the failure intensity that yields that share in expectation.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Methods section now explains this distinction immediately before Equation (5):
+
+"We use 3% as the midpoint of the 1%, 3%, and 5% sensitivity levels and reserve 10% for a stress test. The 3% target is a study design choice, not an estimate from earthquake observations or a fragility curve. We calibrate the failure intensity to this target using the total eligible road length before applying the event mask."
+(Page 17, Lines 360–363)
+
+The Results section also explains why the 3% target does not imply a further 3% loss of road length. Some simulated failures affect roads already excluded under the event scenario:
+
+"Under the independent 3% scenario, 22.96% of the expected failed length overlapped with roads already excluded by the event mask. The expected additional loss was therefore 2.31% of the original eligible road length, or 2.83% of the length still available after the exclusions (Appendix Table B1)."
+(Page 26, Lines 535–538)
 
 ## Comment 4
 

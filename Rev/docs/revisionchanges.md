@@ -2991,3 +2991,79 @@ Mean coverage was 78.58% under the 1% input, 78.04% under the formal 3% case, 77
      - Before: ""
      - After: " At 5, 10, and 15 minutes, population-weighted coverage in the formal 3% case was 55.74%, 78.04%, and 81.63%, respectively. On the fixed event road network, the corresponding population shares within reach of at least one base were 56.66%, 78.80%, and 82.25%. The shares within reach of at least two bases were 19.90%, 58.60%, and 72.56%."
 
+## reviewer-2/comment-3
+
+### P01
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, immediately before Equation (5)
+- Reason: 解释为何用 3%，以及设定的是目标长度份额，求解的是单位长度强度。
+- Kila decisions: KILA-D-20261221-020
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T04:12:37Z
+- Author: Kila
+- Markup SHA-256 before: `fd3391d91276c3d9f24df747e98165e71259ebfa6a8f9b14271de506336675cd`
+- Markup SHA-256 after: `f5f2c7826be6224ba7e808bc242663286328b7b63811d623eff88a744ae605f8`
+- Revision IDs: `596`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T131250382023.reviewer-2-comment-3.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The formal length-dependent case uses a 3% nominal input and 1,000 replicates; alternative mechanisms and severity paths are sensitivity scenarios rather than observed failure probabilities.
+~~~~
+
+- After:
+
+~~~~text
+The formal length-dependent case uses a 3% nominal input and 1,000 replicates; alternative mechanisms and severity paths are sensitivity scenarios rather than observed failure probabilities. We use 3% as the midpoint of the 1%, 3%, and 5% sensitivity levels and reserve 10% for a stress test. The 3% target is a study design choice, not an estimate from earthquake observations or a fragility curve. We calibrate the failure intensity to this target using the total eligible road length before applying the event mask.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We use 3% as the midpoint of the 1%, 3%, and 5% sensitivity levels and reserve 10% for a stress test. The 3% target is a study design choice, not an estimate from earthquake observations or a fragility curve. We calibrate the failure intensity to this target using the total eligible road length before applying the event mask."
+
+### P02
+
+- Location: Results > Post-Earthquake Fire-Service Accessibility and Reliability, before the comparison of population coverage across road inputs
+- Reason: 用已有表 B1 说明同一新增失能长度的两个分母，防止把 3% 当成净新增损失。
+- Kila decisions: KILA-D-20261221-020
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T04:13:17Z
+- Author: Kila
+- Markup SHA-256 before: `f5f2c7826be6224ba7e808bc242663286328b7b63811d623eff88a744ae605f8`
+- Markup SHA-256 after: `d0986efc492b0c68b6dfa996811619de08c558db939702e94e90ffecc00e1c91`
+- Revision IDs: `597`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T131340032633.reviewer-2-comment-3.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Population-weighted timely response declined gradually as the nominal length-dependent road input increased.
+~~~~
+
+- After:
+
+~~~~text
+Under the independent 3% scenario, 22.96% of the expected failed length overlapped with roads already excluded by the event mask. The expected additional loss was therefore 2.31% of the original eligible road length, or 2.83% of the length still available after the exclusions (Appendix Table B1). Population-weighted timely response declined gradually as the nominal length-dependent road input increased.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Under the independent 3% scenario, 22.96% of the expected failed length overlapped with roads already excluded by the event mask. The expected additional loss was therefore 2.31% of the original eligible road length, or 2.83% of the length still available after the exclusions (Appendix Table B1). "
+
