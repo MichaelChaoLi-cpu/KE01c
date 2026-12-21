@@ -115,10 +115,27 @@ The Discussion now distinguishes the ability of other bases to maintain access f
 Equation (3) assigns a water-supply penalty of 1 to affected areas and 0 elsewhere. Please explain how the boundaries of the affected areas were determined and quantify the overlap among the sets of high-consequence grid cells under three water-supply conditions: normal supply, partial disruption, and complete unavailability.
 
 **Response:**
-response content
+Thank you for asking how we define the affected area and how much the high-consequence cells overlap across water-supply scenarios. We clarify the boundary in the Methods, summarize the overlap in the Results, and report all three pairwise comparisons and the three-way intersection in Table B2 of the separate Appendix.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The reported disruptions motivate the stress test, but they do not establish a ward-wide outage. The Methods now state:
+
+"Kumamoto City reports describe water disruptions in the Jonan area of Minami Ward but do not establish the extent of hydrant failure. We therefore use the ward’s 2025 administrative boundary as a proxy for the stress test. Under network water unavailability, we assign a penalty of 1 to cells whose centroids fall inside the ward (2,985 of 62,945 populated cells) and 0 elsewhere. This assumption does not imply that all hydrants in the ward failed."
+(Pages 14–15, Lines 302–307)
+
+We hold the event-specific road network and the ward boundary fixed. Of the cells in the top decile under normal supply, 5,275 of 6,295 for population, 5,287 of 6,295 for older-population vulnerability, and 337 of 571 for critical facilities remain in the top decile under both disruption scenarios. The Results summarize the contrast:
+
+"With event-specific road conditions held fixed, top-decile membership varies most for the critical-facility objective. The share of top-decile cells common to all three water scenarios is 59.0% for critical facilities, 83.8% for population, and 84.0% for older-population vulnerability (Table B2 in the separate Appendix)."
+(Page 25, Lines 532–536)
+
+Appendix B defines partial disruption as an intermediate penalty rather than an estimate of the proportion of failed hydrants:
+
+"Inside the ward, the penalty is 0 for normal supply, 0.5 for partial disruption, and 1 for complete unavailability of network water. Outside the ward, it remains 0. The midpoint represents half the full penalty, not a measured loss of supply or a fraction of failed hydrants."
+(Page 3, Lines 44–47)
+
+For normal supply versus complete unavailability, the Jaccard indices are 0.721, 0.724, and 0.419 for the population, older-population vulnerability, and critical-facility objectives, respectively. The note to Table B2 in the separate Appendix distinguishes pairwise similarity from the percentage common to all three scenarios:
+
+"Each pairwise column reports the number of cells selected in both scenarios, followed by the Jaccard index (intersection divided by union) in parentheses. The last column reports the number selected in all three scenarios and its percentage of the cells selected in any one scenario. Counts refer to grid cells, not people or facilities."
+(Page 10, Lines 4–5)
 
 ## Comment 5
 

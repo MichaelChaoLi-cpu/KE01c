@@ -3143,3 +3143,162 @@ Fire-base analysis examines rank correlation and high-criticality membership acr
      - Before: ""
      - After: " For each mechanism at the nominal 3% input, we select ten of 100 simulated states. We select the unused state closest to each successive percentile of population-weighted 10-minute coverage (5th, 15th, …, 95th). For each exposure objective, retention is the fraction of the ten leading bases on the event road network that remain in the top ten in a selected state. Appendix Table B1 reports the minimum across 30 state–objective comparisons per mechanism, whereas Appendix Figure B1b shows the median and range for the population objective alone."
 
+## reviewer-1/comment-4
+
+### P01
+
+- Location: Data and Methods > Conditional Fire Susceptibility and Exposure，式 (3) 前段末句。
+- Reason: 交代城南地区记录与南区行政代理的区别、质心落区规则和赋值范围。前文 Data Sources 已说明市级通报来源。
+- Kila decisions: KILA-D-20261221-024, KILA-D-20261221-025, KILA-D-20261221-026
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:12:39Z
+- Author: Kila
+- Markup SHA-256 before: `ad8d5265bf90d4519a359bdb4bbb05d7d153ab82a48c6151b095d305bd964e50`
+- Markup SHA-256 after: `c26aaf67823cf18c74b2e78a77078f4eb37e0c6a7373bf40a5bf74e818593508`
+- Revision IDs: `600`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T141252044150.reviewer-1-comment-4.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Equation 3 preserves these objectives separately rather than imposing one universal vulnerability weight.
+~~~~
+
+- After:
+
+~~~~text
+Kumamoto City reports describe water disruptions in the Jonan area of Minami Ward but do not establish the extent of hydrant failure. We therefore use the ward’s 2025 administrative boundary as a proxy for the stress test. Under network water unavailability, we assign a penalty of 1 to cells whose centroids fall inside the ward (2,985 of 62,945 populated cells) and 0 elsewhere. This assumption does not imply that all hydrants in the ward failed. Equation 3 preserves these objectives separately rather than imposing one universal vulnerability weight.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Kumamoto City reports describe water disruptions in the Jonan area of Minami Ward but do not establish the extent of hydrant failure. We therefore use the ward’s 2025 administrative boundary as a proxy for the stress test. Under network water unavailability, we assign a penalty of 1 to cells whose centroids fall inside the ward (2,985 of 62,945 populated cells) and 0 elsewhere. This assumption does not imply that all hydrants in the ward failed. "
+
+### P02
+
+- Location: Results > Conditional Fire Consequence and Vulnerable Exposure，表 2 说明段末句。
+- Reason: 报告固定震后道路下的共同入选比例，不把网格变化解释成设施失效，也不把该比例与 Jaccard 混用。
+- Kila decisions: KILA-D-20261221-024, KILA-D-20261221-025, KILA-D-20261221-026
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:14:53Z
+- Author: Kila
+- Markup SHA-256 before: `c26aaf67823cf18c74b2e78a77078f4eb37e0c6a7373bf40a5bf74e818593508`
+- Markup SHA-256 after: `7236d0097888f0bf880a7a02ef9e6050b9946836633521349928453c25c89bb9`
+- Revision IDs: `601`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T141520213255.reviewer-1-comment-4.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Names and identifiers are intentionally omitted, so the result supports class-, municipality-, and mesh-level verification rather than facility-specific deployment.
+~~~~
+
+- After:
+
+~~~~text
+Names and identifiers are intentionally omitted, so the result supports class-, municipality-, and mesh-level verification rather than facility-specific deployment. With event-specific road conditions held fixed, top-decile membership varies most for the critical-facility objective. The share of top-decile cells common to all three water scenarios is 59.0% for critical facilities, 83.8% for population, and 84.0% for older-population vulnerability (Table B2 in the separate Appendix).
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " With event-specific road conditions held fixed, top-decile membership varies most for the critical-facility objective. The share of top-decile cells common to all three water scenarios is 59.0% for critical facilities, 83.8% for population, and 84.0% for older-population vulnerability (Table B2 in the separate Appendix)."
+
+### P03
+
+- Location: Rev/revision/Appendix.docx > Appendix B > Scenario, Parameter, and Decision Robustness，现有末句之后、Appendix Figures 之前。
+- Reason: 明确 0.5 是半档惩罚，固定道路和边界，说明各目标的筛选分母、并列秩与南区内外进出。仅检验同一边界内的强度，不检验边界本身。
+- Kila decisions: KILA-D-20261221-024, KILA-D-20261221-025, KILA-D-20261221-026
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:16:27Z
+- Author: Kila
+- Markup SHA-256 before: `87d2e322d9fcd57754ac37a66e5f949cab23d77b3313cd4ee4dbc8bedbdf476a`
+- Markup SHA-256 after: `77c264d5a3b38ad8e1d2c363b415045ddf2406566cc4a6937e755a9c98267f19`
+- Revision IDs: `7, 8, 9, 10, 11, 12`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T141642528713.reviewer-1-comment-4.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `85cf37803d00df094aa5ca07005fbf816d871b10c4b5121e388938da6a8b6442`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+High central retention supports typical-state usefulness, whereas the low minima rule out a universal robustness claim.
+~~~~
+
+- After:
+
+~~~~text
+High central retention supports typical-state usefulness, whereas the low minima rule out a universal robustness claim.
+Sensitivity of high-consequence cells to water availability
+We vary only the water penalty within Minami Ward (administrative code 43104), holding the event-specific road network, all 81 bases, susceptibility, and exposure fixed. We assign each 125 m cell by its centroid in EPSG:6670. Inside the ward, the penalty is 0 for normal supply, 0.5 for partial disruption, and 1 for complete unavailability of network water. Outside the ward, it remains 0. The midpoint represents half the full penalty, not a measured loss of supply or a fraction of failed hydrants. We set both penalty multipliers in Equation 6 to 1.
+For each scenario, we rank conditional consequence separately for each objective. We use all 62,945 populated cells for population and older-population vulnerability and the 5,709 cells with matched facility records for the critical-facility objective. We assign average ranks to ties and select cells at or above the 90th percentile. Appendix Table B2 compares these selections. As the penalty increases, the number of selected critical-facility cells in Minami Ward rises from 19 to 125 to 253. From normal supply to complete unavailability, 234 cells inside the ward enter the top decile and 234 outside leave it. Scores outside the ward do not change, but their ranks change as scores inside the ward rise.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Sensitivity of high-consequence cells to water availability\nWe vary only the water penalty within Minami Ward (administrative code 43104), holding the event-specific road network, all 81 bases, susceptibility, and exposure fixed. We assign each 125 m cell by its centroid in EPSG:6670. Inside the ward, the penalty is 0 for normal supply, 0.5 for partial disruption, and 1 for complete unavailability of network water. Outside the ward, it remains 0. The midpoint represents half the full penalty, not a measured loss of supply or a fraction of failed hydrants. We set both penalty multipliers in Equation 6 to 1.\nFor each scenario, we rank conditional consequence separately for each objective. We use all 62,945 populated cells for population and older-population vulnerability and the 5,709 cells with matched facility records for the critical-facility objective. We assign average ranks to ties and select cells at or above the 90th percentile. Appendix Table B2 compares these selections. As the penalty increases, the number of selected critical-facility cells in Minami Ward rises from 19 to 125 to 253. From normal supply to complete unavailability, 234 cells inside the ward enter the top decile and 234 outside leave it. Scores outside the ward do not change, but their ranks change as scores inside the ward rise."
+
+### P04
+
+- Location: Rev/revision/Appendix.docx > Appendix Tables，紧接 Appendix Table B1. Robustness and sensitivity summary 整张表之后。定位为 B1 最后一行（Conditional consequence / Accessibility multiplier = 1.5 / Top-decile Jaccard 0.764）末格 H21，不是上一行 0.5 的同文单元格。
+- Reason: 三种两两组合都给出实际交集及 Jaccard，同时列出三档共同入选数和占比。最后一列不是三集合 Jaccard。
+- Kila decisions: KILA-D-20261221-024, KILA-D-20261221-025, KILA-D-20261221-026
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:17:13Z
+- Author: Kila
+- Markup SHA-256 before: `77c264d5a3b38ad8e1d2c363b415045ddf2406566cc4a6937e755a9c98267f19`
+- Markup SHA-256 after: `ffc682e627a90b819388f177b98ceb0fb98c2477e7aa13c3983a621707d1bbff`
+- Revision IDs: `13, 14, 15, 16, 17, 18, 19, 20`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T141726443638.reviewer-1-comment-4.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `6ffc4a4037286045d84b578e6cbed6fa3a35301ae445718b01a7c50ead3d98d3`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Population consequence ranking compared with the reference multiplier of 1.0.
+~~~~
+
+- After:
+
+~~~~text
+Population consequence ranking compared with the reference multiplier of 1.0.
+Appendix Table B2. Overlap of top-decile cells across water-supply scenarios
+Objective | Cells per scenario | Normal vs. partial | Partial vs. unavailable | Normal vs. unavailable | All three
+Population | 6,295 | 5,576 (0.795) | 5,994 (0.909) | 5,275 (0.721) | 5,275 (83.8%)
+Older-population vulnerability | 6,295 | 5,803 (0.855) | 5,779 (0.848) | 5,287 (0.724) | 5,287 (84.0%)
+Critical facilities | 571 | 465 (0.687) | 443 (0.634) | 337 (0.419) | 337 (59.0%)
+Note: Each pairwise column reports the number of cells selected in both scenarios, followed by the Jaccard index (intersection divided by union) in parentheses. The last column reports the number selected in all three scenarios and its percentage of the cells selected in any one scenario. Counts refer to grid cells, not people or facilities.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Appendix Table B2. Overlap of top-decile cells across water-supply scenarios\nObjective | Cells per scenario | Normal vs. partial | Partial vs. unavailable | Normal vs. unavailable | All three\nPopulation | 6,295 | 5,576 (0.795) | 5,994 (0.909) | 5,275 (0.721) | 5,275 (83.8%)\nOlder-population vulnerability | 6,295 | 5,803 (0.855) | 5,779 (0.848) | 5,287 (0.724) | 5,287 (84.0%)\nCritical facilities | 571 | 465 (0.687) | 443 (0.634) | 337 (0.419) | 337 (59.0%)\nNote: Each pairwise column reports the number of cells selected in both scenarios, followed by the Jaccard index (intersection divided by union) in parentheses. The last column reports the number selected in all three scenarios and its percentage of the cells selected in any one scenario. Counts refer to grid cells, not people or facilities."
+
