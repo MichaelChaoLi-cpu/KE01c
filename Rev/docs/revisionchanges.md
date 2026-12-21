@@ -8429,3 +8429,500 @@ Peripheral, island, and corridor-dependent communities showed a different capabi
      - Before: ""
      - After: " The three cities had the largest numbers of residents beyond a 10-minute drive, not the lowest coverage rates. For example, Amakusa had a higher coverage rate than Minamata, yet more than twice as many residents lived beyond the threshold in Amakusa."
 
+## reviewer-3/comment-2
+
+### P01
+
+- Location: Abstract, penultimate sentence after the budget 3 example
+- Reason: Name the three outputs and avoid implying that all three are probabilities.
+- Kila decisions: KILA-D-20261222-005, KILA-D-20261222-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T23:24:54Z
+- Author: Kila
+- Markup SHA-256 before: `43553805bacca1b7d92fbb2834369710cd0560df7ee016029c5ac72f36665254`
+- Markup SHA-256 after: `3b9ad7a9e8f50c1fec8ddec0ab8e160ba2724dc799528c806333222e8a1982c1`
+- Revision IDs: `1536, 1537, 1538, 1539, 1540, 1541, 1542, 1543, 1544, 1545, 1546, 1547, 1548, 1549, 1550, 1551, 1552, 1553, 1554, 1555, 1556, 1557`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T082454446448.reviewer-3-comment-2.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The applied contribution is a consequence-weighted assessment that distinguishes nominal coverage, response-origin dependence, and fixed-plan vulnerability within one scenario specification.
+~~~~
+
+- After:
+
+~~~~text
+The assessment distinguishes the probability of timely access, added loss from base removal, and benefit retained by fixed restoration plans.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete`
+     - Before: " applied contribution is a consequence-weighted"
+     - After: ""
+  2. `delete`
+     - Before: "that "
+     - After: ""
+  3. `replace`
+     - Before: "nominal"
+     - After: "the"
+  4. `replace`
+     - Before: "coverage"
+     - After: "probability of timely access"
+  5. `replace`
+     - Before: "response-origin"
+     - After: "added"
+  6. `replace`
+     - Before: "dependence"
+     - After: "loss from base removal"
+  7. `replace`
+     - Before: "fixed-plan"
+     - After: "benefit"
+  8. `replace`
+     - Before: "vulnerability"
+     - After: "retained"
+  9. `replace`
+     - Before: "within"
+     - After: "by"
+  10. `replace`
+     - Before: "one"
+     - After: "fixed"
+  11. `replace`
+     - Before: "scenario"
+     - After: "restoration"
+  12. `replace`
+     - Before: "specification"
+     - After: "plans"
+
+### P02
+
+- Location: Introduction > Research Questions and Contributions, first research question
+- Reason: Ask explicitly about timely access as well as consequences, so the first question matches the first reliability output.
+- Kila decisions: KILA-D-20261222-005, KILA-D-20261222-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T23:24:59Z
+- Author: Kila
+- Markup SHA-256 before: `3b9ad7a9e8f50c1fec8ddec0ab8e160ba2724dc799528c806333222e8a1982c1`
+- Markup SHA-256 after: `b909084dada15062b190dead65df7f08438bbca33e50106707b1361e89986ea7`
+- Revision IDs: `1558, 1559, 1560`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T082459589261.reviewer-3-comment-2.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+First, where do conditional spread susceptibility, vulnerable exposure, constrained accessibility, and bounded water stress create the greatest modeled fire consequences?
+~~~~
+
+- After:
+
+~~~~text
+First, where are modeled fire consequences greatest, and how likely is each neighborhood to be within a 10-minute drive of an eligible fire base under the assumed road failures?
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "do conditional spread susceptibility, vulnerable exposure, constrained accessibility, and bounded water stress create the greatest"
+     - After: "are"
+  2. `insert`
+     - Before: ""
+     - After: " greatest, and how likely is each neighborhood to be within a 10-minute drive of an eligible fire base under the assumed road failures"
+
+### P03
+
+- Location: Introduction > Research Questions and Contributions, paragraph beginning “The contribution is”
+- Reason: Explain what varies and what stays fixed in each comparison. Only the first output estimates a service probability.
+- Kila decisions: KILA-D-20261222-005, KILA-D-20261222-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T23:25:06Z
+- Author: Kila
+- Markup SHA-256 before: `b909084dada15062b190dead65df7f08438bbca33e50106707b1361e89986ea7`
+- Markup SHA-256 after: `2c28048a2d321ee65052f9fd9a0cba58569c8319112a13c1563017ec783fd466`
+- Revision IDs: `1561, 1562, 1563, 1564, 1565, 1566, 1567, 1568, 1569, 1570, 1571, 1572, 1573, 1574, 1575, 1576, 1577, 1578, 1579, 1580, 1581, 1582, 1583, 1584, 1585, 1586, 1587, 1588, 1589, 1590, 1591, 1592, 1593, 1594, 1595, 1596, 1597, 1598, 1599, 1600, 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1609, 1610, 1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1647, 1648, 1649, 1650, 1651`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T082506395553.reviewer-3-comment-2.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The contribution is an applied system-reliability assessment with three linked outputs. First, threshold-based road-access reliability is interpreted alongside conditional fire consequence, so a timely route and a low-consequence neighborhood are not treated as equivalent evidence of protection. Second, deterministic removal of each eligible fire base measures the additional consequence that its remaining substitutes cannot avoid, with full rerouting under each road state. Third, interventions are evaluated against the same consequence objective and transparent within-class baselines, then fixed road-restoration bundles are stress-tested without re-optimization. This common specification connects diagnosis, component criticality, and action evaluation while keeping observed event information separate from imposed states.
+~~~~
+
+- After:
+
+~~~~text
+The three outputs distinguish service reliability, fire-base criticality, and the robustness of a fixed restoration plan. First, for each populated cell, we estimate the probability that at least one eligible fire base can reach it within 10 minutes under the assumed road failures. We interpret this probability alongside conditional fire consequence because even a neighborhood with reliable access can face severe consequences if a fire occurs. Second, we hold the road state and exposure objective fixed, remove one fire base at a time, and reroute from the remaining bases. The resulting increase in system loss measures dependence on the removed base. Third, we compare interventions against within-class baselines and then test fixed road-restoration plans without re-optimization. In each road state, we compare system loss with and without restoration of the same road sections and express the reduction as a share of the plan’s event-case benefit.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete`
+     - Before: " contribution is an applied system-reliability assessment with"
+     - After: ""
+  2. `replace`
+     - Before: "linked"
+     - After: "outputs"
+  3. `replace`
+     - Before: "outputs"
+     - After: "distinguish service reliability, fire-base criticality, and the robustness of a fixed restoration plan"
+  4. `replace`
+     - Before: "threshold-based"
+     - After: "for"
+  5. `replace`
+     - Before: "road-access"
+     - After: "each"
+  6. `replace`
+     - Before: "reliability"
+     - After: "populated"
+  7. `replace`
+     - Before: "is"
+     - After: "cell,"
+  8. `replace`
+     - Before: "interpreted"
+     - After: "we estimate the probability that at least one eligible fire base can reach it within 10 minutes under the assumed road failures. We interpret this probability"
+  9. `delete`
+     - Before: ","
+     - After: ""
+  10. `replace`
+     - Before: "so"
+     - After: "because even"
+  11. `replace`
+     - Before: "timely"
+     - After: "neighborhood"
+  12. `replace`
+     - Before: "route"
+     - After: "with"
+  13. `replace`
+     - Before: "and"
+     - After: "reliable access can face severe consequences if"
+  14. `replace`
+     - Before: "low-consequence"
+     - After: "fire"
+  15. `replace`
+     - Before: "neighborhood are not treated as equivalent evidence of protection"
+     - After: "occurs"
+  16. `replace`
+     - Before: "deterministic"
+     - After: "we"
+  17. `replace`
+     - Before: "removal"
+     - After: "hold"
+  18. `replace`
+     - Before: "of"
+     - After: "the"
+  19. `replace`
+     - Before: "each"
+     - After: "road"
+  20. `replace`
+     - Before: "eligible"
+     - After: "state and exposure objective fixed, remove one"
+  21. `replace`
+     - Before: "measures"
+     - After: "at a time, and reroute from"
+  22. `delete`
+     - Before: "additional consequence that its "
+     - After: ""
+  23. `replace`
+     - Before: "substitutes"
+     - After: "bases."
+  24. `replace`
+     - Before: "cannot"
+     - After: "The"
+  25. `replace`
+     - Before: "avoid"
+     - After: "resulting increase in system loss measures dependence on the removed base. Third"
+  26. `replace`
+     - Before: "with"
+     - After: "we"
+  27. `replace`
+     - Before: "full"
+     - After: "compare"
+  28. `replace`
+     - Before: "rerouting"
+     - After: "interventions"
+  29. `replace`
+     - Before: "under"
+     - After: "against within-class baselines and then test fixed road-restoration plans without re-optimization. In"
+  30. `delete`
+     - Before: ". Third"
+     - After: ""
+  31. `replace`
+     - Before: "interventions"
+     - After: "we"
+  32. `replace`
+     - Before: "are"
+     - After: "compare"
+  33. `replace`
+     - Before: "evaluated"
+     - After: "system"
+  34. `replace`
+     - Before: "against"
+     - After: "loss with and without restoration of"
+  35. `replace`
+     - Before: "consequence"
+     - After: "road"
+  36. `replace`
+     - Before: "objective"
+     - After: "sections"
+  37. `replace`
+     - Before: "transparent"
+     - After: "express"
+  38. `replace`
+     - Before: "within-class"
+     - After: "the"
+  39. `replace`
+     - Before: "baselines,"
+     - After: "reduction"
+  40. `replace`
+     - Before: "then"
+     - After: "as"
+  41. `replace`
+     - Before: "fixed"
+     - After: "a"
+  42. `replace`
+     - Before: "road-restoration"
+     - After: "share"
+  43. `replace`
+     - Before: "bundles"
+     - After: "of"
+  44. `replace`
+     - Before: "are"
+     - After: "the"
+  45. `replace`
+     - Before: "stress-tested"
+     - After: "plan’s"
+  46. `replace`
+     - Before: "without"
+     - After: "event-case"
+  47. `replace`
+     - Before: "re-optimization"
+     - After: "benefit"
+  48. `delete`
+     - Before: " This common specification connects diagnosis, component criticality, and action evaluation while keeping observed event information separate from imposed states."
+     - After: ""
+
+### P04
+
+- Location: Discussion > Principal Findings, final sentence after the water-support comparison
+- Reason: Explain why component rankings cannot substitute for testing a fixed plan. Pair the minimum with the median so that the extreme does not read as typical.
+- Kila decisions: KILA-D-20261222-005, KILA-D-20261222-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T23:25:11Z
+- Author: Kila
+- Markup SHA-256 before: `2c28048a2d321ee65052f9fd9a0cba58569c8319112a13c1563017ec783fd466`
+- Markup SHA-256 after: `083ab222e6f780484dbda8599e893db92ba18340d3ee351866c0381f2e786921`
+- Revision IDs: `1652, 1653, 1654, 1655, 1656, 1657, 1658, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1666, 1667, 1668, 1669, 1670, 1671, 1672, 1673, 1674, 1675, 1676, 1677, 1678, 1679, 1680, 1681, 1682, 1683, 1684, 1685, 1686, 1687, 1688, 1689, 1690`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T082511948983.reviewer-3-comment-2.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+These distinctions are important for reliability-oriented decision support because a stable component ranking does not establish the robustness of a selected action bundle.
+~~~~
+
+- After:
+
+~~~~text
+Stable fire-base rankings alone cannot establish whether a fixed restoration plan will retain its benefit. Across 90 comparisons with the event-road rankings, the median Spearman correlation was 0.998. These comparisons cover 30 selected road states and three exposure objectives. Across 300 simulated road states, the length-aware priority plan at budget level 3 retained a median of 99.00% of its event-case benefit and a minimum of 11.16%. The ranking describes which bases are hardest to replace, whereas retention measures how much of the loss reduction from a particular set of repairs persists. These summaries do not test whether changes in rank predict changes in benefit within individual states.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Stable fire-base rankings alone cannot establish whether a fixed restoration plan will retain its benefit. Across 90 comparisons with the event-road rankings, the median Spearman correlation was 0.998. "
+  2. `replace`
+     - Before: "distinctions"
+     - After: "comparisons cover 30 selected road states and three exposure objectives. Across 300 simulated road states, the length-aware priority plan at budget level 3 retained a median of 99.00% of its event-case benefit and a minimum of 11.16%. The ranking describes which bases"
+  3. `replace`
+     - Before: "important"
+     - After: "hardest"
+  4. `replace`
+     - Before: "for"
+     - After: "to"
+  5. `replace`
+     - Before: "reliability-oriented"
+     - After: "replace,"
+  6. `replace`
+     - Before: "decision"
+     - After: "whereas"
+  7. `replace`
+     - Before: "support"
+     - After: "retention"
+  8. `replace`
+     - Before: "because"
+     - After: "measures how much of the loss reduction from"
+  9. `replace`
+     - Before: "stable"
+     - After: "particular"
+  10. `replace`
+     - Before: "component"
+     - After: "set"
+  11. `replace`
+     - Before: "ranking"
+     - After: "of"
+  12. `replace`
+     - Before: "does"
+     - After: "repairs persists. These summaries do"
+  13. `replace`
+     - Before: "establish"
+     - After: "test"
+  14. `replace`
+     - Before: "the"
+     - After: "whether"
+  15. `replace`
+     - Before: "robustness"
+     - After: "changes"
+  16. `replace`
+     - Before: "of"
+     - After: "in"
+  17. `replace`
+     - Before: "a"
+     - After: "rank"
+  18. `replace`
+     - Before: "selected"
+     - After: "predict"
+  19. `replace`
+     - Before: "action"
+     - After: "changes"
+  20. `replace`
+     - Before: "bundle"
+     - After: "in benefit within individual states"
+
+### P05
+
+- Location: Discussion > Comparison with Contemporary Reliability and Decision Methods, first paragraph between the Lee and He comparisons
+- Reason: The analyst specifies the threshold. The model estimates how often travel time meets it under the assumed road failures.
+- Kila decisions: KILA-D-20261222-005, KILA-D-20261222-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T23:25:17Z
+- Author: Kila
+- Markup SHA-256 before: `083ab222e6f780484dbda8599e893db92ba18340d3ee351866c0381f2e786921`
+- Markup SHA-256 after: `f6f15cb8141ad71c64566582bb7d6cab8869dccc1a069e29c9ae1eadfed6a37b`
+- Revision IDs: `1691, 1692, 1693`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T082517361031.reviewer-3-comment-2.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Repeated routing estimates a service threshold, and consequence weighting identifies where access degradation matters for the chosen exposure objective.
+~~~~
+
+- After:
+
+~~~~text
+Repeated routing estimates the probability of meeting a specified travel-time threshold, and consequence weighting identifies where access degradation matters for the chosen exposure objective.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "the probability of meeting "
+  2. `replace`
+     - Before: "service"
+     - After: "specified travel-time"
+
+### P06
+
+- Location: Conclusion, after the level 5 comparison and before the planning implications
+- Reason: Translate the distinction into a planning implication without asserting that rankings predict the effectiveness of a plan.
+- Kila decisions: KILA-D-20261222-005, KILA-D-20261222-006
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T23:25:23Z
+- Author: Kila
+- Markup SHA-256 before: `f6f15cb8141ad71c64566582bb7d6cab8869dccc1a069e29c9ae1eadfed6a37b`
+- Markup SHA-256 after: `7b7e498d9ffc38afd86dcc4d31d976166499139a7dea4eb551fe3b03b5de670d`
+- Revision IDs: `1694, 1695, 1696, 1697, 1698, 1699, 1700, 1701, 1702, 1703, 1704, 1705, 1706, 1707, 1708, 1709, 1710, 1711, 1712, 1713, 1714, 1715, 1716, 1717, 1718, 1719`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T082523448963.reviewer-3-comment-2.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+High central ranking stability coexists with poor fixed-plan performance in some tested road states, so ranking stability cannot be used as evidence of universal decision robustness.
+~~~~
+
+- After:
+
+~~~~text
+Stable fire-base rankings do not tell planners how much benefit a fixed restoration plan will retain. That requires testing the same plan under additional road failures.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "High"
+     - After: "Stable"
+  2. `replace`
+     - Before: "central"
+     - After: "fire-base"
+  3. `replace`
+     - Before: "ranking"
+     - After: "rankings"
+  4. `replace`
+     - Before: "stability"
+     - After: "do"
+  5. `replace`
+     - Before: "coexists"
+     - After: "not"
+  6. `replace`
+     - Before: "with"
+     - After: "tell"
+  7. `replace`
+     - Before: "poor"
+     - After: "planners"
+  8. `replace`
+     - Before: "fixed-plan"
+     - After: "how"
+  9. `replace`
+     - Before: "performance"
+     - After: "much"
+  10. `replace`
+     - Before: "in"
+     - After: "benefit"
+  11. `replace`
+     - Before: "some"
+     - After: "a"
+  12. `replace`
+     - Before: "tested"
+     - After: "fixed restoration plan will retain. That requires testing the same plan under additional"
+  13. `replace`
+     - Before: "states, so ranking stability cannot be used as evidence of universal decision robustness"
+     - After: "failures"
+

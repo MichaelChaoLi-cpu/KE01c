@@ -521,10 +521,34 @@ response content
 The Introduction states that no new sampling algorithm is introduced and no claim of first integration is made. This is commendable, but the contribution remains unclear: the three outputs are closer to an applied framework combination than a reliability methodological advance. The authors should clarify which outputs are reliability-relevant and what they contribute to conditional reliability under road disruption.
 
 **Response:**
-response content
+Thank you for asking how the three outputs advance conditional reliability assessment. The revised Abstract, Introduction, Discussion, and Conclusion explain the contribution in terms of three distinct comparisons under road disruption. Only the first output is a probability: it measures how often at least one eligible fire base can reach a populated cell within 10 minutes under the assumed road failures. The second measures the increase in system loss after we remove one base and reroute from the remaining bases. The third measures how much of a fixed restoration plan’s original benefit remains when additional roads fail.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The distinction matters for planning. A ranking can identify bases that are difficult to replace, but it cannot tell planners whether repairing a particular set of road sections will still reduce loss. We test that decision directly by keeping the selected sections fixed and comparing system loss with and without restoration in each road state. We do not claim a new sampling method or infer a state-by-state relationship between changes in rank and changes in benefit.
+
+The Abstract summarizes the three outputs:
+
+"The assessment distinguishes the probability of timely access, added loss from base removal, and benefit retained by fixed restoration plans."
+(Page 2, Lines 25–26)
+
+The Introduction explains what we hold fixed and what we compare:
+
+"The three outputs distinguish service reliability, fire-base criticality, and the robustness of a fixed restoration plan. First, for each populated cell, we estimate the probability that at least one eligible fire base can reach it within 10 minutes under the assumed road failures. We interpret this probability alongside conditional fire consequence because even a neighborhood with reliable access can face severe consequences if a fire occurs. Second, we hold the road state and exposure objective fixed, remove one fire base at a time, and reroute from the remaining bases. The resulting increase in system loss measures dependence on the removed base. Third, we compare interventions against within-class baselines and then test fixed road-restoration plans without re-optimization. In each road state, we compare system loss with and without restoration of the same road sections and express the reduction as a share of the plan’s event-case benefit."
+(Page 8, Lines 160–170)
+
+The Discussion distinguishes the two sets of comparisons and limits the inference we draw from them:
+
+"Stable fire-base rankings alone cannot establish whether a fixed restoration plan will retain its benefit. Across 90 comparisons with the event-road rankings, the median Spearman correlation was 0.998. These comparisons cover 30 selected road states and three exposure objectives. Across 300 simulated road states, the length-aware priority plan at budget level 3 retained a median of 99.00% of its event-case benefit and a minimum of 11.16%. The ranking describes which bases are hardest to replace, whereas retention measures how much of the loss reduction from a particular set of repairs persists. These summaries do not test whether changes in rank predict changes in benefit within individual states."
+(Page 34, Lines 723–731)
+
+We also clarify that we specify the travel-time threshold and estimate the probability of meeting it:
+
+"Repeated routing estimates the probability of meeting a specified travel-time threshold, and consequence weighting identifies where access degradation matters for the chosen exposure objective."
+(Page 35, Lines 736–738)
+
+The Conclusion states the implication for planning:
+
+"Stable fire-base rankings do not tell planners how much benefit a fixed restoration plan will retain. That requires testing the same plan under additional road failures."
+(Page 41, Lines 882–884)
 
 ## Comment 3
 
