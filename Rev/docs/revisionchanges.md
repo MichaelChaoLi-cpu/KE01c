@@ -2313,3 +2313,153 @@ landscape 15840 12240 720 720
      - Before: "portrait 12240 15840 1440 1440"
      - After: "landscape 15840 12240 720 720"
 
+## reviewer-1/comment-6
+
+### P01
+
+- Location: Data and Methods > Analytical Framework and Scenario Design, before Eq. (1)
+- Reason: 避免读者把式 (1) 的权重理解成额外的人口权重。
+- Kila decisions: KILA-D-20261221-010
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T01:26:34Z
+- Author: Kila
+- Markup SHA-256 before: `56454c308172a257c6e43439788c40c42d5132342649016fc37014dfc14a2e18`
+- Markup SHA-256 after: `779ed3c442e92e1a52d86c8b925dac8d7f02ab402827fc474c8737706a032264`
+- Revision IDs: `552`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T102659502414.reviewer-1-comment-6.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Equation 1 states this conceptual chain.
+~~~~
+
+- After:
+
+~~~~text
+Equation 1 states this conceptual chain. In the grid analysis, each populated cell enters the sum once, with a weight of one.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " In the grid analysis, each populated cell enters the sum once, with a weight of one."
+
+### P02
+
+- Location: Data and Methods > Conditional Consequence and Fire-Base Criticality, aggregation sentence before Eq. (6)
+- Reason: 明确相同的是汇总权重，不是每格贡献；老年目标采用式 (3) 的人口与老龄占比，不是老年人数。
+- Kila decisions: KILA-D-20261221-010
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T01:28:26Z
+- Author: Kila
+- Markup SHA-256 before: `779ed3c442e92e1a52d86c8b925dac8d7f02ab402827fc474c8737706a032264`
+- Markup SHA-256 after: `863c7373ccd2e2ffe3167ec90bf27adf23278ff357ea23273546f52281f9b025`
+- Revision IDs: `553`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T102900726723.reviewer-1-comment-6.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Summing cell consequences with reporting weights qj gives system loss J(o)(S,ω).
+~~~~
+
+- After:
+
+~~~~text
+Summing cell consequences with reporting weights qj gives system loss J(o)(S,ω). For the population, older-population vulnerability, and critical-facility objectives, we set every cell weight to one. Equation 3 already accounts for exposure, so we apply no additional population or facility-count multiplier when summing the scores. Each sum is a dimensionless measure of total conditional consequence under the chosen objective, not a count of people or facilities. A cell without a matched facility contributes zero through its exposure, not through its aggregation weight.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " For the population, older-population vulnerability, and critical-facility objectives, we set every cell weight to one. Equation 3 already accounts for exposure, so we apply no additional population or facility-count multiplier when summing the scores. Each sum is a dimensionless measure of total conditional consequence under the chosen objective, not a count of people or facilities. A cell without a matched facility contributes zero through its exposure, not through its aggregation weight."
+
+### P03
+
+- Location: Data and Methods > Intervention Evaluation, opening sentence before Eq. (7)
+- Reason: 分清选择候选方案和评价选中方案；此处不指表末列的相对优势。
+- Kila decisions: KILA-D-20261221-010
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T01:29:54Z
+- Author: Kila
+- Markup SHA-256 before: `863c7373ccd2e2ffe3167ec90bf27adf23278ff357ea23273546f52281f9b025`
+- Markup SHA-256 after: `81507e0c7e0c03cadf81ca70edee37b1b341ade6aaf83a110d47dfb18c9537fe`
+- Revision IDs: `554`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T103037670242.reviewer-1-comment-6.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Intervention benefit is the reduction in modeled system loss relative to the fixed combined-stress baseline.
+~~~~
+
+- After:
+
+~~~~text
+Intervention benefit is the reduction in modeled system loss relative to the fixed combined-stress baseline. Table 5 evaluates every strategy under the population objective. The population-based comparison rules for staging and water support use resident counts to select sites or areas, not to weight the resulting cell scores. Percentage reductions use the same pre-intervention loss as their denominator.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " Table 5 evaluates every strategy under the population objective. The population-based comparison rules for staging and water support use resident counts to select sites or areas, not to weight the resulting cell scores. Percentage reductions use the same pre-intervention loss as their denominator."
+
+### P04
+
+- Location: Results > Post-Earthquake Fire-Service Accessibility and Reliability, Table 3 sentence
+- Reason: 区分人口覆盖率与条件后果分数。
+- Kila decisions: KILA-D-20261221-010
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T01:31:37Z
+- Author: Kila
+- Markup SHA-256 before: `81507e0c7e0c03cadf81ca70edee37b1b341ade6aaf83a110d47dfb18c9537fe`
+- Markup SHA-256 after: `8ab5f4d389ff9c5404375381e8136fc6950931b03b9cddd2296181eba37b3d58`
+- Revision IDs: `555`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T103219273745.reviewer-1-comment-6.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 3 shows that these deficits coexist with substantial municipal differences in population exposure and aggregate conditional consequence.
+~~~~
+
+- After:
+
+~~~~text
+Table 3 shows that these deficits coexist with substantial municipal differences in population exposure and aggregate conditional consequence. The coverage percentages weight cells by their resident counts, whereas the municipal consequence total sums the population-objective scores without further weighting.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " The coverage percentages weight cells by their resident counts, whereas the municipal consequence total sums the population-objective scores without further weighting."
+

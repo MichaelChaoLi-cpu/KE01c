@@ -141,10 +141,23 @@ We also recalculated facility-weighted removal losses and updated the comparison
 Population already enters the exposure measure through the percentile transformation in Equation (3). Equation (6) then applies the weight qj when aggregating consequences across cells. For each of the three assessment objectives, please specify whether cells receive equal weights, population weights, or another set of weights, and explain what the resulting aggregate score represents.
 
 **Response:**
-response content
+Thank you for asking us to clarify the role of qj. In Equation (6), qj equals one for every populated cell under all three objectives. Equal weights do not imply equal contributions. Equation (3) uses the percentile of log population for the population objective, averages that percentile with the percentile of the older-population share for the vulnerability objective, and uses the percentile of matched facility counts for the facility objective, with zero exposure for unmatched cells. The sum therefore measures total conditional consequence under the selected objective and scenario, not the number of people or facilities affected.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Analytical Framework and Conditional Consequence sections now state how we aggregate cell scores:
+
+"In the grid analysis, each populated cell enters the sum once, with a weight of one."
+(Page 11, Lines 229–230)
+
+"For the population, older-population vulnerability, and critical-facility objectives, we set every cell weight to one. Equation 3 already accounts for exposure, so we apply no additional population or facility-count multiplier when summing the scores. Each sum is a dimensionless measure of total conditional consequence under the chosen objective, not a count of people or facilities. A cell without a matched facility contributes zero through its exposure, not through its aggregation weight."
+(Page 18, Lines 372–378)
+
+We also clarify how resident counts enter site selection in the Intervention Evaluation section and coverage percentages in the Results:
+
+"Table 5 evaluates every strategy under the population objective. The population-based comparison rules for staging and water support use resident counts to select sites or areas, not to weight the resulting cell scores. Percentage reductions use the same pre-intervention loss as their denominator."
+(Page 20, Lines 411–414)
+
+"The coverage percentages weight cells by their resident counts, whereas the municipal consequence total sums the population-objective scores without further weighting."
+(Page 24, Lines 498–500)
 
 ## Comment 7
 
