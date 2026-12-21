@@ -3302,3 +3302,314 @@ Note: Each pairwise column reports the number of cells selected in both scenario
      - Before: ""
      - After: "Appendix Table B2. Overlap of top-decile cells across water-supply scenarios\nObjective | Cells per scenario | Normal vs. partial | Partial vs. unavailable | Normal vs. unavailable | All three\nPopulation | 6,295 | 5,576 (0.795) | 5,994 (0.909) | 5,275 (0.721) | 5,275 (83.8%)\nOlder-population vulnerability | 6,295 | 5,803 (0.855) | 5,779 (0.848) | 5,287 (0.724) | 5,287 (84.0%)\nCritical facilities | 571 | 465 (0.687) | 443 (0.634) | 337 (0.419) | 337 (59.0%)\nNote: Each pairwise column reports the number of cells selected in both scenarios, followed by the Jaccard index (intersection divided by union) in parentheses. The last column reports the number selected in all three scenarios and its percentage of the cells selected in any one scenario. Counts refer to grid cells, not people or facilities."
 
+## reviewer-1/comment-9
+
+### P01
+
+- Location: Data and Methods > Intervention Evaluation，式 (7) 后第一个说明段。
+- Reason: 回应外援从哪里来、每点增加什么、何时可用；不主张已观测到外援或给出未经证实的持续时长。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:50:37Z
+- Author: Kila
+- Markup SHA-256 before: `7236d0097888f0bf880a7a02ef9e6050b9946836633521349928453c25c89bb9`
+- Markup SHA-256 after: `1fd74abc809cf225f3f051a4bcb0544c76bc0e367ddb50e3cedfb486f0bc4610`
+- Revision IDs: `602`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T145049313127.reviewer-1-comment-9.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Staging actions add traceable mapped public or emergency sites as temporary origins; every selected location still requires field verification of access, space, safety, permission, fuel, communications, and staffing.
+~~~~
+
+- After:
+
+~~~~text
+Staging actions add traceable mapped public or emergency sites as temporary origins; every selected location still requires field verification of access, space, safety, permission, fuel, communications, and staffing. In the main staging scenario, each selected site receives one additional fire engine and crew from outside the modeled 81-base system. We assume that the crew and engine are already on site and ready to depart immediately throughout the assessment period. No original base gives up an engine or crew. We do not model mobilization time or assume that such reinforcements were actually available after the earthquake.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " In the main staging scenario, each selected site receives one additional fire engine and crew from outside the modeled 81-base system. We assume that the crew and engine are already on site and ready to depart immediately throughout the assessment period. No original base gives up an engine or crew. We do not model mobilization time or assume that such reinforcements were actually available after the earthquake."
+
+### P02
+
+- Location: Results > Intervention Priorities and Protection Gains，第二段末句。
+- Reason: 只在保持 64 个接入点的替换中比较均值。74 的分母为 128，不是 107 或 162。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:51:11Z
+- Author: Kila
+- Markup SHA-256 before: `1fd74abc809cf225f3f051a4bcb0544c76bc0e367ddb50e3cedfb486f0bc4610`
+- Markup SHA-256 after: `40ae35deedeb2e3fda208b0b63fb97723d134a7662036c29a4d84b2c236cfcaf`
+- Revision IDs: `603`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T145124017878.reviewer-1-comment-9.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The flatter road curves reflect the evaluated objective and budget definitions, not an engineering statement that restored access has little operational value.
+~~~~
+
+- After:
+
+~~~~text
+The flatter road curves reflect the evaluated objective and budget definitions, not an engineering statement that restored access has little operational value. At budget level 1, we test 162 one-for-one relocations at the two selected sites (Table B3 in the separate Appendix). Across the 64 bases connected to the event road network, the mean reduction in system loss is 0.165% for the consequence rule and 0.137% for the population rule, compared with 0.356% and 0.327% under external reinforcement. In 74 of these 128 relocations, system loss falls but fewer residents are within a 10-minute drive of a response origin.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " At budget level 1, we test 162 one-for-one relocations at the two selected sites (Table B3 in the separate Appendix). Across the 64 bases connected to the event road network, the mean reduction in system loss is 0.165% for the consequence rule and 0.137% for the population rule, compared with 0.356% and 0.327% under external reinforcement. In 74 of these 128 relocations, system loss falls but fewer residents are within a 10-minute drive of a response origin."
+
+### P03
+
+- Location: Discussion > Operational Implications for Earthquake Support and Preparedness，第二段，前置选址核查句。
+- Reason: 区分连续行车时间、备援与人口阈值，明确调出地的代价。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:51:40Z
+- Author: Kila
+- Markup SHA-256 before: `40ae35deedeb2e3fda208b0b63fb97723d134a7662036c29a4d84b2c236cfcaf`
+- Markup SHA-256 after: `e3d63abc58c3e4da03432d8265ec26abffbf61c9120ba6a65982a27cdae05423`
+- Revision IDs: `604`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T145159330728.reviewer-1-comment-9.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+A high-ranked staging site still requires confirmation of safety, access, turning space, permission, communications, fuel, and staff.
+~~~~
+
+- After:
+
+~~~~text
+A high-ranked staging site still requires confirmation of safety, access, turning space, permission, communications, fuel, and staff. Relocation also requires checking which neighborhoods lose coverage when a crew leaves its original base. Shorter trips or more backup options in high-consequence cells can lower system loss even if other neighborhoods lose their only response origin within a 10-minute drive. A lower score alone therefore cannot establish that a move protects more residents within the time threshold.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " Relocation also requires checking which neighborhoods lose coverage when a crew leaves its original base. Shorter trips or more backup options in high-consequence cells can lower system loss even if other neighborhoods lose their only response origin within a 10-minute drive. A lower score alone therefore cannot establish that a move protects more residents within the time threshold."
+
+### P04
+
+- Location: Figures > Figure 5, Note，首句。
+- Reason: 让读者单看图 5 也能区分增援与调配。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:52:29Z
+- Author: Kila
+- Markup SHA-256 before: `e3d63abc58c3e4da03432d8265ec26abffbf61c9120ba6a65982a27cdae05423`
+- Markup SHA-256 after: `812865bad311dd046f07c4e744c512c8297ab5edff27fd44879995366af90884`
+- Revision IDs: `605`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T145242683290.reviewer-1-comment-9.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c21d00426c037a67b0fba1fabff610e453e3a2a5424274c5287e40c65ce00d46`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Note: Panel a maps selected staging sites, water-support areas, and restored road sections against the highest combined-stress conditional-consequence cells.
+~~~~
+
+- After:
+
+~~~~text
+Note: Panel a maps selected staging sites, water-support areas, and restored road sections against the highest combined-stress conditional-consequence cells. All staging results assume one additional engine and crew per site, with no withdrawal from existing bases.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " All staging results assume one additional engine and crew per site, with no withdrawal from existing bases."
+
+### P05
+
+- Location: Tables > Table 1. Scenario definitions and interpretation boundaries，How to read the symbols 行，Bases 列（F14）。
+- Reason: 保留 B81 + T，不将等量调配混入主情景。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:53:23Z
+- Author: Kila
+- Markup SHA-256 before: `812865bad311dd046f07c4e744c512c8297ab5edff27fd44879995366af90884`
+- Markup SHA-256 after: `8ef1d7b4b7d7f8a219d23b8aa3a1ba0eae1a54c6842e5034c5ad41082cdbf71b`
+- Revision IDs: `606`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T145336716460.reviewer-1-comment-9.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `8a71d560c629979c8cce2994521edd3ee6f670490213c58036a72c486069e7fe`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+B81 all 81 bases; B81−1 one base removed in turn; T temporary origins
+~~~~
+
+- After:
+
+~~~~text
+B81 all 81 bases; B81−1 one base removed in turn; T temporary origins staffed by external reinforcements
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " staffed by external reinforcements"
+
+### P06
+
+- Location: Tables > Table 5，表题。
+- Reason: 表 5 仍包含水源和道路行动，增援假设只限定前置点。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:53:50Z
+- Author: Kila
+- Markup SHA-256 before: `8ef1d7b4b7d7f8a219d23b8aa3a1ba0eae1a54c6842e5034c5ad41082cdbf71b`
+- Markup SHA-256 after: `b5ef008524b0f9b7fb798c938fb515e997c3db296eb9937c773e2964f6cdbe7a`
+- Revision IDs: `607`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T145403270174.reviewer-1-comment-9.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `5017784f5cca96911d02c75702284e2458f97a555bee88c1cf2aa939b54390c5`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 5. Intervention performance by budget
+~~~~
+
+- After:
+
+~~~~text
+Table 5. Intervention performance by budget (staging assumes external reinforcement)
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " (staging assumes external reinforcement)"
+
+### P07
+
+- Location: Rev/revision/Appendix.docx > Appendix B，供水敏感性小节之后，Appendix Figures 之前。
+- Reason: 固定两处选址，说明逐格损益、64 与 17 的来源，避免把名义点数等同于实际车组数。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:54:21Z
+- Author: Kila
+- Markup SHA-256 before: `ffc682e627a90b819388f177b98ceb0fb98c2477e7aa13c3983a621707d1bbff`
+- Markup SHA-256 after: `5650d502fc977674b997c85be03dfac67777f34c4ba156f0edf1e789ca8e9a02`
+- Revision IDs: `21, 22, 23, 24, 25, 26, 27, 28`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T145425201306.reviewer-1-comment-9.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `bded9417b7b81db97b640a2e76184407b6a5e9c9d11e2afccec8375cba9d4f09`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Scores outside the ward do not change, but their ranks change as scores inside the ward rise.
+~~~~
+
+- After:
+
+~~~~text
+Scores outside the ward do not change, but their ranks change as scores inside the ward rise.
+One-for-one relocation of response origins
+At budget level 1, the consequence and population rules each select one site from the same 35 candidates. We keep each selected site fixed and replace each of the 81 original response origins in turn, giving 162 comparisons. Each comparison retains 81 nominal origins. We assume that the relocated engine and crew are ready at the new site and that the original base no longer provides a response. This tests the loss of one modeled origin, not the effect of moving a single engine from a base with a known fleet.
+We hold the event road network and water constraint fixed and recompute the shortest travel time and the number of origins within 10 minutes for each of the 62,945 populated cells. We compare each configuration with the same pre-intervention network under the population objective. We sum decreases and increases in cell scores separately to measure gains and losses. We also count residents who gain or lose access to at least one origin within 10 minutes.
+The road scenario excludes the access links of 17 bases. Replacing any of these bases increases the number of connected origins from 64 to 65, so the 34 corresponding comparisons reproduce the reinforcement gains. This does not establish that crews can leave those bases. The other 128 comparisons keep 64 origins connected. Of these, 107 reduce system loss, but only 33 also increase the population covered within 10 minutes (Appendix Table B3).
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "One-for-one relocation of response origins\nAt budget level 1, the consequence and population rules each select one site from the same 35 candidates. We keep each selected site fixed and replace each of the 81 original response origins in turn, giving 162 comparisons. Each comparison retains 81 nominal origins. We assume that the relocated engine and crew are ready at the new site and that the original base no longer provides a response. This tests the loss of one modeled origin, not the effect of moving a single engine from a base with a known fleet.\nWe hold the event road network and water constraint fixed and recompute the shortest travel time and the number of origins within 10 minutes for each of the 62,945 populated cells. We compare each configuration with the same pre-intervention network under the population objective. We sum decreases and increases in cell scores separately to measure gains and losses. We also count residents who gain or lose access to at least one origin within 10 minutes.\nThe road scenario excludes the access links of 17 bases. Replacing any of these bases increases the number of connected origins from 64 to 65, so the 34 corresponding comparisons reproduce the reinforcement gains. This does not establish that crews can leave those bases. The other 128 comparisons keep 64 origins connected. Of these, 107 reduce system loss, but only 33 also increase the population covered within 10 minutes (Appendix Table B3)."
+
+### P08
+
+- Location: Rev/revision/Appendix.docx > Appendix Tables，紧接表 B2 表注末句之后、末节结束之前。
+- Reason: 列全两规则各 81 次比较，分开增援参照、调配损益与覆盖变化。总行与分组行不相加。
+- Kila decisions: KILA-D-20261221-028, KILA-D-20261221-029, KILA-D-20261221-030
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T05:54:36Z
+- Author: Kila
+- Markup SHA-256 before: `5650d502fc977674b997c85be03dfac67777f34c4ba156f0edf1e789ca8e9a02`
+- Markup SHA-256 after: `43445f84dcbc11779f282ea404dcceb7b55c23101ccce553e4c49b19507c6fc8`
+- Revision IDs: `29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T145440589995.reviewer-1-comment-9.P08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `99edceedeef7ad85a2cee07146dd99df1b3920362398267046d0489e3d92589b`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Counts refer to grid cells, not people or facilities.
+~~~~
+
+- After:
+
+~~~~text
+Counts refer to grid cells, not people or facilities.
+Appendix Table B3. External reinforcement and one-for-one relocation at budget level 1
+Site rule | Origin removed | Cases | Reinforcement (%) | Mean gain | Mean loss | Mean net reduction (%) | Score worse | Coverage lower | Score better, coverage lower
+Consequence | All | 81 | 0.3563 | 80.282 | 33.469 | 0.2053 | 9 | 47 | 38
+Consequence | Connected | 64 | 0.3563 | 80.029 | 42.359 | 0.1652 | 9 | 47 | 38
+Consequence | Disconnected | 17 | 0.3563 | 81.238 | 0.000 | 0.3563 | 0 | 0 | 0
+Population | All | 81 | 0.3271 | 73.639 | 33.391 | 0.1765 | 12 | 47 | 36
+Population | Connected | 64 | 0.3271 | 73.388 | 42.261 | 0.1365 | 12 | 47 | 36
+Population | Disconnected | 17 | 0.3271 | 74.585 | 0.000 | 0.3271 | 0 | 0 | 0
+Note: The “All” row includes the connected and disconnected subsets for each rule. Reinforcement (%) is the reduction in system loss when one origin is added without withdrawal. Mean gain and mean loss are sums of cell-level decreases and increases in consequence scores, respectively, averaged across the listed removals. Mean net reduction (%) is the mean difference between gains and losses divided by pre-intervention system loss and multiplied by 100. Each removal has equal weight. The last three columns count relocations that increase system loss, reduce the population covered within 10 minutes, or reduce both system loss and coverage, respectively. These counts overlap.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Appendix Table B3. External reinforcement and one-for-one relocation at budget level 1\nSite rule | Origin removed | Cases | Reinforcement (%) | Mean gain | Mean loss | Mean net reduction (%) | Score worse | Coverage lower | Score better, coverage lower\nConsequence | All | 81 | 0.3563 | 80.282 | 33.469 | 0.2053 | 9 | 47 | 38\nConsequence | Connected | 64 | 0.3563 | 80.029 | 42.359 | 0.1652 | 9 | 47 | 38\nConsequence | Disconnected | 17 | 0.3563 | 81.238 | 0.000 | 0.3563 | 0 | 0 | 0\nPopulation | All | 81 | 0.3271 | 73.639 | 33.391 | 0.1765 | 12 | 47 | 36\nPopulation | Connected | 64 | 0.3271 | 73.388 | 42.261 | 0.1365 | 12 | 47 | 36\nPopulation | Disconnected | 17 | 0.3271 | 74.585 | 0.000 | 0.3271 | 0 | 0 | 0\nNote: The “All” row includes the connected and disconnected subsets for each rule. Reinforcement (%) is the reduction in system loss when one origin is added without withdrawal. Mean gain and mean loss are sums of cell-level decreases and increases in consequence scores, respectively, averaged across the listed removals. Mean net reduction (%) is the mean difference between gains and losses divided by pre-intervention system loss and multiplied by 100. Each removal has equal weight. The last three columns count relocations that increase system loss, reduce the population covered within 10 minutes, or reduce both system loss and coverage, respectively. These counts overlap."
+

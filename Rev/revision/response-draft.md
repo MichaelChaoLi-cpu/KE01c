@@ -228,10 +228,30 @@ response content
 Lines 364–367 treat temporary staging sites as additional response origins. If vehicles and crews are reassigned from existing bases, the analysis should account for any loss of coverage in their original service areas. If they come from external reinforcements, please specify the additional resources and the conditions under which they are available. A comparison that holds total firefighting resources fixed would help distinguish the benefit of repositioning resources from that of adding capacity.
 
 **Response:**
-response content
+Thank you for pointing out that adding a response origin and relocating an existing one have different implications for coverage. We now distinguish these scenarios in the Methods, Results, and Discussion and identify external reinforcement as the assumption behind Figure 5 and Tables 1 and 5. The Intervention Evaluation section specifies the resources and their assumed availability:
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"In the main staging scenario, each selected site receives one additional fire engine and crew from outside the modeled 81-base system. We assume that the crew and engine are already on site and ready to depart immediately throughout the assessment period. No original base gives up an engine or crew. We do not model mobilization time or assume that such reinforcements were actually available after the earthquake."
+(Page 22, Lines 465–470)
+
+We also compare the two scenarios at the same selected sites. Because we lack base-level fleet and staffing records, we hold the number of modeled response origins fixed, not a verified number of vehicles or personnel. Section B of the separate Appendix describes the comparison:
+
+"At budget level 1, the consequence and population rules each select one site from the same 35 candidates. We keep each selected site fixed and replace each of the 81 original response origins in turn, giving 162 comparisons. Each comparison retains 81 nominal origins. We assume that the relocated engine and crew are ready at the new site and that the original base no longer provides a response. This tests the loss of one modeled origin, not the effect of moving a single engine from a base with a known fleet."
+(Page 3, Lines 58–63)
+
+We recompute travel times and backup coverage for all 62,945 populated cells and account for losses in areas served by the original base. The note to Table B3 in the separate Appendix explains how these losses enter the comparison:
+
+"Mean gain and mean loss are sums of cell-level decreases and increases in consequence scores, respectively, averaged across the listed removals. Mean net reduction (%) is the mean difference between gains and losses divided by pre-intervention system loss and multiplied by 100. Each removal has equal weight."
+(Page 11, Lines 8–9)
+
+The distinction matters because the road scenario excludes the access links of 17 bases. Replacing one of them increases the number of connected origins from 64 to 65. We report those 34 comparisons separately, without assuming that crews can leave disconnected bases. The Results compare reinforcement with the 128 relocations that keep 64 origins connected:
+
+"At budget level 1, we test 162 one-for-one relocations at the two selected sites (Table B3 in the separate Appendix). Across the 64 bases connected to the event road network, the mean reduction in system loss is 0.165% for the consequence rule and 0.137% for the population rule, compared with 0.356% and 0.327% under external reinforcement. In 74 of these 128 relocations, system loss falls but fewer residents are within a 10-minute drive of a response origin."
+(Pages 29–30, Lines 630–635)
+
+Of the 107 relocations that reduce system loss in this group, only 33 also increase the population covered within 10 minutes. The Discussion explains why the two measures can diverge:
+
+"Relocation also requires checking which neighborhoods lose coverage when a crew leaves its original base. Shorter trips or more backup options in high-consequence cells can lower system loss even if other neighborhoods lose their only response origin within a 10-minute drive. A lower score alone therefore cannot establish that a move protects more residents within the time threshold."
+(Page 34, Lines 728–732)
 
 ## Comment 10
 
