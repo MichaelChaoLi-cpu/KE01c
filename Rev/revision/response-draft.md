@@ -342,10 +342,16 @@ Thank you for pointing out that our original wording conflated state inference w
 Core concepts such as "conditional service reliability," "fire-base criticality," and "within-class baselines" should be clearly defined.
 
 **Response:**
-response content
+Thank you for asking us to define these terms. The revised Introduction distinguishes the probability of timely access across simulated road states from the increase in system loss when one base is removed in a fixed state. It also distinguishes the rule used to select comparison actions from the pre-intervention loss used to measure their benefit.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"In the present application, conditional service reliability is the probability that at least one available fire base can reach a populated cell within the travel-time threshold (10 minutes in the main analysis). We estimate it as the fraction of simulated road states that meet this criterion, given the event-specific road restrictions, the available bases, and the assumed failure mechanism and severity."
+(Page 4, Lines 61–65)
+
+"We define fire-base criticality as the increase in system loss after removing one base and rerouting from the remaining bases. For a fixed road state and exposure objective, this increase is deterministic. We divide it by the sum of the losses from all single-base removals to obtain the base's share."
+(Pages 6–7, Lines 124–127)
+
+"A within-class baseline is a simple rule that selects actions from the same candidate pool as the consequence-based rule, subject to the same budget limit. We measure the benefit of both selections relative to the same pre-intervention loss."
+(Page 7, Lines 143–146)
 
 ## Comment 5
 

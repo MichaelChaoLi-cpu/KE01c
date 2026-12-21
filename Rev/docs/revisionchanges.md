@@ -2576,3 +2576,155 @@ Our bounded water condition cannot diagnose pressure, flow, or hydrant adequacy,
      - Before: ""
      - After: " A high rank identifies a base that is difficult to replace in terms of travel time and backup coverage. It does not show how effectively crews can suppress a fire during a water outage. Assessing that interaction would require a model in which water availability affects the service each base can provide."
 
+## reviewer-3/comment-4
+
+### P01
+
+- Location: Introduction > Post-Earthquake Fire and Response-System Reliability
+- Reason: 明确式 (5) 的事件、条件和分母，不把模拟结果当作实际出警成功率。
+- Kila decisions: KILA-D-20261221-014
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T02:58:56Z
+- Author: Kila
+- Markup SHA-256 before: `aa0ef850123775ea5e3903597c93dac2bb51733836d240fa6ff595652c3892de`
+- Markup SHA-256 after: `42e856084141452d7854e2c57d7372d8ea3db46e6891c021a3b2401ebb7b5681`
+- Revision IDs: `559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T115954244919.reviewer-3-comment-4.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+In the present application, the service criterion is arrival within a declared response-time threshold, while alternative failure mechanisms are imposed stress distributions rather than calibrated seismic fragility models.
+~~~~
+
+- After:
+
+~~~~text
+In the present application, conditional service reliability is the probability that at least one available fire base can reach a populated cell within the travel-time threshold (10 minutes in the main analysis). We estimate it as the fraction of simulated road states that meet this criterion, given the event-specific road restrictions, the available bases, and the assumed failure mechanism and severity. The alternative failure mechanisms are imposed stress distributions rather than calibrated seismic fragility models.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "the"
+     - After: "conditional"
+  2. `replace`
+     - Before: "criterion"
+     - After: "reliability"
+  3. `replace`
+     - Before: "arrival"
+     - After: "the probability that at least one available fire base can reach a populated cell"
+  4. `replace`
+     - Before: "a"
+     - After: "the"
+  5. `replace`
+     - Before: "declared response-time"
+     - After: "travel-time"
+  6. `insert`
+     - Before: ""
+     - After: " (10 minutes in the main analysis). We estimate it as the fraction of simulated road states that meet this criterion"
+  7. `replace`
+     - Before: "while"
+     - After: "given the event-specific road restrictions, the available bases, and the assumed failure mechanism and severity. The"
+
+### P02
+
+- Location: Introduction > Reliability Assessment and the Fire-Response Decision Problem
+- Reason: 明确式 (6) 的绝对量和归一化分母，保持已批准的供水抵消解释。
+- Kila decisions: KILA-D-20261221-014
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:00:46Z
+- Author: Kila
+- Markup SHA-256 before: `42e856084141452d7854e2c57d7372d8ea3db46e6891c021a3b2401ebb7b5681`
+- Markup SHA-256 after: `68956fd8aeadbf8f5e7a1880b56816f705ab8bad61e7eb25ff16510d5d354c02`
+- Revision IDs: `572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T120107069116.reviewer-3-comment-4.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Measuring the change in full-system loss after removing one base offers a direct accessibility-based measure of substitutability.
+~~~~
+
+- After:
+
+~~~~text
+We define fire-base criticality as the increase in system loss after removing one base and rerouting from the remaining bases. For a fixed road state and exposure objective, this increase is deterministic. We divide it by the sum of the losses from all single-base removals to obtain the base's share.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Measuring"
+     - After: "We define fire-base criticality as"
+  2. `replace`
+     - Before: "change"
+     - After: "increase"
+  3. `replace`
+     - Before: "full-system"
+     - After: "system"
+  4. `replace`
+     - Before: "offers"
+     - After: "and rerouting from the remaining bases. For"
+  5. `replace`
+     - Before: "direct"
+     - After: "fixed"
+  6. `replace`
+     - Before: "accessibility-based"
+     - After: "road"
+  7. `replace`
+     - Before: "measure"
+     - After: "state and exposure objective, this increase is deterministic. We divide it by the sum"
+  8. `replace`
+     - Before: "substitutability"
+     - After: "the losses from all single-base removals to obtain the base's share"
+
+### P03
+
+- Location: Introduction > Reliability Assessment and the Fire-Response Decision Problem
+- Reason: 区分式 (7) 的干预前损失和同类选择规则；相同预算上限并不等于实际花费相同。
+- Kila decisions: KILA-D-20261221-014
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:01:37Z
+- Author: Kila
+- Markup SHA-256 before: `68956fd8aeadbf8f5e7a1880b56816f705ab8bad61e7eb25ff16510d5d354c02`
+- Markup SHA-256 after: `b7f7d399c4682f3120d91d8c909ce125c0440918c1a736a22999134e67359a8f`
+- Revision IDs: `588`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T120200775243.reviewer-3-comment-4.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+We evaluate staging, temporary water support, and road restoration separately against explicit within-class baselines.
+~~~~
+
+- After:
+
+~~~~text
+We evaluate staging, temporary water support, and road restoration separately against explicit within-class baselines. A within-class baseline is a simple rule that selects actions from the same candidate pool as the consequence-based rule, subject to the same budget limit. We measure the benefit of both selections relative to the same pre-intervention loss.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " A within-class baseline is a simple rule that selects actions from the same candidate pool as the consequence-based rule, subject to the same budget limit. We measure the benefit of both selections relative to the same pre-intervention loss."
+
