@@ -7116,3 +7116,382 @@ loss
      - Before: "Effect"
      - After: "loss"
 
+## reviewer-2/comment-5
+
+### P01
+
+- Location: Main > Abstract，紧接 “Base rankings had a median correlation of 0.998 across 90 state–objective comparisons.”
+- Reason: 把 11% 定位到预算 3 长度优先方案的最低值，不外推到其他预算。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:13Z
+- Author: Kila
+- Markup SHA-256 before: `9e9340717b941659642e4524c07e44a0610d3b80b864a7371bcf88ee382d63b2`
+- Markup SHA-256 after: `b41890e7b62fa48c54d25874ccd440ab92b532b78b87c370c4a93147a56d2b8c`
+- Revision IDs: `1148, 1149, 1150, 1151, 1152, 1153, 1154, 1155, 1156`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T204313394221.reviewer-2-comment-5.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+, and fixed road-restoration plans retained as little as 11% of their event-case benefit in the worst tested state.
+~~~~
+
+- After:
+
+~~~~text
+. At budget 3, the fixed length-aware priority road-restoration plan retained as little as 11% of its event-case benefit.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: ". At budget 3"
+  2. `replace`
+     - Before: "and"
+     - After: "the"
+  3. `insert`
+     - Before: ""
+     - After: "length-aware priority "
+  4. `replace`
+     - Before: "plans"
+     - After: "plan"
+  5. `replace`
+     - Before: "their"
+     - After: "its"
+  6. `delete`
+     - Before: " in the worst tested state"
+     - After: ""
+
+### P02
+
+- Location: Main > Data and Methods > Robustness and Interpretation Boundaries，末段首句
+- Reason: 解释 P5 及方案间描述性秩相关的计算口径。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:14Z
+- Author: Kila
+- Markup SHA-256 before: `b41890e7b62fa48c54d25874ccd440ab92b532b78b87c370c4a93147a56d2b8c`
+- Markup SHA-256 after: `5a1cae7fc05b121768ba46587c6331ccb0b72c7440195ce499d4262da7daae17`
+- Revision IDs: `1157, 1158, 1159, 1160, 1161, 1162, 1163, 1164, 1165, 1166, 1167, 1168, 1169, 1170, 1171, 1172, 1173`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T204314264081.reviewer-2-comment-5.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Fixed-plan intervention robustness is summarized by the median, lower quartile, and minimum retained protection gain.
+~~~~
+
+- After:
+
+~~~~text
+For the two priority road-restoration plans at budget level 3, we summarize the percentage of event-case benefit retained under each failure mechanism by the median, lower quartile, and minimum (Figure B1c and Table B1). We also examine the full distributions. Across budget levels 1–5, we consider only distinct plans with positive event-case benefits. For each plan, we calculate the fifth percentile (P5) and median of retention across all 300 states. We use Spearman’s rank correlation to relate these measures to section count and total event-exposed length.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Fixed-plan"
+     - After: "For"
+  2. `replace`
+     - Before: "intervention"
+     - After: "the"
+  3. `replace`
+     - Before: "robustness"
+     - After: "two"
+  4. `replace`
+     - Before: "is"
+     - After: "priority"
+  5. `replace`
+     - Before: "summarized"
+     - After: "road-restoration plans at budget level 3, we summarize the percentage of event-case benefit retained under each failure mechanism"
+  6. `replace`
+     - Before: "retained"
+     - After: "(Figure"
+  7. `replace`
+     - Before: "protection"
+     - After: "B1c"
+  8. `replace`
+     - Before: "gain"
+     - After: "and Table B1)"
+  9. `insert`
+     - Before: ""
+     - After: " We also examine the full distributions. Across budget levels 1–5, we consider only distinct plans with positive event-case benefits. For each plan, we calculate the fifth percentile (P5) and median of retention across all 300 states. We use Spearman’s rank correlation to relate these measures to section count and total event-exposed length."
+
+### P03
+
+- Location: Main > Results，Intervention Priorities and Protection Gains 末段与 Discussion 之间
+- Reason: 首段只比较预算 3 的两套固定优先方案；次段转入预算 1–5 的 15 个不同方案。各自显式引用独立附录。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:15Z
+- Author: Kila
+- Markup SHA-256 before: `5a1cae7fc05b121768ba46587c6331ccb0b72c7440195ce499d4262da7daae17`
+- Markup SHA-256 after: `cfd70086e8b7a83cdcf17cec7865e8c1a397071cbfdaae738595e9f99e4b92d7`
+- Revision IDs: `1174, 1175, 1176, 1177, 1178, 1179`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T204315667708.reviewer-2-comment-5.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+In 74 of these 128 relocations, system loss falls but fewer residents are within a 10-minute drive of a response origin.
+~~~~
+
+- After:
+
+~~~~text
+In 74 of these 128 relocations, system loss falls but fewer residents are within a 10-minute drive of a response origin.
+Retention of Fixed Road-Restoration Benefits
+At budget level 3, the section-count and length-aware priority plans included three and two road sections, respectively. Across the same 300 simulated road states, median retention was 98.79% for the section-count plan and 99.00% for the length-aware plan. The length-aware plan had a higher P5 (87.10% versus 84.66%) but a lower minimum (11.16% versus 22.65%). This contrast held under all three failure mechanisms (Figure B2 in the separate Appendix). The same seven states ranked lowest for both plans. In the other 293 states, each plan retained at least 70% of its event-case benefit.
+Across budget levels 1–5, we identified 15 distinct nonempty plans, including the simple baselines (Table B5 in the separate Appendix). The Spearman correlations of P5 with section count and total event-exposed length were 0.026 and −0.307, respectively. Both correlations were negative among the seven priority plans and positive among the eight baseline plans.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Retention of Fixed Road-Restoration Benefits\nAt budget level 3, the section-count and length-aware priority plans included three and two road sections, respectively. Across the same 300 simulated road states, median retention was 98.79% for the section-count plan and 99.00% for the length-aware plan. The length-aware plan had a higher P5 (87.10% versus 84.66%) but a lower minimum (11.16% versus 22.65%). This contrast held under all three failure mechanisms (Figure B2 in the separate Appendix). The same seven states ranked lowest for both plans. In the other 293 states, each plan retained at least 70% of its event-case benefit.\nAcross budget levels 1–5, we identified 15 distinct nonempty plans, including the simple baselines (Table B5 in the separate Appendix). The Spearman correlations of P5 with section count and total event-exposed length were 0.026 and −0.307, respectively. Both correlations were negative among the seven priority plans and positive among the eight baseline plans."
+
+### P04
+
+- Location: Main > Discussion > Comparison with Contemporary Reliability and Decision Methods，含 de la Barra et al. (2026) 的段落末句
+- Reason: 解释何时不同保留率指标给出不同排序。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:16Z
+- Author: Kila
+- Markup SHA-256 before: `cfd70086e8b7a83cdcf17cec7865e8c1a397071cbfdaae738595e9f99e4b92d7`
+- Markup SHA-256 after: `b717f0bd15de8b1eb14ae19a6bc5933c4122a0b6be034a9d25a65cf9265daa50`
+- Revision IDs: `1180, 1181, 1182`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T204317105261.reviewer-2-comment-5.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Minimum retained gains of 11.16–24.97% preclude a claim of robust-optimal protection despite high median retention.
+~~~~
+
+- After:
+
+~~~~text
+The length-aware priority plan at budget level 3 retained more of its event-case benefit at the fifth percentile but less in the worst state. The minimum alone would thus reverse the ranking based on P5. The plans shared two sections. Their poor performance in the same seven states suggests a common vulnerability, but the comparison cannot isolate the effect of either section. Across budgets, the associations of section count and event-exposed length with P5 changed direction between priority and baseline plans. For example, the two single-section baseline plans had a P5 of zero despite median retention of 100%, whereas the single-section priority plan had a P5 of 92.99%. Because the 15 plans drew on only eight sections, these associations do not establish that restoring more or longer sections improves reliability.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Minimum retained gains of 11.16–24.97% preclude a claim of robust-optimal protection despite high median retention."
+     - After: "The length-aware priority plan at budget level 3 retained more of its event-case benefit at the fifth percentile but less in the worst state. The minimum alone would thus reverse the ranking based on P5. The plans shared two sections. Their poor performance in the same seven states suggests a common vulnerability, but the comparison cannot isolate the effect of either section. Across budgets, the associations of section count and event-exposed length with P5 changed direction between priority and baseline plans. For example, the two single-section baseline plans had a P5 of zero despite median retention of 100%, whereas the single-section priority plan had a P5 of 92.99%. Because the 15 plans drew on only eight sections, these associations do not establish that restoring more or longer sections improves reliability."
+
+### P05
+
+- Location: Main > Appendix B > Scenario, Parameter, and Decision Robustness，第二段首句
+- Reason: 第二句起的各机制汇总只针对预算 3，并非全预算范围。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:17Z
+- Author: Kila
+- Markup SHA-256 before: `b717f0bd15de8b1eb14ae19a6bc5933c4122a0b6be034a9d25a65cf9265daa50`
+- Markup SHA-256 after: `257f1abe11416ef8428ca0c5989286ad2d6b3eebbd152394531be5523f6b5d8f`
+- Revision IDs: `1183, 1184, 1185, 1186, 1187, 1188, 1189, 1190, 1191, 1192, 1193, 1194`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T204318055697.reviewer-2-comment-5.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Fixed event-specific road-restoration plans retained high benefit in typical declared road states but performed poorly in some tails.
+~~~~
+
+- After:
+
+~~~~text
+Figure B1c and Table B1 summarize retention for the two fixed priority road-restoration plans at budget level 3.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Fixed"
+     - After: "Figure"
+  2. `replace`
+     - Before: "event-specific"
+     - After: "B1c and Table B1 summarize retention for the two fixed priority"
+  3. `replace`
+     - Before: "retained"
+     - After: "at"
+  4. `replace`
+     - Before: "high"
+     - After: "budget"
+  5. `replace`
+     - Before: "benefit"
+     - After: "level"
+  6. `replace`
+     - Before: "in typical declared road states but performed poorly in some tails"
+     - After: "3"
+
+### P06
+
+- Location: Separate Appendix.docx > Appendix B > Scenario, Parameter, and Decision Robustness，第二段首句
+- Reason: 使两份 B1 叙述对同一分析范围的定义一致。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:18Z
+- Author: Kila
+- Markup SHA-256 before: `0597bbf8680b50e2833375e3309979b90d0808531ac5d484670afcbd3cc4766e`
+- Markup SHA-256 after: `ae8019223ec000481bba670691ed8980b1e7063c2cc6be0544727d27c88a41e0`
+- Revision IDs: `121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T204318690999.reviewer-2-comment-5.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Fixed event-specific road-restoration plans retained high benefit in typical declared road states but performed poorly in some tails.
+~~~~
+
+- After:
+
+~~~~text
+Figure B1c and Table B1 summarize retention for the two fixed priority road-restoration plans at budget level 3.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Fixed"
+     - After: "Figure"
+  2. `replace`
+     - Before: "event-specific"
+     - After: "B1c and Table B1 summarize retention for the two fixed priority"
+  3. `replace`
+     - Before: "retained"
+     - After: "at"
+  4. `replace`
+     - Before: "high"
+     - After: "budget"
+  5. `replace`
+     - Before: "benefit"
+     - After: "level"
+  6. `replace`
+     - Before: "in typical declared road states but performed poorly in some tails"
+     - After: "3"
+
+### P07
+
+- Location: Separate Appendix.docx > Appendix Figures，B1 图注之后、Appendix Tables 分节符之前
+- Reason: 保留 B1c 原有概括，B2 展示三个机制的全部状态及放大后的低值部分。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:19Z
+- Author: Kila
+- Markup SHA-256 before: `ae8019223ec000481bba670691ed8980b1e7063c2cc6be0544727d27c88a41e0`
+- Markup SHA-256 after: `6eae04545f3c9971abc7bae73ac4cb42875f94f7e3890c7ba9633e1cf2e1b64b`
+- Revision IDs: `133, 134, 135, 136, 137, 138`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T204319442428.reviewer-2-comment-5.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `354f3f4d88887aff1db63bdcae73285367c0294c71e59618c8dbded3eaf4686d`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Panel c reports retained protection gains for fixed section-count and length-aware road-restoration plans across 100 states for each failure mechanism.
+~~~~
+
+- After:
+
+~~~~text
+Panel c reports retained protection gains for fixed section-count and length-aware road-restoration plans across 100 states for each failure mechanism.
+[retention_ecdf.png]
+Appendix Figure B2. Distributions of retained road-restoration benefits at budget level 3
+Note: At any point on the horizontal axis, the curve gives the percentage of simulated states in which the plan retains that fraction of its event-case benefit or less. Each column compares both plans in the same 100 states under one failure mechanism at the nominal 3% input. The lower row enlarges the lowest 10% of each distribution. Labels mark the minima.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "[retention_ecdf.png]\nAppendix Figure B2. Distributions of retained road-restoration benefits at budget level 3\nNote: At any point on the horizontal axis, the curve gives the percentage of simulated states in which the plan retains that fraction of its event-case benefit or less. Each column compares both plans in the same 100 states under one failure mechanism at the nominal 3% input. The lower row enlarges the lowest 10% of each distribution. Labels mark the minima."
+
+### P08
+
+- Location: Separate Appendix.docx > Appendix Tables，B4 表注之后、文末空段和最终节设置之前
+- Reason: 按策略分别报告 12 个秩相关系数，列出方案数和去重口径；这些系数不是概率或显著性检验。
+- Kila decisions: KILA-D-20261221-045, KILA-D-20261221-046
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T11:43:19Z
+- Author: Kila
+- Markup SHA-256 before: `6eae04545f3c9971abc7bae73ac4cb42875f94f7e3890c7ba9633e1cf2e1b64b`
+- Markup SHA-256 after: `049e55634953b4d21c224c2a1cd3696fc2c2342e38f9ae5e5e91d97068461b11`
+- Revision IDs: `139, 140, 141, 142, 143, 144, 145, 146`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T204320107108.reviewer-2-comment-5.P08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `cbb2c8b47486f23686b1743cc9db48a5241f943fa680476a2023fc17cf7512f4`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+These four comparisons have zero differences in all 300 states.
+~~~~
+
+- After:
+
+~~~~text
+These four comparisons have zero differences in all 300 states.
+Appendix Table B5. Spearman correlations between road-restoration plan characteristics and benefit retention
+Plan group | Plans (n) | Sections vs. P5 | Exposed length vs. P5 | Sections vs. median | Exposed length vs. median
+All plans | 15 | 0.026 | −0.307 | −0.919 | −0.833
+Priority plans | 7 | −0.655 | −0.857 | −0.837 | −0.964
+Simple baselines | 8 | 0.598 | 0.395 | −0.963 | −0.850
+Note: Each coefficient relates a plan characteristic to the fifth percentile (P5) or median of the percentage of event-case benefit retained across the same 300 simulated states. Section count is the number of selected road sections. Exposed length is the sum of their event-exposed lengths in meters. We exclude the two empty plans at length budget level 1 and count identical sets of sections only once across levels 1–5. We use linear interpolation for P5 and average ranks for ties. Plans share sections and road states, so the correlations describe these plans only.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Appendix Table B5. Spearman correlations between road-restoration plan characteristics and benefit retention\nPlan group | Plans (n) | Sections vs. P5 | Exposed length vs. P5 | Sections vs. median | Exposed length vs. median\nAll plans | 15 | 0.026 | −0.307 | −0.919 | −0.833\nPriority plans | 7 | −0.655 | −0.857 | −0.837 | −0.964\nSimple baselines | 8 | 0.598 | 0.395 | −0.963 | −0.850\nNote: Each coefficient relates a plan characteristic to the fifth percentile (P5) or median of the percentage of event-case benefit retained across the same 300 simulated states. Section count is the number of selected road sections. Exposed length is the sum of their event-exposed lengths in meters. We exclude the two empty plans at length budget level 1 and count identical sets of sections only once across levels 1–5. We use linear interpolation for P5 and average ranks for ties. Plans share sections and road states, so the correlations describe these plans only."
+

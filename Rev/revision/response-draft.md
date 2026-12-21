@@ -388,10 +388,32 @@ The reported 80% is the minimum retention across the 30 comparisons for clustere
 The abstract says fixed road-restoration plans retained as little as 11% of their event-case benefit in the worst tested state. This is a strong statement about the fragility of static plans under road uncertainty. It deserves a dedicated subsection with the retention distribution across all sampled states, not just the minimum. Please show the full distribution and identify which plan characteristics correlate with low retention.
 
 **Response:**
-response content
+Thank you for asking how often the fixed plans retain so little benefit and whether their characteristics help explain the lower tail. We now identify the plan in the Abstract, compare the full distributions in a dedicated Results subsection, and examine how retention varies with the number and exposed length of the selected road sections.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The 11% figure is the rounded minimum for one priority plan at one budget. The Abstract now reads:
+
+"At budget 3, the fixed length-aware priority road-restoration plan retained as little as 11% of its event-case benefit."
+(Pages 1–2, Lines 23–25)
+
+In the new Results subsection, “Retention of Fixed Road-Restoration Benefits,” we compare the two plans without changing the selected sections between states. The fifth percentile (P5) and the minimum rank the plans differently:
+
+"Across the same 300 simulated road states, median retention was 98.79% for the section-count plan and 99.00% for the length-aware plan. The length-aware plan had a higher P5 (87.10% versus 84.66%) but a lower minimum (11.16% versus 22.65%). This contrast held under all three failure mechanisms (Figure B2 in the separate Appendix). The same seven states ranked lowest for both plans. In the other 293 states, each plan retained at least 70% of its event-case benefit."
+(Page 32, Lines 674–679)
+
+Figure B2 in the separate Appendix shows the full cumulative distributions and enlarges the lower tail so that readers can see where the two plans diverge:
+
+"Each column compares both plans in the same 100 states under one failure mechanism at the nominal 3% input. The lower row enlarges the lowest 10% of each distribution. Labels mark the minima."
+(Page 8, Lines 19–21)
+
+To examine plan characteristics, we compare 15 distinct plans across budget levels 1–5. The Spearman correlations of P5 with section count and total event-exposed length are 0.026 and −0.307 overall. Among the seven priority plans, more sections and greater exposed length are associated with lower P5 (−0.655 and −0.857). Among the eight simple baselines, both associations reverse (0.598 and 0.395). Table B5 in the separate Appendix reports the correlations for both P5 and median retention and explains how we handle repeated plans:
+
+"We exclude the two empty plans at length budget level 1 and count identical sets of sections only once across levels 1–5. We use linear interpolation for P5 and average ranks for ties. Plans share sections and road states, so the correlations describe these plans only."
+(Page 15, Lines 19–21)
+
+The Discussion illustrates why section count alone is a poor guide to low retention:
+
+"For example, the two single-section baseline plans had a P5 of zero despite median retention of 100%, whereas the single-section priority plan had a P5 of 92.99%. Because the 15 plans drew on only eight sections, these associations do not establish that restoring more or longer sections improves reliability."
+(Page 36, Lines 752–756)
 
 ## Comment 6
 
