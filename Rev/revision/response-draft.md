@@ -295,10 +295,17 @@ The Results section also explains why the 3% target does not imply a further 3% 
 The paper says spatially clustered failures are one of the three mechanisms, and that clustered failures retained only 80% of the leading bases. But how is the clustering generated? Is it a Gaussian process, a block model, a distance-decay kernel, or a fixed correlation length?
 
 **Response:**
-response content
+Thank you for asking how we generate spatially clustered failures. We use a Gaussian block model. Road sections in the same square share a random component, even if they are far apart within that square. Sections on opposite sides of a grid boundary have independent scores, even if they are close together. Thus, 5 km is the side length of a block, not a distance over which correlation decays. We chose both the block size and the within-block score correlation of 0.70 for the stress test.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Methods section now explains how we generate these scores while preserving each road section’s marginal failure probability:
+
+"We model clustering with a grid of 5 km × 5 km squares in EPSG:6670. Each road section belongs to the square containing its centroid. In each replicate, we draw independent standard normal variables for every square and every section. We multiply the shared square draw by the square root of 0.70 and the section draw by the square root of 0.30, then add them. We apply the standard normal cumulative distribution function to this score and close the section if the result falls below its length-dependent probability in Equation (5). This preserves each section’s marginal failure probability. Within a square, 0.70 is the correlation between scores, not between binary closure indicators. Scores in different squares are independent. The block size and correlation are stress-test assumptions, not estimates from the earthquake."
+(Pages 18–19, Lines 379–388)
+
+The reported 80% is the minimum retention across the 30 comparisons for clustered failures. In the least stable comparisons, eight of the ten leading bases on the event road network remained in the top ten. This is not the probability that a given base retains its rank. The subsection on robustness now explains how we select road states and why Appendix Table B1 and Appendix Figure B1b summarize different sets of comparisons:
+
+"For each mechanism at the nominal 3% input, we select ten of 100 simulated states. We select the unused state closest to each successive percentile of population-weighted 10-minute coverage (5th, 15th, …, 95th). For each exposure objective, retention is the fraction of the ten leading bases on the event road network that remain in the top ten in a selected state. Appendix Table B1 reports the minimum across 30 state–objective comparisons per mechanism, whereas Appendix Figure B1b shows the median and range for the population objective alone."
+(Page 23, Lines 481–487)
 
 ## Comment 5
 

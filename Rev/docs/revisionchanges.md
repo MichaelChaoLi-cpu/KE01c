@@ -3067,3 +3067,79 @@ Under the independent 3% scenario, 22.96% of the expected failed length overlapp
      - Before: ""
      - After: "Under the independent 3% scenario, 22.96% of the expected failed length overlapped with roads already excluded by the event mask. The expected additional loss was therefore 2.31% of the original eligible road length, or 2.83% of the length still available after the exclusions (Appendix Table B1). "
 
+## reviewer-2/comment-4
+
+### P01
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, paragraph on uncertainty after Equation (5)
+- Reason: 明确方格如何形成、如何生成相关得分及沿用路段边际概率。
+- Kila decisions: KILA-D-20261221-022
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T04:28:11Z
+- Author: Kila
+- Markup SHA-256 before: `d0986efc492b0c68b6dfa996811619de08c558db939702e94e90ffecc00e1c91`
+- Markup SHA-256 after: `56e20dcb1e996700f8177edb7b917155a1515e569dbd78c3961c6d0f8cdceea8`
+- Revision IDs: `598`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T132825876303.reviewer-2-comment-4.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The sampling model separates uncertainty within a specified mechanism from uncertainty about the mechanism and its parameters.
+~~~~
+
+- After:
+
+~~~~text
+We model clustering with a grid of 5 km × 5 km squares in EPSG:6670. Each road section belongs to the square containing its centroid. In each replicate, we draw independent standard normal variables for every square and every section. We multiply the shared square draw by the square root of 0.70 and the section draw by the square root of 0.30, then add them. We apply the standard normal cumulative distribution function to this score and close the section if the result falls below its length-dependent probability in Equation (5). This preserves each section’s marginal failure probability. Within a square, 0.70 is the correlation between scores, not between binary closure indicators. Scores in different squares are independent. The block size and correlation are stress-test assumptions, not estimates from the earthquake. The sampling model separates uncertainty within a specified mechanism from uncertainty about the mechanism and its parameters.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "We model clustering with a grid of 5 km × 5 km squares in EPSG:6670. Each road section belongs to the square containing its centroid. In each replicate, we draw independent standard normal variables for every square and every section. We multiply the shared square draw by the square root of 0.70 and the section draw by the square root of 0.30, then add them. We apply the standard normal cumulative distribution function to this score and close the section if the result falls below its length-dependent probability in Equation (5). This preserves each section’s marginal failure probability. Within a square, 0.70 is the correlation between scores, not between binary closure indicators. Scores in different squares are independent. The block size and correlation are stress-test assumptions, not estimates from the earthquake. "
+
+### P02
+
+- Location: Data and Methods > Robustness and Interpretation Boundaries, fire-base stability
+- Reason: 解释分层抽样、前十的分母、图 B1b 和表 B1 的区别。
+- Kila decisions: KILA-D-20261221-022
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T04:28:58Z
+- Author: Kila
+- Markup SHA-256 before: `56e20dcb1e996700f8177edb7b917155a1515e569dbd78c3961c6d0f8cdceea8`
+- Markup SHA-256 after: `ad8d5265bf90d4519a359bdb4bbb05d7d153ab82a48c6151b095d305bd964e50`
+- Revision IDs: `599`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T132916267608.reviewer-2-comment-4.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Fire-base analysis examines rank correlation and high-criticality membership across road states and exposure objectives.
+~~~~
+
+- After:
+
+~~~~text
+Fire-base analysis examines rank correlation and high-criticality membership across road states and exposure objectives. For each mechanism at the nominal 3% input, we select ten of 100 simulated states. We select the unused state closest to each successive percentile of population-weighted 10-minute coverage (5th, 15th, …, 95th). For each exposure objective, retention is the fraction of the ten leading bases on the event road network that remain in the top ten in a selected state. Appendix Table B1 reports the minimum across 30 state–objective comparisons per mechanism, whereas Appendix Figure B1b shows the median and range for the population objective alone.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " For each mechanism at the nominal 3% input, we select ten of 100 simulated states. We select the unused state closest to each successive percentile of population-weighted 10-minute coverage (5th, 15th, …, 95th). For each exposure objective, retention is the fraction of the ten leading bases on the event road network that remain in the top ten in a selected state. Appendix Table B1 reports the minimum across 30 state–objective comparisons per mechanism, whereas Appendix Figure B1b shows the median and range for the population objective alone."
+
