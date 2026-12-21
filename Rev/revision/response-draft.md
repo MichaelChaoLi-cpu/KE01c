@@ -297,10 +297,32 @@ Of the 107 relocations that reduce system loss in this group, only 33 also incre
 With a budget of three temporary staging sites, the prioritized plan and the population-based baseline reduce total modeled consequence by 1.009% and 1.007%, respectively, a difference of only 0.002 percentage points. Under the road-length budget of five units, the respective benefits are 21.363 and 21.368, with the prioritized plan performing slightly worse. Please report absolute differences alongside relative gains and revise the statement in the abstract that prioritized actions “matched or exceeded” the baselines to reflect the full set of results.
 
 **Response:**
-response content
+Thank you for pointing out that the original wording obscures both the near tie for staging and the small shortfall relative to the baseline at road length budget level 5. We now report absolute and relative differences together in Table 6 and replace the general claim in the Abstract with a count of outcomes:
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"Of 19 feasible comparisons, 15 favored priority plans, three tied, and one favored the baseline."
+(Page 1, Lines 20–21)
+
+The Methods distinguish the baseline plan’s gain from the system loss before any intervention:
+
+"We subtract the baseline plan’s gain from the priority plan’s gain and report the difference in score units. The difference between the two percentage reductions is the gap in percentage points. We divide the gain difference by the baseline plan’s gain to express relative gain as a percentage. This percentage is undefined when the baseline gain is zero."
+(Page 23, Lines 473–477)
+
+The Results account for all 20 budget comparisons, including the one in which neither rule can select a road section. These counts refer to the event scenario, not the 300 simulated road states in Appendix Table B4:
+
+"Across budget levels 1–5 in the event scenario, the priority plan yielded a larger reduction in 15 of 19 feasible comparisons. Both rules selected the same actions at staging levels 2 and 5 and water support level 1. Under the length budget, no road section fit at level 1. At level 5, the priority plan reduced loss by 21.363 score units versus 21.368 for the baseline, a shortfall of 0.0050 units (0.000022 percentage points, or 0.024% of the baseline gain)."
+(Page 31, Lines 655–660)
+
+Table 6 shows the paired values at budget levels 1, 3, and 5. Its note explains the sign convention and why differences calculated before rounding can differ from those obtained by subtracting the displayed values:
+
+"Both differences are P minus B. The reduction gap is in percentage points (pp). Relative gain is the gain difference divided by B’s gain, expressed as a percentage. NA indicates zero baseline gain. Differences use unrounded values. At road length budget 1, no section fits under either rule."
+(Page 52, Lines 4–5)
+
+For three staging sites, subtracting the displayed percentages gives 0.002 percentage points. Using the original values before rounding gives 0.002590 percentage points. Figure 5b now displays three decimal places so that the two bars no longer both read 1.01%. The Discussion puts the staging and road-section comparisons on the same scale:
+
+"For staging, the priority plan reduces loss by only 0.5907 additional score units (0.002590 percentage points), a gain of 0.257% over the baseline. For section-count restoration, the additional reduction is 17.7410 units (0.077805 percentage points). The relative gain of 287.289% reflects the small baseline gain of 6.175 units, not a comparable percentage reduction in total loss."
+(Page 36, Lines 750–754)
+
+The Conclusion now limits the staging and section-count comparison to budget level 3 and explicitly notes the slight advantage of the baseline under the road length budget at level 5.
 
 # Reviewer 2
 

@@ -7495,3 +7495,779 @@ Note: Each coefficient relates a plan characteristic to the fifth percentile (P5
      - Before: ""
      - After: "Appendix Table B5. Spearman correlations between road-restoration plan characteristics and benefit retention\nPlan group | Plans (n) | Sections vs. P5 | Exposed length vs. P5 | Sections vs. median | Exposed length vs. median\nAll plans | 15 | 0.026 | −0.307 | −0.919 | −0.833\nPriority plans | 7 | −0.655 | −0.857 | −0.837 | −0.964\nSimple baselines | 8 | 0.598 | 0.395 | −0.963 | −0.850\nNote: Each coefficient relates a plan characteristic to the fifth percentile (P5) or median of the percentage of event-case benefit retained across the same 300 simulated states. Section count is the number of selected road sections. Exposed length is the sum of their event-exposed lengths in meters. We exclude the two empty plans at length budget level 1 and count identical sets of sections only once across levels 1–5. We use linear interpolation for P5 and average ranks for ties. Plans share sections and road states, so the correlations describe these plans only."
 
+## reviewer-1/comment-10
+
+### P01
+
+- Location: Abstract, after the Yatsushiro Fire Station comparison
+- Reason: Report all feasible event comparisons, excluding the length budget with no available action.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:43:37Z
+- Author: Kila
+- Markup SHA-256 before: `257f1abe11416ef8428ca0c5989286ad2d6b3eebbd152394531be5523f6b5d8f`
+- Markup SHA-256 after: `bfab7a7005b55a89312ba386887c9c6983358110b892aa96b933d2de7c001fcb`
+- Revision IDs: `1195, 1196, 1197, 1198, 1199, 1200, 1201, 1202, 1203, 1204, 1205, 1206`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224337981019.reviewer-1-comment-10.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Prioritized actions matched or exceeded the evaluated simple baselines, although staging gains were nearly identical.
+~~~~
+
+- After:
+
+~~~~text
+Of 19 feasible comparisons, 15 favored priority plans, three tied, and one favored the baseline.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Prioritized"
+     - After: "Of"
+  2. `replace`
+     - Before: "actions"
+     - After: "19"
+  3. `replace`
+     - Before: "matched"
+     - After: "feasible"
+  4. `replace`
+     - Before: "or"
+     - After: "comparisons,"
+  5. `replace`
+     - Before: "exceeded"
+     - After: "15 favored priority plans, three tied, and one favored"
+  6. `replace`
+     - Before: "evaluated simple baselines, although staging gains were nearly identical"
+     - After: "baseline"
+
+### P02
+
+- Location: Data and Methods > Intervention Evaluation, before the explanation of Equation 7
+- Reason: Separate the two denominators and explain why a relative percentage is missing for the empty pair.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:43:39Z
+- Author: Kila
+- Markup SHA-256 before: `bfab7a7005b55a89312ba386887c9c6983358110b892aa96b933d2de7c001fcb`
+- Markup SHA-256 after: `7102be8bbeca0854489ff06a6ba498d914363281a45834a5625f15314f54e711`
+- Revision IDs: `1207`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224339653433.reviewer-1-comment-10.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Percentage reductions use the same pre-intervention loss as their denominator.
+~~~~
+
+- After:
+
+~~~~text
+Percentage reductions use the same pre-intervention loss as their denominator. We subtract the baseline plan’s gain from the priority plan’s gain and report the difference in score units. The difference between the two percentage reductions is the gap in percentage points. We divide the gain difference by the baseline plan’s gain to express relative gain as a percentage. This percentage is undefined when the baseline gain is zero.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We subtract the baseline plan’s gain from the priority plan’s gain and report the difference in score units. The difference between the two percentage reductions is the gap in percentage points. We divide the gain difference by the baseline plan’s gain to express relative gain as a percentage. This percentage is undefined when the baseline gain is zero."
+
+### P03
+
+- Location: Results > Intervention Priorities and Protection Gains, first paragraph before the 300-state comparison
+- Reason: Account for all 20 pairs, distinguish the three nonempty ties from infeasibility, and quantify the sole reversal.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:43:40Z
+- Author: Kila
+- Markup SHA-256 before: `7102be8bbeca0854489ff06a6ba498d914363281a45834a5625f15314f54e711`
+- Markup SHA-256 after: `746d3d37464236781c788975cf45b3a1b8619053785e2a520e958e67cf93110c`
+- Revision IDs: `1208`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224340441174.reviewer-1-comment-10.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 6 provides the paired benefits and clarifies that budget units are comparable only within action class.
+~~~~
+
+- After:
+
+~~~~text
+Table 6 provides the paired benefits and clarifies that budget units are comparable only within action class. Across budget levels 1–5 in the event scenario, the priority plan yielded a larger reduction in 15 of 19 feasible comparisons. Both rules selected the same actions at staging levels 2 and 5 and water support level 1. Under the length budget, no road section fit at level 1. At level 5, the priority plan reduced loss by 21.363 score units versus 21.368 for the baseline, a shortfall of 0.0050 units (0.000022 percentage points, or 0.024% of the baseline gain).
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " Across budget levels 1–5 in the event scenario, the priority plan yielded a larger reduction in 15 of 19 feasible comparisons. Both rules selected the same actions at staging levels 2 and 5 and water support level 1. Under the length budget, no road section fit at level 1. At level 5, the priority plan reduced loss by 21.363 score units versus 21.368 for the baseline, a shortfall of 0.0050 units (0.000022 percentage points, or 0.024% of the baseline gain)."
+
+### P04
+
+- Location: Discussion > Comparison with Contemporary Reliability and Decision Methods, after the paired reductions at budget 3
+- Reason: Interpret the scale of gains and explain how a small baseline magnifies the percentage.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:43:41Z
+- Author: Kila
+- Markup SHA-256 before: `746d3d37464236781c788975cf45b3a1b8619053785e2a520e958e67cf93110c`
+- Markup SHA-256 after: `4e00097e96293143c1b7d1eb6bed33b9388ff84b8eb945788cbc747d6fae58e5`
+- Revision IDs: `1209, 1210, 1211, 1212, 1213, 1214, 1215, 1216, 1217, 1218, 1219, 1220, 1221, 1222, 1223, 1224, 1225, 1226, 1227, 1228, 1229, 1230, 1231, 1232, 1233, 1234, 1235, 1236, 1237, 1238`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224341463457.reviewer-1-comment-10.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The first contrast provides little evidence of a substantive selection advantage; the second supports an advantage over that particular baseline.
+~~~~
+
+- After:
+
+~~~~text
+For staging, the priority plan reduces loss by only 0.5907 additional score units (0.002590 percentage points), a gain of 0.257% over the baseline. For section-count restoration, the additional reduction is 17.7410 units (0.077805 percentage points). The relative gain of 287.289% reflects the small baseline gain of 6.175 units, not a comparable percentage reduction in total loss. The slight reversal at length budget 5 also shows that the priority rule does not always perform better.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "The"
+     - After: "For"
+  2. `replace`
+     - Before: "first"
+     - After: "staging,"
+  3. `replace`
+     - Before: "contrast"
+     - After: "the"
+  4. `replace`
+     - Before: "provides"
+     - After: "priority"
+  5. `replace`
+     - Before: "little"
+     - After: "plan"
+  6. `replace`
+     - Before: "evidence"
+     - After: "reduces loss by only 0.5907 additional score units (0.002590 percentage points), a gain"
+  7. `replace`
+     - Before: "a"
+     - After: "0.257%"
+  8. `replace`
+     - Before: "substantive selection advantage;"
+     - After: "over"
+  9. `replace`
+     - Before: "second"
+     - After: "baseline."
+  10. `replace`
+     - Before: "supports"
+     - After: "For"
+  11. `replace`
+     - Before: "an"
+     - After: "section-count"
+  12. `replace`
+     - Before: "advantage"
+     - After: "restoration,"
+  13. `replace`
+     - Before: "over"
+     - After: "the additional reduction is 17.7410 units (0.077805 percentage points). The relative gain of 287.289% reflects the small baseline gain of 6.175 units, not a comparable percentage reduction in total loss. The slight reversal at length budget 5 also shows"
+  14. `replace`
+     - Before: "particular"
+     - After: "the"
+  15. `replace`
+     - Before: "baseline"
+     - After: "priority rule does not always perform better"
+
+### P05
+
+- Location: Conclusion, after the sentence on within-class intervention comparisons
+- Reason: Avoid extrapolating the level-3 comparison to every budget.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:43:42Z
+- Author: Kila
+- Markup SHA-256 before: `4e00097e96293143c1b7d1eb6bed33b9388ff84b8eb945788cbc747d6fae58e5`
+- Markup SHA-256 after: `bb3f74d2e79ac205c9c85142001eb1da6848fdb0ad70b9ab2b1e8b3938275b35`
+- Revision IDs: `1239, 1240, 1241`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224342261387.reviewer-1-comment-10.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+That improvement is small for staging and more pronounced for section-count road restoration.
+~~~~
+
+- After:
+
+~~~~text
+At budget level 3, that improvement is small for staging and more pronounced for section-count road restoration. Under the road length budget at level 5, the baseline performs slightly better.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "That"
+     - After: "At budget level 3, that"
+  2. `insert`
+     - Before: ""
+     - After: " Under the road length budget at level 5, the baseline performs slightly better."
+
+### P06
+
+- Location: Figures > Figure 5, inline image immediately before its caption
+- Reason: Two-decimal labels obscure the small staging difference.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `picture`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:43:43Z
+- Author: Kila
+- Markup SHA-256 before: `bb3f74d2e79ac205c9c85142001eb1da6848fdb0ad70b9ab2b1e8b3938275b35`
+- Markup SHA-256 after: `9f3714a234a408ea1b962178f34569b67ed4a383f3a8e677d793452336f58a26`
+- Revision IDs: `1242, 1243`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224343990356.reviewer-1-comment-10.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `b34960e709ce7ea73a006abb6fd05cccca2c75c2edb65a572f5ea06b040e2a8f`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Figure 5. Intervention priorities and protection gains
+~~~~
+
+- After:
+
+~~~~text
+/Volumes/MikesDataBackup/Research/KE01c/data/exp/intervention_contrasts/Figure_5.png
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace-image`
+     - Before: "ea50655c935ee6cfeaf47c6ca0af8c403c22bf29f042e7be70ffb30c14861b56"
+     - After: "2e012fa31bce1ea39ec00e33d987db5aa26b0843e7bdc5d3f160c3aedaee4bbd"
+
+### P07
+
+- Location: Figures > Figure 5, last sentence of the note
+- Reason: The lines do not compare priority plans with baselines at every budget.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:43:44Z
+- Author: Kila
+- Markup SHA-256 before: `9f3714a234a408ea1b962178f34569b67ed4a383f3a8e677d793452336f58a26`
+- Markup SHA-256 after: `c53ac4a03a003b0d98d6c0feeae0831e68edaa717d93b949a4567047958ca8c7`
+- Revision IDs: `1244, 1245, 1246, 1247, 1248, 1249, 1250, 1251, 1252, 1253, 1254, 1255, 1256`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224345024110.reviewer-1-comment-10.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c21d00426c037a67b0fba1fabff610e453e3a2a5424274c5287e40c65ce00d46`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Panel c traces modelled consequence reduction across class-specific budget levels 1 through 5, including section-count and length-aware road budgets.
+~~~~
+
+- After:
+
+~~~~text
+Panel c shows the percentage reduction in modeled consequence for priority plans only across budget levels 1–5, with separate curves for section-count and length-aware road restoration.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "traces"
+     - After: "shows"
+  2. `replace`
+     - Before: "modelled"
+     - After: "the percentage reduction in modeled"
+  3. `replace`
+     - Before: "reduction"
+     - After: "for priority plans only"
+  4. `delete`
+     - Before: " class-specific"
+     - After: ""
+  5. `replace`
+     - Before: " through "
+     - After: "–"
+  6. `replace`
+     - Before: "including"
+     - After: "with separate curves for"
+  7. `replace`
+     - Before: "budgets"
+     - After: "restoration"
+
+### P08
+
+- Location: Tables > Table 6, entire native table and new note beneath it
+- Reason: Retain the two original benefits and percentages alongside both absolute differences and the relative gain; display the negative value instead of −0.0%.
+- Kila decisions: KILA-D-20261221-049, KILA-D-20261221-050
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T13:45:09Z
+- Author: Kila
+- Markup SHA-256 before: `c53ac4a03a003b0d98d6c0feeae0831e68edaa717d93b949a4567047958ca8c7`
+- Markup SHA-256 after: `1190dda8c58276d256f4d865b6d2342e0f5d5fb1a54eee247fbf70704e61889f`
+- Revision IDs: `1257, 1258, 1259, 1260, 1261, 1262, 1263, 1264, 1265, 1266, 1267, 1268, 1269, 1270, 1271, 1272, 1273, 1274, 1275, 1276, 1277, 1278, 1279, 1280, 1281, 1282, 1283, 1284, 1285, 1286, 1287, 1288, 1289, 1290, 1291, 1292, 1293, 1294, 1295, 1296, 1297, 1298, 1299, 1300, 1301, 1302, 1303, 1304, 1305, 1306, 1307, 1308, 1309, 1310, 1311, 1312, 1313, 1314, 1315, 1316, 1317, 1318, 1319, 1320, 1321, 1322, 1323, 1324, 1325, 1326, 1327, 1328, 1329, 1330, 1331, 1332, 1333, 1334, 1335, 1336, 1337, 1338, 1339, 1340, 1341, 1342, 1343, 1344, 1345, 1346, 1347, 1348, 1349, 1350, 1351, 1352, 1353, 1354, 1355, 1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1370, 1371, 1372, 1373, 1374, 1375, 1376, 1377, 1378, 1379, 1380, 1381, 1382, 1383, 1384, 1385, 1386, 1387, 1388, 1389, 1390, 1391, 1392, 1393, 1394, 1395, 1396, 1397, 1398, 1399, 1400, 1401, 1402, 1403, 1404, 1405, 1406, 1407, 1408, 1409, 1410, 1411, 1412, 1413, 1414, 1415, 1416, 1417, 1418, 1419, 1420, 1421, 1422, 1423, 1424, 1425, 1426, 1427, 1428, 1429, 1430, 1431, 1432, 1433, 1434, 1435, 1436, 1437, 1438, 1439, 1440, 1441, 1442, 1443, 1444, 1445, 1446, 1447, 1448, 1449, 1450, 1451, 1452, 1453, 1454, 1455, 1456, 1457, 1458, 1459, 1460, 1461, 1462, 1463, 1464, 1465, 1466, 1467, 1468, 1469, 1470, 1471, 1472, 1473, 1474, 1475, 1476, 1477, 1478, 1479, 1480, 1481, 1482, 1483, 1484, 1485, 1486, 1487, 1488, 1489, 1490, 1491, 1492, 1493, 1494, 1495, 1496, 1497, 1498, 1499, 1500, 1501, 1502`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T224510185744.reviewer-1-comment-10.P08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `3b9f96a9f4f8b5212d3a54544b06dce3a4cff0640f8561cf029b864a775495a6`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Action
+Type | Budget
+Definition | Budget | Prioritized
+Budget Used | Baseline
+Budget Used | Prioritized Intervention
+Benefit | Baseline Intervention
+Benefit | Prioritized Consequence
+Reduction (%) | Baseline Consequence
+Reduction (%) | Prioritized Advantage
+over Baseline (%)
+Candidate staging site | Action count | 1 | 1.000 | 1.000 | 81.238 | 74.585 | 0.356 | 0.327 | 8.9
+Candidate staging site | Action count | 3 | 3.000 | 3.000 | 230.149 | 229.558 | 1.009 | 1.007 | 0.3
+Candidate staging site | Action count | 5 | 5.000 | 5.000 | 364.712 | 364.712 | 1.599 | 1.599 | 0.0
+Bounded water support | Action count | 1 | 1.000 | 1.000 | 84.596 | 84.596 | 0.371 | 0.371 | 0.0
+Bounded water support | Action count | 3 | 3.000 | 3.000 | 185.543 | 174.682 | 0.814 | 0.766 | 6.2
+Bounded water support | Action count | 5 | 5.000 | 5.000 | 274.915 | 264.228 | 1.206 | 1.159 | 4.0
+Priority road restoration | Road section count | 1 | 1.000 | 1.000 | 18.138 | 3.092 | 0.080 | 0.014 | 486.6
+Priority road restoration | Road section count | 3 | 3.000 | 3.000 | 23.916 | 6.175 | 0.105 | 0.027 | 287.3
+Priority road restoration | Road section count | 5 | 5.000 | 5.000 | 26.999 | 7.415 | 0.118 | 0.033 | 264.1
+Priority road restoration | Normalized event-exposed length | 1 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | NA
+Priority road restoration | Normalized event-exposed length | 3 | 2.626 | 2.755 | 20.824 | 18.681 | 0.091 | 0.082 | 11.5
+Priority road restoration | Normalized event-exposed length | 5 | 3.885 | 4.006 | 21.363 | 21.368 | 0.094 | 0.094 | -0.0
+~~~~
+
+- After:
+
+~~~~text
+Action | Budget | Budget used P / B | P gain (score) | B gain (score) | Gain difference (score) | P reduction (%) | B reduction (%) | Reduction gap (pp) | Relative gain (%)
+Staging sites | 1 | 1 / 1 | 81.238 | 74.585 | +6.6534 | 0.356 | 0.327 | +0.029179 | +8.921
+Staging sites | 3 | 3 / 3 | 230.149 | 229.558 | +0.5907 | 1.009 | 1.007 | +0.002590 | +0.257
+Staging sites | 5 | 5 / 5 | 364.712 | 364.712 | 0 | 1.599 | 1.599 | 0 | 0
+Water support areas | 1 | 1 / 1 | 84.596 | 84.596 | 0 | 0.371 | 0.371 | 0 | 0
+Water support areas | 3 | 3 / 3 | 185.543 | 174.682 | +10.8616 | 0.814 | 0.766 | +0.047635 | +6.218
+Water support areas | 5 | 5 / 5 | 274.915 | 264.228 | +10.6870 | 1.206 | 1.159 | +0.046869 | +4.045
+Road sections | 1 | 1 / 1 | 18.138 | 3.092 | +15.0459 | 0.080 | 0.014 | +0.065986 | +486.585
+Road sections | 3 | 3 / 3 | 23.916 | 6.175 | +17.7410 | 0.105 | 0.027 | +0.077805 | +287.289
+Road sections | 5 | 5 / 5 | 26.999 | 7.415 | +19.5849 | 0.118 | 0.033 | +0.085892 | +264.142
+Road length | 1 | 0.000 / 0.000 | 0.000 | 0.000 | 0 | 0.000 | 0.000 | 0 | NA
+Road length | 3 | 2.626 / 2.755 | 20.824 | 18.681 | +2.1426 | 0.091 | 0.082 | +0.009397 | +11.469
+Road length | 5 | 3.885 / 4.006 | 21.363 | 21.368 | −0.0050 | 0.094 | 0.094 | −0.000022 | −0.024
+Note: P = priority plan; B = simple baseline. Budgets count sites, water support areas or road sections, or use normalized event-exposed road length. Gain is the reduction in modeled system loss. Reductions use the same loss before intervention as the denominator. Both differences are P minus B. The reduction gap is in percentage points (pp). Relative gain is the gain difference divided by B’s gain, expressed as a percentage. NA indicates zero baseline gain. Differences use unrounded values. At road length budget 1, no section fits under either rule.
+~~~~
+
+- Minimal tracked fragments:
+  1. `cell-1-1`
+     - Before: "Action\nType"
+     - After: "Action"
+  2. `cell-1-2`
+     - Before: "Budget\nDefinition"
+     - After: "Budget"
+  3. `cell-1-3`
+     - Before: "Budget"
+     - After: "Budget used P / B"
+  4. `cell-1-4`
+     - Before: "Prioritized\nBudget Used"
+     - After: "P gain (score)"
+  5. `cell-1-5`
+     - Before: "Baseline\nBudget Used"
+     - After: "B gain (score)"
+  6. `cell-1-6`
+     - Before: "Prioritized Intervention\nBenefit"
+     - After: "Gain difference (score)"
+  7. `cell-1-7`
+     - Before: "Baseline Intervention\nBenefit"
+     - After: "P reduction (%)"
+  8. `cell-1-8`
+     - Before: "Prioritized Consequence\nReduction (%)"
+     - After: "B reduction (%)"
+  9. `cell-1-9`
+     - Before: "Baseline Consequence\nReduction (%)"
+     - After: "Reduction gap (pp)"
+  10. `cell-1-10`
+     - Before: "Prioritized Advantage\nover Baseline (%)"
+     - After: "Relative gain (%)"
+  11. `cell-2-1`
+     - Before: "Candidate staging site"
+     - After: "Staging sites"
+  12. `cell-2-2`
+     - Before: "Action count"
+     - After: "1"
+  13. `cell-2-3`
+     - Before: "1"
+     - After: "1 / 1"
+  14. `cell-2-4`
+     - Before: "1.000"
+     - After: "81.238"
+  15. `cell-2-5`
+     - Before: "1.000"
+     - After: "74.585"
+  16. `cell-2-6`
+     - Before: "81.238"
+     - After: "+6.6534"
+  17. `cell-2-7`
+     - Before: "74.585"
+     - After: "0.356"
+  18. `cell-2-8`
+     - Before: "0.356"
+     - After: "0.327"
+  19. `cell-2-9`
+     - Before: "0.327"
+     - After: "+0.029179"
+  20. `cell-2-10`
+     - Before: "8.9"
+     - After: "+8.921"
+  21. `cell-3-1`
+     - Before: "Candidate staging site"
+     - After: "Staging sites"
+  22. `cell-3-2`
+     - Before: "Action count"
+     - After: "3"
+  23. `cell-3-3`
+     - Before: "3"
+     - After: "3 / 3"
+  24. `cell-3-4`
+     - Before: "3.000"
+     - After: "230.149"
+  25. `cell-3-5`
+     - Before: "3.000"
+     - After: "229.558"
+  26. `cell-3-6`
+     - Before: "230.149"
+     - After: "+0.5907"
+  27. `cell-3-7`
+     - Before: "229.558"
+     - After: "1.009"
+  28. `cell-3-8`
+     - Before: "1.009"
+     - After: "1.007"
+  29. `cell-3-9`
+     - Before: "1.007"
+     - After: "+0.002590"
+  30. `cell-3-10`
+     - Before: "0.3"
+     - After: "+0.257"
+  31. `cell-4-1`
+     - Before: "Candidate staging site"
+     - After: "Staging sites"
+  32. `cell-4-2`
+     - Before: "Action count"
+     - After: "5"
+  33. `cell-4-3`
+     - Before: "5"
+     - After: "5 / 5"
+  34. `cell-4-4`
+     - Before: "5.000"
+     - After: "364.712"
+  35. `cell-4-5`
+     - Before: "5.000"
+     - After: "364.712"
+  36. `cell-4-6`
+     - Before: "364.712"
+     - After: "0"
+  37. `cell-4-7`
+     - Before: "364.712"
+     - After: "1.599"
+  38. `cell-4-9`
+     - Before: "1.599"
+     - After: "0"
+  39. `cell-4-10`
+     - Before: "0.0"
+     - After: "0"
+  40. `cell-5-1`
+     - Before: "Bounded water support"
+     - After: "Water support areas"
+  41. `cell-5-2`
+     - Before: "Action count"
+     - After: "1"
+  42. `cell-5-3`
+     - Before: "1"
+     - After: "1 / 1"
+  43. `cell-5-4`
+     - Before: "1.000"
+     - After: "84.596"
+  44. `cell-5-5`
+     - Before: "1.000"
+     - After: "84.596"
+  45. `cell-5-6`
+     - Before: "84.596"
+     - After: "0"
+  46. `cell-5-7`
+     - Before: "84.596"
+     - After: "0.371"
+  47. `cell-5-9`
+     - Before: "0.371"
+     - After: "0"
+  48. `cell-5-10`
+     - Before: "0.0"
+     - After: "0"
+  49. `cell-6-1`
+     - Before: "Bounded water support"
+     - After: "Water support areas"
+  50. `cell-6-2`
+     - Before: "Action count"
+     - After: "3"
+  51. `cell-6-3`
+     - Before: "3"
+     - After: "3 / 3"
+  52. `cell-6-4`
+     - Before: "3.000"
+     - After: "185.543"
+  53. `cell-6-5`
+     - Before: "3.000"
+     - After: "174.682"
+  54. `cell-6-6`
+     - Before: "185.543"
+     - After: "+10.8616"
+  55. `cell-6-7`
+     - Before: "174.682"
+     - After: "0.814"
+  56. `cell-6-8`
+     - Before: "0.814"
+     - After: "0.766"
+  57. `cell-6-9`
+     - Before: "0.766"
+     - After: "+0.047635"
+  58. `cell-6-10`
+     - Before: "6.2"
+     - After: "+6.218"
+  59. `cell-7-1`
+     - Before: "Bounded water support"
+     - After: "Water support areas"
+  60. `cell-7-2`
+     - Before: "Action count"
+     - After: "5"
+  61. `cell-7-3`
+     - Before: "5"
+     - After: "5 / 5"
+  62. `cell-7-4`
+     - Before: "5.000"
+     - After: "274.915"
+  63. `cell-7-5`
+     - Before: "5.000"
+     - After: "264.228"
+  64. `cell-7-6`
+     - Before: "274.915"
+     - After: "+10.6870"
+  65. `cell-7-7`
+     - Before: "264.228"
+     - After: "1.206"
+  66. `cell-7-8`
+     - Before: "1.206"
+     - After: "1.159"
+  67. `cell-7-9`
+     - Before: "1.159"
+     - After: "+0.046869"
+  68. `cell-7-10`
+     - Before: "4.0"
+     - After: "+4.045"
+  69. `cell-8-1`
+     - Before: "Priority road restoration"
+     - After: "Road sections"
+  70. `cell-8-2`
+     - Before: "Road section count"
+     - After: "1"
+  71. `cell-8-3`
+     - Before: "1"
+     - After: "1 / 1"
+  72. `cell-8-4`
+     - Before: "1.000"
+     - After: "18.138"
+  73. `cell-8-5`
+     - Before: "1.000"
+     - After: "3.092"
+  74. `cell-8-6`
+     - Before: "18.138"
+     - After: "+15.0459"
+  75. `cell-8-7`
+     - Before: "3.092"
+     - After: "0.080"
+  76. `cell-8-8`
+     - Before: "0.080"
+     - After: "0.014"
+  77. `cell-8-9`
+     - Before: "0.014"
+     - After: "+0.065986"
+  78. `cell-8-10`
+     - Before: "486.6"
+     - After: "+486.585"
+  79. `cell-9-1`
+     - Before: "Priority road restoration"
+     - After: "Road sections"
+  80. `cell-9-2`
+     - Before: "Road section count"
+     - After: "3"
+  81. `cell-9-3`
+     - Before: "3"
+     - After: "3 / 3"
+  82. `cell-9-4`
+     - Before: "3.000"
+     - After: "23.916"
+  83. `cell-9-5`
+     - Before: "3.000"
+     - After: "6.175"
+  84. `cell-9-6`
+     - Before: "23.916"
+     - After: "+17.7410"
+  85. `cell-9-7`
+     - Before: "6.175"
+     - After: "0.105"
+  86. `cell-9-8`
+     - Before: "0.105"
+     - After: "0.027"
+  87. `cell-9-9`
+     - Before: "0.027"
+     - After: "+0.077805"
+  88. `cell-9-10`
+     - Before: "287.3"
+     - After: "+287.289"
+  89. `cell-10-1`
+     - Before: "Priority road restoration"
+     - After: "Road sections"
+  90. `cell-10-2`
+     - Before: "Road section count"
+     - After: "5"
+  91. `cell-10-3`
+     - Before: "5"
+     - After: "5 / 5"
+  92. `cell-10-4`
+     - Before: "5.000"
+     - After: "26.999"
+  93. `cell-10-5`
+     - Before: "5.000"
+     - After: "7.415"
+  94. `cell-10-6`
+     - Before: "26.999"
+     - After: "+19.5849"
+  95. `cell-10-7`
+     - Before: "7.415"
+     - After: "0.118"
+  96. `cell-10-8`
+     - Before: "0.118"
+     - After: "0.033"
+  97. `cell-10-9`
+     - Before: "0.033"
+     - After: "+0.085892"
+  98. `cell-10-10`
+     - Before: "264.1"
+     - After: "+264.142"
+  99. `cell-11-1`
+     - Before: "Priority road restoration"
+     - After: "Road length"
+  100. `cell-11-2`
+     - Before: "Normalized event-exposed length"
+     - After: "1"
+  101. `cell-11-3`
+     - Before: "1"
+     - After: "0.000 / 0.000"
+  102. `cell-11-6`
+     - Before: "0.000"
+     - After: "0"
+  103. `cell-11-9`
+     - Before: "0.000"
+     - After: "0"
+  104. `cell-12-1`
+     - Before: "Priority road restoration"
+     - After: "Road length"
+  105. `cell-12-2`
+     - Before: "Normalized event-exposed length"
+     - After: "3"
+  106. `cell-12-3`
+     - Before: "3"
+     - After: "2.626 / 2.755"
+  107. `cell-12-4`
+     - Before: "2.626"
+     - After: "20.824"
+  108. `cell-12-5`
+     - Before: "2.755"
+     - After: "18.681"
+  109. `cell-12-6`
+     - Before: "20.824"
+     - After: "+2.1426"
+  110. `cell-12-7`
+     - Before: "18.681"
+     - After: "0.091"
+  111. `cell-12-8`
+     - Before: "0.091"
+     - After: "0.082"
+  112. `cell-12-9`
+     - Before: "0.082"
+     - After: "+0.009397"
+  113. `cell-12-10`
+     - Before: "11.5"
+     - After: "+11.469"
+  114. `cell-13-1`
+     - Before: "Priority road restoration"
+     - After: "Road length"
+  115. `cell-13-2`
+     - Before: "Normalized event-exposed length"
+     - After: "5"
+  116. `cell-13-3`
+     - Before: "5"
+     - After: "3.885 / 4.006"
+  117. `cell-13-4`
+     - Before: "3.885"
+     - After: "21.363"
+  118. `cell-13-5`
+     - Before: "4.006"
+     - After: "21.368"
+  119. `cell-13-6`
+     - Before: "21.363"
+     - After: "−0.0050"
+  120. `cell-13-7`
+     - Before: "21.368"
+     - After: "0.094"
+  121. `cell-13-9`
+     - Before: "0.094"
+     - After: "−0.000022"
+  122. `cell-13-10`
+     - Before: "-0.0"
+     - After: "−0.024"
+  123. `insert-note`
+     - Before: ""
+     - After: "Note: P = priority plan; B = simple baseline. Budgets count sites, water support areas or road sections, or use normalized event-exposed road length. Gain is the reduction in modeled system loss. Reductions use the same loss before intervention as the denominator. Both differences are P minus B. The reduction gap is in percentage points (pp). Relative gain is the gain difference divided by B’s gain, expressed as a percentage. NA indicates zero baseline gain. Differences use unrounded values. At road length budget 1, no section fits under either rule."
+

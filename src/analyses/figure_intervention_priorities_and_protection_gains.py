@@ -178,6 +178,10 @@ def make_figure(
     actions: gpd.GeoDataFrame,
     performance,
     context: gpd.GeoDataFrame,
+    *,
+    output: Path = OUTPUT,
+    bar_format: str = "%.2f",
+    canvas_pixels: tuple[int, int] | None = None,
 ) -> None:
     """Render the map, comparator bars, and unit-budget curves."""
     administrative = gpd.read_parquet(ADMIN_PATH).to_crs(PROJECTED_CRS)
@@ -365,7 +369,7 @@ def make_figure(
             label=label,
             zorder=3,
         )
-        bar_ax.bar_label(bars, fmt="%.2f", fontsize=7, padding=2, color="#425461")
+        bar_ax.bar_label(bars, fmt=bar_format, fontsize=7, padding=2, color="#425461")
     bar_ax.set_xticks(x_positions)
     bar_ax.set_xticklabels([item[2] for item in BAR_ITEMS], fontsize=7.6)
     bar_ax.set_ylabel("Combined-stress consequence reduced (%)", fontsize=9)
@@ -429,8 +433,19 @@ def make_figure(
     for label, ax in zip("abc", axes, strict=True):
         draw_panel_label(ax, label)
 
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(OUTPUT, dpi=FIGURE_DPI, bbox_inches="tight", facecolor="white")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    bbox = "tight"
+    if canvas_pixels:
+        # Match a fixed Word drawing by adjusting only the outer whitespace.
+        fig.set_dpi(FIGURE_DPI)
+        fig.canvas.draw()
+        tight = fig.get_tightbbox(fig.canvas.get_renderer())
+        width, height = ((pixels + 0.1) / FIGURE_DPI for pixels in canvas_pixels)
+        if width < tight.width or height < tight.height:
+            raise ValueError("Requested canvas would clip the figure")
+        cx, cy = tight.get_points().mean(axis=0)
+        bbox = mpl.transforms.Bbox.from_bounds(cx - width/2, cy - height/2, width, height)
+    fig.savefig(output, dpi=FIGURE_DPI, bbox_inches=bbox, facecolor="white")
     plt.close(fig)
 
 
