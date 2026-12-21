@@ -78,10 +78,22 @@ Thank you for asking us to distinguish documented closures from modeled restrict
 Fire-base criticality is defined as the increase in system loss when a base is removed. Under the additive formulation in Equation (6), the water-supply term is identical before and after removal when road conditions, exposure, and other parameters are held fixed. It therefore cancels out. Consequently, even a substantial change in water availability has no effect on either the loss attributed to removing a base or the resulting ranking of bases. Please explain this property explicitly and discuss its implications for interpreting fire-base criticality.
 
 **Response:**
-response content
+Thank you for pointing out that the water term cancels in Equation (6). We agree. A change in the water constraint shifts system loss by the same amount with and without a given base. It therefore changes the level of conditional consequence but not the difference used to measure fire-base criticality. This is a property of the additive model, not evidence that water availability is unimportant for firefighting.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Methods section now explains the cancellation and the condition for reporting normalized shares and ranks:
+
+"For each removal, we hold road conditions, exposure, cell weights, and the water constraint fixed. The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses. Only the change in the accessibility penalty contributes to the removal loss. We report shares and ranks only when the sum of removal losses is positive."
+(Page 19, Lines 399–403)
+
+We checked this result by comparing normal water reliance with bounded water stress for each of the 81 bases under two road conditions and three exposure objectives. The Results section reports the outcome:
+
+"For both normal and event roads, the bounded water constraint increased total conditional consequence under all three exposure objectives. Removal losses and shares were unchanged to numerical precision, and all 81 bases retained their ranks within each comparison."
+(Page 25, Lines 536–539)
+
+The Discussion now distinguishes the ability of other bases to maintain access from the ability of crews to suppress a fire during a water outage:
+
+"A high rank identifies a base that is difficult to replace in terms of travel time and backup coverage. It does not show how effectively crews can suppress a fire during a water outage. Assessing that interaction would require a model in which water availability affects the service each base can provide."
+(Pages 28–29, Lines 606–610)
 
 ## Comment 4
 

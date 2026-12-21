@@ -2463,3 +2463,116 @@ Table 3 shows that these deficits coexist with substantial municipal differences
      - Before: ""
      - After: " The coverage percentages weight cells by their resident counts, whereas the municipal consequence total sums the population-objective scores without further weighting."
 
+## reviewer-1/comment-3
+
+### P01
+
+- Location: Data and Methods > Conditional Consequence and Fire-Base Criticality, after Equation (6)
+- Reason: 解释水项抵消和分母条件。
+- Kila decisions: KILA-D-20261221-012
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T02:40:34Z
+- Author: Kila
+- Markup SHA-256 before: `8ab5f4d389ff9c5404375381e8136fc6950931b03b9cddd2296181eba37b3d58`
+- Markup SHA-256 after: `cd55d006b0b3e85f5f130fbc8760b86cd2f06fec3e113ad780ad3260bf012183`
+- Revision IDs: `556`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T114122974902.reviewer-1-comment-3.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Fire-base criticality is reported as raw added loss and as a within-scenario share of summed removal losses.
+~~~~
+
+- After:
+
+~~~~text
+Fire-base criticality is reported as raw added loss and as a within-scenario share of summed removal losses. For each removal, we hold road conditions, exposure, cell weights, and the water constraint fixed. The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses. Only the change in the accessibility penalty contributes to the removal loss. We report shares and ranks only when the sum of removal losses is positive.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " For each removal, we hold road conditions, exposure, cell weights, and the water constraint fixed. The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses. Only the change in the accessibility penalty contributes to the removal loss. We report shares and ranks only when the sum of removal losses is positive."
+
+### P02
+
+- Location: Results > Fire-Base Accessibility Dependence
+- Reason: 报告正常与事件道路的配对核查，不把供水边界变化与道路变化混淆。
+- Kila decisions: KILA-D-20261221-012
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T02:42:28Z
+- Author: Kila
+- Markup SHA-256 before: `cd55d006b0b3e85f5f130fbc8760b86cd2f06fec3e113ad780ad3260bf012183`
+- Markup SHA-256 after: `bfe76afce4805572c8bcac9a1db55b0328d2f3f022a138ea5049a473b5f49b7a`
+- Revision IDs: `557`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T114305147542.reviewer-1-comment-3.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The contrast confirms that base value is relational: disruption changes which alternatives can substitute for a removed origin.
+~~~~
+
+- After:
+
+~~~~text
+The contrast confirms that base value is relational: disruption changes which alternatives can substitute for a removed origin. For both normal and event roads, the bounded water constraint increased total conditional consequence under all three exposure objectives. Removal losses and shares were unchanged to numerical precision, and all 81 bases retained their ranks within each comparison.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " For both normal and event roads, the bounded water constraint increased total conditional consequence under all three exposure objectives. Removal losses and shares were unchanged to numerical precision, and all 81 bases retained their ranks within each comparison."
+
+### P03
+
+- Location: Discussion > Comparison with Contemporary Reliability and Decision Methods
+- Reason: 界定排名的用途，避免推断实际供水或灭火效能。
+- Kila decisions: KILA-D-20261221-012
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T02:43:48Z
+- Author: Kila
+- Markup SHA-256 before: `bfe76afce4805572c8bcac9a1db55b0328d2f3f022a138ea5049a473b5f49b7a`
+- Markup SHA-256 after: `aa0ef850123775ea5e3903597c93dac2bb51733836d240fa6ff595652c3892de`
+- Revision IDs: `558`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T114402404706.reviewer-1-comment-3.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Our bounded water condition cannot diagnose pressure, flow, or hydrant adequacy, and fire-base availability cannot represent dispatch queues or simultaneous suppression demand.
+~~~~
+
+- After:
+
+~~~~text
+Our bounded water condition cannot diagnose pressure, flow, or hydrant adequacy, and fire-base availability cannot represent dispatch queues or simultaneous suppression demand. A high rank identifies a base that is difficult to replace in terms of travel time and backup coverage. It does not show how effectively crews can suppress a fire during a water outage. Assessing that interaction would require a model in which water availability affects the service each base can provide.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " A high rank identifies a base that is difficult to replace in terms of travel time and backup coverage. It does not show how effectively crews can suppress a fire during a water outage. Assessing that interaction would require a model in which water availability affects the service each base can provide."
+
