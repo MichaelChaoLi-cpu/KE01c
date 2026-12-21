@@ -3613,3 +3613,652 @@ Note: The “All” row includes the connected and disconnected subsets for each
      - Before: ""
      - After: "Appendix Table B3. External reinforcement and one-for-one relocation at budget level 1\nSite rule | Origin removed | Cases | Reinforcement (%) | Mean gain | Mean loss | Mean net reduction (%) | Score worse | Coverage lower | Score better, coverage lower\nConsequence | All | 81 | 0.3563 | 80.282 | 33.469 | 0.2053 | 9 | 47 | 38\nConsequence | Connected | 64 | 0.3563 | 80.029 | 42.359 | 0.1652 | 9 | 47 | 38\nConsequence | Disconnected | 17 | 0.3563 | 81.238 | 0.000 | 0.3563 | 0 | 0 | 0\nPopulation | All | 81 | 0.3271 | 73.639 | 33.391 | 0.1765 | 12 | 47 | 36\nPopulation | Connected | 64 | 0.3271 | 73.388 | 42.261 | 0.1365 | 12 | 47 | 36\nPopulation | Disconnected | 17 | 0.3271 | 74.585 | 0.000 | 0.3271 | 0 | 0 | 0\nNote: The “All” row includes the connected and disconnected subsets for each rule. Reinforcement (%) is the reduction in system loss when one origin is added without withdrawal. Mean gain and mean loss are sums of cell-level decreases and increases in consequence scores, respectively, averaged across the listed removals. Mean net reduction (%) is the mean difference between gains and losses divided by pre-intervention system loss and multiplied by 100. Each removal has equal weight. The last three columns count relocations that increase system loss, reduce the population covered within 10 minutes, or reduce both system loss and coverage, respectively. These counts overlap."
 
+## reviewer-3/comment-7
+
+### P01
+
+- Location: Data and Methods > Conditional Fire Susceptibility and Exposure，式 (2) 前
+- Reason: 交代等权理由和实际删项检验，不假定有火场标定。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:46:00Z
+- Author: Kila
+- Markup SHA-256 before: `b5ef008524b0f9b7fb798c938fb515e997c3db296eb9937c773e2964f6cdbe7a`
+- Markup SHA-256 after: `cf1239374f187abeab5c6ed6aad304207629951e6c21ff3826a20a98523803b9`
+- Revision IDs: `608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T154620145519.reviewer-3-comment-7.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The reference specification gives the four components equal weight.
+~~~~
+
+- After:
+
+~~~~text
+We give each of the four components a weight of 0.25 because we have no calibrated basis for giving one more weight than another. We omit each component in turn and average the remaining three to assess sensitivity (Appendix Table B1).
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "The"
+     - After: "We"
+  2. `replace`
+     - Before: "reference"
+     - After: "give"
+  3. `replace`
+     - Before: "specification"
+     - After: "each"
+  4. `replace`
+     - Before: "gives"
+     - After: "of"
+  5. `replace`
+     - Before: "equal"
+     - After: "a"
+  6. `insert`
+     - Before: ""
+     - After: " of 0"
+  7. `insert`
+     - Before: ""
+     - After: "25 because we have no calibrated basis for giving one more weight than another. We omit each component in turn and average the remaining three to assess sensitivity (Appendix Table B1)."
+
+### P02
+
+- Location: Data and Methods > Conditional Consequence and Fire-Base Criticality，式 (6) 前段末
+- Reason: 明确 λA、λW 的量纲、符号限制、取值和检验范围；保留公式和符号。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:46:45Z
+- Author: Kila
+- Markup SHA-256 before: `cf1239374f187abeab5c6ed6aad304207629951e6c21ff3826a20a98523803b9`
+- Markup SHA-256 after: `b18dc1f757d03173ef585c763c403f14ec7a5cd05c5163c265c12a992b1f3699`
+- Revision IDs: `620`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T154702509846.reviewer-3-comment-7.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+These are relative scores, not probabilities, burned area, monetary loss, or causal station effects.
+~~~~
+
+- After:
+
+~~~~text
+These are relative scores, not probabilities, burned area, monetary loss, or causal station effects. Both penalty multipliers are dimensionless. We set both to 1 so that moving either penalty from 0 to 1 adds one unit to the factor multiplying susceptibility and exposure. These are scaling choices, not fitted effects. With no water penalty, we test accessibility multipliers of 0.5 and 1.5, 50% below and above the reference value (Appendix Table B1). With both multipliers fixed at 1, we vary the water penalty from 0 to 0.5 to 1 in Minami Ward (Appendix Table B2). This varies the water term, not the water multiplier independently.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " Both penalty multipliers are dimensionless. We set both to 1 so that moving either penalty from 0 to 1 adds one unit to the factor multiplying susceptibility and exposure. These are scaling choices, not fitted effects. With no water penalty, we test accessibility multipliers of 0.5 and 1.5, 50% below and above the reference value (Appendix Table B1). With both multipliers fixed at 1, we vary the water penalty from 0 to 0.5 to 1 in Minami Ward (Appendix Table B2). This varies the water term, not the water multiplier independently."
+
+### P03
+
+- Location: Data and Methods > Intervention Evaluation，末段前四句
+- Reason: 说明对照规则所代表的决策依据、长度预算两方案选择方式和相同上限不等于等额支出。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:47:27Z
+- Author: Kila
+- Markup SHA-256 before: `b18dc1f757d03173ef585c763c403f14ec7a5cd05c5163c265c12a992b1f3699`
+- Markup SHA-256 after: `055237b15891fa4754343487d829d14ef7078f1d9bdbb5bb248f19e4f19d9a4b`
+- Revision IDs: `621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T154747579979.reviewer-3-comment-7.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Within-class forward selection chooses the feasible action with the largest exact marginal reduction in the conditional-consequence objective at each step. This is a greedy planning heuristic, not a certificate of global portfolio optimality. Candidate staging and water-support strategies are compared with population-oriented selection among the same candidates. Road restoration is compared with a simple rule based on road class, emergency-route status, and bridge screening.
+~~~~
+
+- After:
+
+~~~~text
+Equation 7 defines the objective, not a guarantee of global optimality. For count budgets, forward selection chooses the feasible action with the largest marginal reduction in system loss. For length budgets, it maximizes the marginal reduction per unit of normalized event-exposed length at each step and restarts at each budget level. We compare staging and water support with population-based selection to test whether the consequence score adds value beyond resident counts. The road baseline represents transport priorities: it ranks sections by road class, emergency-route status, and bridge screening. Under length budgets, it retains earlier selections and adds sections that fit. Each comparison uses the same candidates and budget ceiling, although the two plans may use different amounts of the length budget.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Within-class"
+     - After: "Equation 7 defines the objective, not a guarantee of global optimality. For count budgets,"
+  2. `delete`
+     - Before: "exact "
+     - After: ""
+  3. `insert`
+     - Before: ""
+     - After: "system loss. For length budgets, it maximizes "
+  4. `replace`
+     - Before: "conditional-consequence"
+     - After: "marginal"
+  5. `replace`
+     - Before: "objective"
+     - After: "reduction per unit of normalized event-exposed length"
+  6. `insert`
+     - Before: ""
+     - After: " and restarts at each budget level"
+  7. `replace`
+     - Before: "This"
+     - After: "We"
+  8. `replace`
+     - Before: "is a greedy planning heuristic, not a certificate of global portfolio optimality. Candidate"
+     - After: "compare"
+  9. `replace`
+     - Before: "water-support"
+     - After: "water"
+  10. `replace`
+     - Before: "strategies are compared"
+     - After: "support"
+  11. `replace`
+     - Before: "population-oriented"
+     - After: "population-based"
+  12. `replace`
+     - Before: "among"
+     - After: "to test whether"
+  13. `replace`
+     - Before: "same"
+     - After: "consequence"
+  14. `replace`
+     - Before: "candidates"
+     - After: "score adds value beyond resident counts"
+  15. `replace`
+     - Before: "Road"
+     - After: "The"
+  16. `replace`
+     - Before: "restoration"
+     - After: "road"
+  17. `replace`
+     - Before: "is"
+     - After: "baseline"
+  18. `replace`
+     - Before: "compared"
+     - After: "represents"
+  19. `replace`
+     - Before: "with"
+     - After: "transport"
+  20. `replace`
+     - Before: "a"
+     - After: "priorities:"
+  21. `replace`
+     - Before: "simple"
+     - After: "it"
+  22. `replace`
+     - Before: "rule"
+     - After: "ranks"
+  23. `replace`
+     - Before: "based"
+     - After: "sections"
+  24. `replace`
+     - Before: "on"
+     - After: "by"
+  25. `insert`
+     - Before: ""
+     - After: " Under length budgets, it retains earlier selections and adds sections that fit. Each comparison uses the same candidates and budget ceiling, although the two plans may use different amounts of the length budget."
+
+### P04
+
+- Location: Data and Methods > Robustness and Interpretation Boundaries，第一段末，保留最后一句
+- Reason: 区分正式模拟 1,000 次、每机制 100 次配对和前文每机制 10 次基地抽样；检查点只说明数值稳定性。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:48:12Z
+- Author: Kila
+- Markup SHA-256 before: `055237b15891fa4754343487d829d14ef7078f1d9bdbb5bb248f19e4f19d9a4b`
+- Markup SHA-256 after: `5cd8e1dd6c676ccb01d4e40d7fd3e1fc794eac074a9d31f9a5e9019b0a1dad03`
+- Revision IDs: `667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T154834594975.reviewer-3-comment-7.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Built-form component deletion and alternative accessibility multipliers test priority stability, while convergence checkpoints assess replicated road reliability. Fixed event-specific road-restoration bundles are evaluated unchanged across additional road states.
+~~~~
+
+- After:
+
+~~~~text
+We use 1,000 replicates for the formal reliability estimate and assess whether this number is sufficient by comparing successive estimates of 10-minute coverage. From 750 to 1,000 replicates, the mean absolute change in cell-level timely-access probability is 0.0009 and the maximum is 0.0217 (Appendix Table B1). Separately, we compare fixed priority and baseline plans in the same 100 states per mechanism at the nominal 3% input. The paired difference measures the extra reduction in system loss relative to a competing plan. Retained gain instead compares the same plan across road states.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Built-form"
+     - After: "We"
+  2. `replace`
+     - Before: "component"
+     - After: "use"
+  3. `replace`
+     - Before: "deletion"
+     - After: "1,000 replicates for the formal reliability estimate"
+  4. `replace`
+     - Before: "alternative"
+     - After: "assess"
+  5. `replace`
+     - Before: "accessibility"
+     - After: "whether"
+  6. `replace`
+     - Before: "multipliers"
+     - After: "this"
+  7. `replace`
+     - Before: "test"
+     - After: "number is sufficient by comparing successive estimates of 10-minute coverage. From 750 to 1,000 replicates, the mean absolute change in cell-level timely-access probability is 0.0009 and the maximum is 0.0217 (Appendix Table B1). Separately, we compare fixed"
+  8. `replace`
+     - Before: "stability,"
+     - After: "and"
+  9. `replace`
+     - Before: "while"
+     - After: "baseline"
+  10. `replace`
+     - Before: "convergence"
+     - After: "plans"
+  11. `replace`
+     - Before: "checkpoints"
+     - After: "in"
+  12. `replace`
+     - Before: "assess"
+     - After: "the"
+  13. `replace`
+     - Before: "replicated"
+     - After: "same"
+  14. `replace`
+     - Before: "road"
+     - After: "100"
+  15. `replace`
+     - Before: "reliability"
+     - After: "states per mechanism at the nominal 3% input"
+  16. `replace`
+     - Before: "Fixed"
+     - After: "The"
+  17. `replace`
+     - Before: "event-specific"
+     - After: "paired"
+  18. `replace`
+     - Before: "road-restoration"
+     - After: "difference"
+  19. `replace`
+     - Before: "bundles"
+     - After: "measures"
+  20. `replace`
+     - Before: "are"
+     - After: "the"
+  21. `replace`
+     - Before: "evaluated"
+     - After: "extra"
+  22. `replace`
+     - Before: "unchanged"
+     - After: "reduction in system loss relative to a competing plan. Retained gain instead compares the same plan"
+  23. `delete`
+     - Before: " additional"
+     - After: ""
+
+### P05
+
+- Location: Results > Fire-Base Accessibility Dependence，地理分布句后
+- Reason: 在同一道路情景下直接比较三目标；区别于同一目标跨随机道路状态的稳定性。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:48:55Z
+- Author: Kila
+- Markup SHA-256 before: `5cd8e1dd6c676ccb01d4e40d7fd3e1fc794eac074a9d31f9a5e9019b0a1dad03`
+- Markup SHA-256 after: `668b640f4487acc7d8c252df58cdaa1301552a5902f666ab424503eaf06c74d9`
+- Revision IDs: `712`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T154917100070.reviewer-3-comment-7.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The geographic spread of leading bases indicates that difficult substitution is not restricted to the prefectural urban core.
+~~~~
+
+- After:
+
+~~~~text
+The geographic spread of leading bases indicates that difficult substitution is not restricted to the prefectural urban core. On the event road network, pairwise Spearman rank correlations across the three objectives range from 0.924 to 0.990 for the 81 bases. The population and older-population vulnerability lists share nine of their ten leading bases. The critical-facility list shares five bases with the vulnerability list. A population-only selection includes six of the ten leading bases for critical facilities and misses four.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " On the event road network, pairwise Spearman rank correlations across the three objectives range from 0.924 to 0.990 for the 81 bases. The population and older-population vulnerability lists share nine of their ten leading bases. The critical-facility list shares five bases with the vulnerability list. A population-only selection includes six of the ten leading bases for critical facilities and misses four."
+
+### P06
+
+- Location: Results > Intervention Priorities and Protection Gains，第一段第 5–8 句
+- Reason: 保留本段前面原事件四个减幅和表 5 的两方案数据，改用原处重复报数的篇幅呈现四组配对中位数和低于基线的次数。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:49:51Z
+- Author: Kila
+- Markup SHA-256 before: `668b640f4487acc7d8c252df58cdaa1301552a5902f666ab424503eaf06c74d9`
+- Markup SHA-256 after: `5f718126303d529467d8f0100fb13d1c4128b10c188524168580b6201efba8a5`
+- Revision IDs: `713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T155006685599.reviewer-3-comment-7.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Prioritization generally matched or improved on the simple baseline, although the gain depended on action class and budget. At budget level 3, staging produced reductions of 1.009% under prioritization and 1.007% under the population baseline, while water support produced 0.814% and 0.766%, respectively. Section-count road restoration produced 0.105% under prioritization compared with 0.027% under the road-class baseline. The length-aware road comparison was narrower at 0.091% versus 0.082%.
+~~~~
+
+- After:
+
+~~~~text
+At budget level 3, we also compare the fixed plans across 300 simulated road states (Table B4 in the separate Appendix). The median additional reduction in system loss over the baseline is 0.0026 percentage points for staging, 0.0475 for water support, 0.0769 for section-count restoration, and 0.0094 for length-based restoration. The priority plan underperforms the baseline in 78 states for staging, six for section-count restoration, nine for length-based restoration, and none for water support.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete`
+     - Before: "Prioritization generally matched or improved on the simple baseline, although the gain depended on action class and budget. "
+     - After: ""
+  2. `replace`
+     - Before: "staging"
+     - After: "we"
+  3. `replace`
+     - Before: "produced"
+     - After: "also"
+  4. `replace`
+     - Before: "reductions of 1.009% under prioritization and 1.007% under"
+     - After: "compare"
+  5. `replace`
+     - Before: "population"
+     - After: "fixed plans across 300 simulated road states (Table B4 in the separate Appendix). The median additional reduction in system loss over the"
+  6. `insert`
+     - Before: ""
+     - After: " is 0.0026 percentage points for staging"
+  7. `replace`
+     - Before: "while"
+     - After: "0.0475 for"
+  8. `replace`
+     - Before: " produced"
+     - After: ","
+  9. `replace`
+     - Before: "814%"
+     - After: "0769 for section-count restoration,"
+  10. `replace`
+     - Before: "766%,"
+     - After: "0094"
+  11. `replace`
+     - Before: "respectively."
+     - After: "for"
+  12. `replace`
+     - Before: "Section-count road"
+     - After: "length-based"
+  13. `delete`
+     - Before: " produced 0.105% under prioritization compared with 0.027% under the road-class baseline"
+     - After: ""
+  14. `replace`
+     - Before: "length-aware"
+     - After: "priority"
+  15. `replace`
+     - Before: "road"
+     - After: "plan"
+  16. `replace`
+     - Before: "comparison"
+     - After: "underperforms"
+  17. `replace`
+     - Before: "was"
+     - After: "the"
+  18. `replace`
+     - Before: "narrower"
+     - After: "baseline"
+  19. `replace`
+     - Before: "at"
+     - After: "in"
+  20. `replace`
+     - Before: "0"
+     - After: "78 states for staging, six for section-count restoration, nine for length-based restoration, and none for water support"
+  21. `delete`
+     - Before: "091% versus 0.082%."
+     - After: ""
+
+### P07
+
+- Location: Discussion > Principal Findings，段末倒数第三、二句
+- Reason: 讨论同一类别中选择规则的增量价值及其稳定性，区分优先方案低于对照与同一方案的收益保留率；保留后文关于保留率的讨论。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:50:24Z
+- Author: Kila
+- Markup SHA-256 before: `5f718126303d529467d8f0100fb13d1c4128b10c188524168580b6201efba8a5`
+- Markup SHA-256 after: `b8fd9b7a55c6940bfc27805f5f571cdff5ca10d2de41a86331a5aff0e8fae6f0`
+- Revision IDs: `751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T155038541579.reviewer-3-comment-7.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The nearly identical staging benefits show that a more elaborate objective does not necessarily yield a materially better decision. The road-restoration results provide a clearer within-class advantage, but the fixed-plan tail results reveal circumstances in which that advantage does not transfer.
+~~~~
+
+- After:
+
+~~~~text
+At budget level 3, the two staging plans share two of their three sites. Staging reduces loss under both rules, but the slight advantage of the priority plan in the event case reverses in 26% of simulated states. For section-count restoration, the advantage is small in absolute terms but persists in 294 of 300 states. A consistent advantage over the baseline does not imply that a plan retains its event-case benefit. Under the length budget, the priority plan performs better in 290 states at level 3 but in only 122 at level 5. At level 5, its median difference is close to zero. For water support, the fixed service areas make the absolute gain independent of road failures in this model. Only the denominator changes, so the narrow range does not establish reliable water delivery.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "The"
+     - After: "At"
+  2. `replace`
+     - Before: "nearly"
+     - After: "budget"
+  3. `replace`
+     - Before: "identical"
+     - After: "level 3, the two"
+  4. `replace`
+     - Before: "benefits"
+     - After: "plans"
+  5. `replace`
+     - Before: "show"
+     - After: "share"
+  6. `replace`
+     - Before: "that"
+     - After: "two"
+  7. `replace`
+     - Before: "a"
+     - After: "of"
+  8. `replace`
+     - Before: "more"
+     - After: "their"
+  9. `replace`
+     - Before: "elaborate"
+     - After: "three"
+  10. `replace`
+     - Before: "objective does not necessarily yield a materially better decision"
+     - After: "sites"
+  11. `replace`
+     - Before: "The"
+     - After: "Staging"
+  12. `replace`
+     - Before: "road-restoration"
+     - After: "reduces"
+  13. `replace`
+     - Before: "results"
+     - After: "loss"
+  14. `replace`
+     - Before: "provide"
+     - After: "under"
+  15. `replace`
+     - Before: "a"
+     - After: "both"
+  16. `replace`
+     - Before: "clearer within-class advantage"
+     - After: "rules"
+  17. `replace`
+     - Before: "fixed-plan"
+     - After: "slight"
+  18. `replace`
+     - Before: "tail"
+     - After: "advantage"
+  19. `replace`
+     - Before: "results"
+     - After: "of"
+  20. `replace`
+     - Before: "reveal"
+     - After: "the"
+  21. `replace`
+     - Before: "circumstances"
+     - After: "priority plan"
+  22. `replace`
+     - Before: "which"
+     - After: "the"
+  23. `replace`
+     - Before: "that"
+     - After: "event case reverses in 26% of simulated states. For section-count restoration, the"
+  24. `insert`
+     - Before: ""
+     - After: " is small in absolute terms but persists in 294 of 300 states. A consistent advantage over the baseline"
+  25. `replace`
+     - Before: "transfer"
+     - After: "imply that a plan retains its event-case benefit"
+  26. `insert`
+     - Before: ""
+     - After: " Under the length budget, the priority plan performs better in 290 states at level 3 but in only 122 at level 5. At level 5, its median difference is close to zero. For water support, the fixed service areas make the absolute gain independent of road failures in this model. Only the denominator changes, so the narrow range does not establish reliable water delivery."
+
+### P08
+
+- Location: 独立 Appendix B，调配小节之后、Appendix Figures 分节符之前
+- Reason: 单独交代固定方案、配对、同状态分母、等权汇总及分机制结果，不将重复使用的 300 个状态说成 6,000 个独立样本。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:50:53Z
+- Author: Kila
+- Markup SHA-256 before: `43445f84dcbc11779f282ea404dcceb7b55c23101ccce553e4c49b19507c6fc8`
+- Markup SHA-256 after: `90707a16a91aec85cfdd20b29168b3c2dde9645b85256cbfc3c0148a65f263d9`
+- Revision IDs: `40, 41, 42, 43, 44, 45, 46, 47`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T155056730509.reviewer-3-comment-7.P08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `7faeb6557839536aa9aad3a88b200daf72c099b4939bc8dff0f74a6bc94a8733`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Of these, 107 reduce system loss, but only 33 also increase the population covered within 10 minutes (Appendix Table B3).
+~~~~
+
+- After:
+
+~~~~text
+Of these, 107 reduce system loss, but only 33 also increase the population covered within 10 minutes (Appendix Table B3).
+Paired comparisons of fixed intervention plans
+We keep the plans selected on the event road network fixed at budget levels 1–5. Staging uses external reinforcement, not relocation. For each of the three failure mechanisms, we evaluate both plans in the same 100 road states at the nominal 3% failed-length input. We use the same 300 states across budgets. We reroute on each network without selecting new actions and keep the water constraint fixed before intervention.
+For each state, we subtract the baseline plan’s reduction in system loss from the priority plan’s reduction. We divide by the pre-intervention loss in that state and multiply by 100 to express the difference in percentage points. Both plans use the population objective. Table B4 gives equal weight to each state. Its percentiles describe variation across the specified scenarios, not confidence intervals or estimates of how often those conditions occur.
+At level 3, the priority staging plan yields less benefit than the population baseline in 27 of 100 length-dependent states, 23 of 100 clustered states, and 28 of 100 hazard-weighted states. For section-count restoration, the corresponding counts are 4, 1, and 1.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Paired comparisons of fixed intervention plans\nWe keep the plans selected on the event road network fixed at budget levels 1–5. Staging uses external reinforcement, not relocation. For each of the three failure mechanisms, we evaluate both plans in the same 100 road states at the nominal 3% failed-length input. We use the same 300 states across budgets. We reroute on each network without selecting new actions and keep the water constraint fixed before intervention.\nFor each state, we subtract the baseline plan’s reduction in system loss from the priority plan’s reduction. We divide by the pre-intervention loss in that state and multiply by 100 to express the difference in percentage points. Both plans use the population objective. Table B4 gives equal weight to each state. Its percentiles describe variation across the specified scenarios, not confidence intervals or estimates of how often those conditions occur.\nAt level 3, the priority staging plan yields less benefit than the population baseline in 27 of 100 length-dependent states, 23 of 100 clustered states, and 28 of 100 hazard-weighted states. For section-count restoration, the corresponding counts are 4, 1, and 1."
+
+### P09
+
+- Location: 独立 Appendix Tables，表 B3 注后、末节结束前
+- Reason: 16 行列出两方案选择不同的全部组合，另 4 组表注报告。保留 5 位小数，避免长度预算 5 的微小负差显示成负零。
+- Kila decisions: KILA-D-20261221-032, KILA-D-20261221-033, KILA-D-20261221-034
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T06:51:05Z
+- Author: Kila
+- Markup SHA-256 before: `90707a16a91aec85cfdd20b29168b3c2dde9645b85256cbfc3c0148a65f263d9`
+- Markup SHA-256 after: `fa3d9f7bd189b0ad477fdfb9f573e5b1794428abba1c967e54e37126798bc452`
+- Revision IDs: `48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T155111100129.reviewer-3-comment-7.P09.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `152917cedf379252806117a5a655d7acb4d16432ec0fa2ea302be4f03fc8f9cc`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+These counts overlap.
+~~~~
+
+- After:
+
+~~~~text
+These counts overlap.
+Appendix Table B4. Additional reduction in system loss from priority plans relative to simple baselines
+Action | Budget | Event (pp) | P5 (pp) | Median (pp) | P95 (pp) | Higher | Equal | Lower
+Staging | 1 | 0.02918 | 0.01392 | 0.02773 | 0.03457 | 293 | 0 | 7
+Staging | 3 | 0.00259 | −0.01148 | 0.00259 | 0.02868 | 222 | 0 | 78
+Staging | 4 | 0.05258 | 0.03360 | 0.05197 | 0.06505 | 295 | 0 | 5
+Water support | 2 | 0.05055 | 0.05005 | 0.05039 | 0.05050 | 300 | 0 | 0
+Water support | 3 | 0.04763 | 0.04715 | 0.04748 | 0.04758 | 300 | 0 | 0
+Water support | 4 | 0.03861 | 0.03822 | 0.03848 | 0.03856 | 300 | 0 | 0
+Water support | 5 | 0.04687 | 0.04640 | 0.04671 | 0.04682 | 300 | 0 | 0
+Roads: count | 1 | 0.06599 | 0.06106 | 0.06553 | 0.07700 | 293 | 0 | 7
+Roads: count | 2 | 0.07340 | 0.06793 | 0.07271 | 0.07425 | 293 | 1 | 6
+Roads: count | 3 | 0.07781 | 0.06626 | 0.07690 | 0.08161 | 294 | 0 | 6
+Roads: count | 4 | 0.08280 | 0.07137 | 0.08203 | 0.08498 | 300 | 0 | 0
+Roads: count | 5 | 0.08589 | 0.07402 | 0.08499 | 0.08707 | 300 | 0 | 0
+Roads: length | 2 | 0.07716 | 0.07215 | 0.07655 | 0.07868 | 293 | 0 | 7
+Roads: length | 3 | 0.00940 | 0.00332 | 0.00937 | 0.01172 | 290 | 1 | 9
+Roads: length | 4 | 0.01176 | 0.00567 | 0.01172 | 0.01404 | 296 | 0 | 4
+Roads: length | 5 | −0.00002 | −0.00009 | −0.00002 | 0.00235 | 122 | 0 | 178
+Note: Positive values favor the priority plan. Event uses unrounded reductions on the event road network. P5, median and P95 are the 5th, 50th and 95th percentiles of paired differences in percentage points (pp). Higher, Equal and Lower count states in which the priority plan provides more, the same or less benefit than the baseline (300 states per row). We count differences within 10⁻⁹ pp of zero as ties before rounding. Roads: count uses the number of sections; Roads: length uses normalized event-exposed length. Both rules select the same sites for staging at levels 2 and 5 and the same water-support area at level 1. No section fits the length budget at level 1. These four comparisons have zero differences in all 300 states.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Appendix Table B4. Additional reduction in system loss from priority plans relative to simple baselines\nAction | Budget | Event (pp) | P5 (pp) | Median (pp) | P95 (pp) | Higher | Equal | Lower\nStaging | 1 | 0.02918 | 0.01392 | 0.02773 | 0.03457 | 293 | 0 | 7\nStaging | 3 | 0.00259 | −0.01148 | 0.00259 | 0.02868 | 222 | 0 | 78\nStaging | 4 | 0.05258 | 0.03360 | 0.05197 | 0.06505 | 295 | 0 | 5\nWater support | 2 | 0.05055 | 0.05005 | 0.05039 | 0.05050 | 300 | 0 | 0\nWater support | 3 | 0.04763 | 0.04715 | 0.04748 | 0.04758 | 300 | 0 | 0\nWater support | 4 | 0.03861 | 0.03822 | 0.03848 | 0.03856 | 300 | 0 | 0\nWater support | 5 | 0.04687 | 0.04640 | 0.04671 | 0.04682 | 300 | 0 | 0\nRoads: count | 1 | 0.06599 | 0.06106 | 0.06553 | 0.07700 | 293 | 0 | 7\nRoads: count | 2 | 0.07340 | 0.06793 | 0.07271 | 0.07425 | 293 | 1 | 6\nRoads: count | 3 | 0.07781 | 0.06626 | 0.07690 | 0.08161 | 294 | 0 | 6\nRoads: count | 4 | 0.08280 | 0.07137 | 0.08203 | 0.08498 | 300 | 0 | 0\nRoads: count | 5 | 0.08589 | 0.07402 | 0.08499 | 0.08707 | 300 | 0 | 0\nRoads: length | 2 | 0.07716 | 0.07215 | 0.07655 | 0.07868 | 293 | 0 | 7\nRoads: length | 3 | 0.00940 | 0.00332 | 0.00937 | 0.01172 | 290 | 1 | 9\nRoads: length | 4 | 0.01176 | 0.00567 | 0.01172 | 0.01404 | 296 | 0 | 4\nRoads: length | 5 | −0.00002 | −0.00009 | −0.00002 | 0.00235 | 122 | 0 | 178\nNote: Positive values favor the priority plan. Event uses unrounded reductions on the event road network. P5, median and P95 are the 5th, 50th and 95th percentiles of paired differences in percentage points (pp). Higher, Equal and Lower count states in which the priority plan provides more, the same or less benefit than the baseline (300 states per row). We count differences within 10⁻⁹ pp of zero as ties before rounding. Roads: count uses the number of sections; Roads: length uses normalized event-exposed length. Both rules select the same sites for staging at levels 2 and 5 and the same water-support area at level 1. No section fits the length budget at level 1. These four comparisons have zero differences in all 300 states."
+

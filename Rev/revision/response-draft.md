@@ -468,7 +468,31 @@ response content
 Key parameters lack sources or calibration explanations: the 10-minute threshold, 3% nominal failed-length share, 1,000 replicates, equal αk weighting, and λA/λW values. How are λA/λW dimensions and ranges determined, and are they covered by sensitivity analysis? Trade-offs among the three exposure objectives (population/vulnerability/facility) and cross-objective consistency are also unaddressed. In "Intervention Priorities and Protection Gains," at budget level 3, staging is 1.009% vs 1.007% and road restoration is 0.105% vs 0.027%; the former shows almost no substantive difference, while the latter has a very small absolute gain. The statement that budget units are "comparable only within action class" limits cross-resource ranking and may cause the abstract phrase "prioritized actions matched or exceeded baselines" to be overinterpreted. Effect-size uncertainty, multiple budget levels, and baseline selection rationale should be reported.
 
 **Response:**
-response content
+Thank you for asking us to distinguish the size of a gain from its consistency across road conditions. The revised Methods explain the parameter choices and comparison rules, the Results compare the three exposure objectives, and the Discussion and separate Appendix examine when the priority plans outperform their baselines.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+We choose 10 minutes as the midpoint of the 5-, 10-, and 15-minute cutoffs, not as a service standard. We likewise choose 3% as the middle of the 1%, 3%, and 5% scenarios and calibrate failure intensity to that target before applying the event mask. The target is not an observed failure rate. Increasing the simulation count from 750 to 1,000 changes cell-level timely-access probabilities by 0.0009 on average in absolute terms, with a maximum change of 0.0217. We assign each susceptibility component a weight of 0.25 because we lack evidence for unequal weights and test sensitivity by omitting each component in turn. Both penalty multipliers are nonnegative and dimensionless. Setting each to 1 gives a unit increase in either penalty the same weight. We test the accessibility multiplier directly, but the water sensitivity test has a narrower scope:
+
+"With no water penalty, we test accessibility multipliers of 0.5 and 1.5, 50% below and above the reference value (Appendix Table B1). With both multipliers fixed at 1, we vary the water penalty from 0 to 0.5 to 1 in Minami Ward (Appendix Table B2). This varies the water term, not the water multiplier independently."
+(Pages 20–21, Lines 429–432)
+
+Across the 81 bases on the event road network, pairwise Spearman correlations range from 0.924 to 0.990. The Results show why this overall agreement does not make the objectives interchangeable when selecting a short list:
+
+"The population and older-population vulnerability lists share nine of their ten leading bases. The critical-facility list shares five bases with the vulnerability list. A population-only selection includes six of the ten leading bases for critical facilities and misses four."
+(Pages 28–29, Lines 606–609)
+
+The intervention analysis uses the population objective. Within each comparison, the two plans face the same candidates and budget ceiling, although they may use different amounts of the length budget. The priority rule uses greedy selection, which does not guarantee a global optimum. The Methods explain the choice of baselines:
+
+"We compare staging and water support with population-based selection to test whether the consequence score adds value beyond resident counts. The road baseline represents transport priorities: it ranks sections by road class, emergency-route status, and bridge screening."
+(Page 23, Lines 486–490)
+
+Table B4 in the separate Appendix compares fixed plans at budget levels 1–5 in the same 300 road states, 100 per failure mechanism at the nominal 3% input. It reports the median, 5th and 95th percentiles, and counts of positive, zero and negative differences. The table note identifies the four comparisons that yield zero differences throughout. The Appendix defines the contrast as follows:
+
+"For each state, we subtract the baseline plan’s reduction in system loss from the priority plan’s reduction. We divide by the pre-intervention loss in that state and multiply by 100 to express the difference in percentage points. Both plans use the population objective. Table B4 gives equal weight to each state. Its percentiles describe variation across the specified scenarios, not confidence intervals or estimates of how often those conditions occur."
+(Page 5, Lines 82–87)
+
+At level 3, the median additional reduction is only 0.00259 percentage points for staging (5th–95th percentiles: −0.01148 to 0.02868) and 0.07690 percentage points for section-count restoration (0.06626 to 0.08161). The Discussion explains the difference in consistency:
+
+"At budget level 3, the two staging plans share two of their three sites. Staging reduces loss under both rules, but the slight advantage of the priority plan in the event case reverses in 26% of simulated states. For section-count restoration, the advantage is small in absolute terms but persists in 294 of 300 states."
+(Page 31, Lines 670–673)
+
+We agree that the phrase “matched or exceeded” in the Abstract is too broad. Under the length budget at level 5, the priority plan falls short of the baseline in 178 of 300 states, although the median difference is only −0.00002 percentage points. For water support, fixed service areas make the absolute gain invariant to road failures in the model; the narrow range does not demonstrate reliable delivery. These comparisons support neither a uniform advantage across budgets nor a ranking of resource types by cost-effectiveness.
