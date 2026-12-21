@@ -256,10 +256,22 @@ Thank you for raising this question. The earthquake was an actual event that occ
 The paper uses τ = 10 min as the main backup threshold and reports coverage at that threshold, but there is no reference to fire-service standards, response-time studies, or local practice in Kumamoto. Is 10 minutes the local target? Is it a national standard? Is it chosen for comparability with other studies?
 
 **Response:**
-response content
+Thank you for asking how we chose the 10-minute threshold. We selected it for this analysis. We did not derive it from a Kumamoto service target or a Japanese national standard, nor did we choose it to match another study. As the midpoint of the three travel times we tested, 10 minutes gives us a common basis for comparing access to one fire base with access to a backup base.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Methods section now explains this choice and defines the two coverage criteria:
+
+"We use 10 minutes, the midpoint of the 5-, 10-, and 15-minute thresholds in our study design, to compare timely access and backup coverage at a common cutoff. This is an analytical choice, not a threshold we adopted from a Kumamoto service target, a Japanese national standard, or a previous study. Timely access requires at least one base within the threshold, whereas backup coverage requires at least two."
+(Pages 15–16, Lines 322–327)
+
+We also clarify that we varied the threshold for the coverage comparison only. The consequence model still uses 10 minutes for the backup penalty:
+
+"We vary the time threshold only for the coverage comparison. We count reachable bases on the fixed event road network and estimate timely access over the same 1,000 simulated road states in the formal 3% case. The backup penalty in the consequence model retains the 10-minute threshold."
+(Page 18, Lines 370–373)
+
+The Results section now reports population coverage at all three thresholds, distinguishing simulated road failures from the fixed event road network:
+
+"At 5, 10, and 15 minutes, population-weighted coverage in the formal 3% case was 55.74%, 78.04%, and 81.63%, respectively. On the fixed event road network, the corresponding population shares within reach of at least one base were 56.66%, 78.80%, and 82.25%. The shares within reach of at least two bases were 19.90%, 58.60%, and 72.56%."
+(Page 26, Lines 534–538)
 
 ## Comment 3
 

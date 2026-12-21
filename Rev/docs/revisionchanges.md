@@ -2878,3 +2878,116 @@ Road passability, post-event speeds, hydrant function, water pressure, vehicles,
      - Before: ""
      - After: " An engine already responding to another incident may be unavailable, and simultaneous fires may compete for the same engine. Crews may then have to respond from a more distant base, or an incident may have to wait for an engine. The modeled probability measures travel-time coverage, not the probability of arrival within 10 minutes of a call or of successful suppression."
 
+## reviewer-2/comment-2
+
+### P01
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, before Equation (4)
+- Reason: 说明为分析设定及其内部可比性，明确至少一个和至少两个基地的区别。
+- Kila decisions: KILA-D-20261221-018
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:47:40Z
+- Author: Kila
+- Markup SHA-256 before: `f2efdb09857c640eed01901153280eee2bc7ee15a06d4391d966091d85c18ef5`
+- Markup SHA-256 after: `03d5633d3c4b3b8dccab6b8d4233108e19bd128e6abbe1b5842898cdccdd7a71`
+- Revision IDs: `593`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T124802835333.reviewer-2-comment-2.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Equation 4 defines these measures; the main backup threshold is 10 minutes.
+~~~~
+
+- After:
+
+~~~~text
+Equation 4 defines these measures; the main backup threshold is 10 minutes. We use 10 minutes, the midpoint of the 5-, 10-, and 15-minute thresholds in our study design, to compare timely access and backup coverage at a common cutoff. This is an analytical choice, not a threshold we adopted from a Kumamoto service target, a Japanese national standard, or a previous study. Timely access requires at least one base within the threshold, whereas backup coverage requires at least two.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We use 10 minutes, the midpoint of the 5-, 10-, and 15-minute thresholds in our study design, to compare timely access and backup coverage at a common cutoff. This is an analytical choice, not a threshold we adopted from a Kumamoto service target, a Japanese national standard, or a previous study. Timely access requires at least one base within the threshold, whereas backup coverage requires at least two."
+
+### P02
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, after Equation (5)
+- Reason: 划清固定震后道路与附加随机失能情景，以及阈值核对覆盖的指标范围。
+- Kila decisions: KILA-D-20261221-018
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:48:33Z
+- Author: Kila
+- Markup SHA-256 before: `03d5633d3c4b3b8dccab6b8d4233108e19bd128e6abbe1b5842898cdccdd7a71`
+- Markup SHA-256 after: `3ebc1a053151d89f29bf5d50fec426222b44c126c0154a0a13406a7a7429330e`
+- Revision IDs: `594`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T124856556156.reviewer-2-comment-2.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Population-weighted coverage, cell probabilities, disconnection frequency, upper response-time quantiles, and checkpoint changes together assess convergence.
+~~~~
+
+- After:
+
+~~~~text
+Population-weighted coverage, cell probabilities, disconnection frequency, upper response-time quantiles, and checkpoint changes together assess convergence. We vary the time threshold only for the coverage comparison. We count reachable bases on the fixed event road network and estimate timely access over the same 1,000 simulated road states in the formal 3% case. The backup penalty in the consequence model retains the 10-minute threshold.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We vary the time threshold only for the coverage comparison. We count reachable bases on the fixed event road network and estimate timely access over the same 1,000 simulated road states in the formal 3% case. The backup penalty in the consequence model retains the 10-minute threshold."
+
+### P03
+
+- Location: Results > Post-Earthquake Fire-Service Accessibility and Reliability, after the comparison of nominal inputs
+- Reason: 给出同口径对照，不能将固定路况的备援比例误读为随机情景可靠性。
+- Kila decisions: KILA-D-20261221-018
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:49:33Z
+- Author: Kila
+- Markup SHA-256 before: `3ebc1a053151d89f29bf5d50fec426222b44c126c0154a0a13406a7a7429330e`
+- Markup SHA-256 after: `fd3391d91276c3d9f24df747e98165e71259ebfa6a8f9b14271de506336675cd`
+- Revision IDs: `595`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T124957100734.reviewer-2-comment-2.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Mean coverage was 78.58% under the 1% input, 78.04% under the formal 3% case, 77.51% under 5%, and 75.84% under the 10% stress case.
+~~~~
+
+- After:
+
+~~~~text
+Mean coverage was 78.58% under the 1% input, 78.04% under the formal 3% case, 77.51% under 5%, and 75.84% under the 10% stress case. At 5, 10, and 15 minutes, population-weighted coverage in the formal 3% case was 55.74%, 78.04%, and 81.63%, respectively. On the fixed event road network, the corresponding population shares within reach of at least one base were 56.66%, 78.80%, and 82.25%. The shares within reach of at least two bases were 19.90%, 58.60%, and 72.56%.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " At 5, 10, and 15 minutes, population-weighted coverage in the formal 3% case was 55.74%, 78.04%, and 81.63%, respectively. On the fixed event road network, the corresponding population shares within reach of at least one base were 56.66%, 78.80%, and 82.25%. The shares within reach of at least two bases were 19.90%, 58.60%, and 72.56%."
+
