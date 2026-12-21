@@ -487,10 +487,22 @@ With the new table first, the subsequent tables and their references follow the 
 The abstract reports coverage values for Amakusa, Kamiamakusa, Minamata, and Kumamoto City wards, but the main text does not explain why these particular municipalities are highlighted.
 
 **Response:**
-response content
+Thank you for pointing out that we did not explain our choice of examples. The revised Abstract, Results, and Discussion clarify that we highlight Amakusa, Kamiamakusa, and Minamata because they have the largest numbers of residents outside modeled 10-minute driving coverage, not the lowest coverage rates. This comparison is post hoc. We include all five wards of Kumamoto City to show the full range of urban coverage within the city.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Abstract now states:
+
+"Under the event-specific road scenario, the three cities with the largest uncovered populations had 10-minute coverage of 20.1% (Amakusa), 4.7% (Kamiamakusa), and 1.6% (Minamata), versus 83.5–99.8% across Kumamoto City’s five wards."
+(Page 1, Lines 16–19)
+
+The Results explain how we selected the examples and report their share of the prefecture’s population beyond the threshold:
+
+"For a post hoc comparison, we ranked the 49 reporting units by the number of residents outside modeled 10-minute driving coverage under the event-specific road scenario. The three largest counts were in Amakusa City (60,594), Kamiamakusa City (23,359), and Minamata City (23,160). Together, these cities accounted for 107,113 of the 368,580 residents beyond the threshold in the prefecture (29.1%). We included all five wards of Kumamoto City as an urban comparison to show the full range of coverage within the city."
+(Pages 28–29, Lines 591–597)
+
+The Discussion illustrates why the distinction between counts and rates matters:
+
+"The three cities had the largest numbers of residents beyond a 10-minute drive, not the lowest coverage rates. For example, Amakusa had a higher coverage rate than Minamata, yet more than twice as many residents lived beyond the threshold in Amakusa."
+(Page 37, Lines 786–789)
 
 # Reviewer 3
 

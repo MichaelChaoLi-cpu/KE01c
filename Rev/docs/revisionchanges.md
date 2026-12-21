@@ -8271,3 +8271,161 @@ Note: P = priority plan; B = simple baseline. Budgets count sites, water support
      - Before: ""
      - After: "Note: P = priority plan; B = simple baseline. Budgets count sites, water support areas or road sections, or use normalized event-exposed road length. Gain is the reduction in modeled system loss. Reductions use the same loss before intervention as the denominator. Both differences are P minus B. The reduction gap is in percentage points (pp). Relative gain is the gain difference divided by B’s gain, expressed as a percentage. NA indicates zero baseline gain. Differences use unrounded values. At road length budget 1, no section fits under either rule."
 
+## reviewer-2/comment-7
+
+### P01
+
+- Location: Abstract, event-specific coverage sentence before the Yatsushiro Fire Station comparison
+- Reason: Explain why the three cities appear in the abstract while keeping each percentage tied to the share covered.
+- Kila decisions: KILA-D-20261222-002, KILA-D-20261222-003
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T22:26:16Z
+- Author: Kila
+- Markup SHA-256 before: `1190dda8c58276d256f4d865b6d2342e0f5d5fb1a54eee247fbf70704e61889f`
+- Markup SHA-256 after: `4cc1b6d3aed73026f6d16b2709f59cb532ec4538b0ec3f566cfd87da5d1b77a3`
+- Revision IDs: `1503, 1504, 1505, 1506, 1507, 1508, 1509, 1510, 1511, 1512, 1513, 1514, 1515, 1516, 1517, 1518, 1519, 1520, 1521, 1522`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T072616475750.reviewer-2-comment-7.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Under the event-specific road scenario, population coverage within 10 minutes was 20.1% in Amakusa City, 4.7% in Kamiamakusa City, and 1.6% in Minamata City, compared with 83.5–99.8% across Kumamoto City wards.
+~~~~
+
+- After:
+
+~~~~text
+Under the event-specific road scenario, the three cities with the largest uncovered populations had 10-minute coverage of 20.1% (Amakusa), 4.7% (Kamiamakusa), and 1.6% (Minamata), versus 83.5–99.8% across Kumamoto City’s five wards.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "population"
+     - After: "the three cities with the largest uncovered populations had 10-minute"
+  2. `replace`
+     - Before: "within 10 minutes was"
+     - After: "of"
+  3. `replace`
+     - Before: "in "
+     - After: "("
+  4. `replace`
+     - Before: " City"
+     - After: ")"
+  5. `replace`
+     - Before: "in "
+     - After: "("
+  6. `replace`
+     - Before: " City"
+     - After: ")"
+  7. `replace`
+     - Before: "in "
+     - After: "("
+  8. `replace`
+     - Before: " City"
+     - After: ")"
+  9. `replace`
+     - Before: "compared with"
+     - After: "versus"
+  10. `replace`
+     - Before: "City"
+     - After: "City’s five"
+
+### P02
+
+- Location: Results, transition from the Table 4 weighting explanation to the central wards
+- Reason: Give the full comparison set, distinguish the count outside coverage from the percentage covered and explain why no wards were omitted.
+- Kila decisions: KILA-D-20261222-002, KILA-D-20261222-003
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T22:26:26Z
+- Author: Kila
+- Markup SHA-256 before: `4cc1b6d3aed73026f6d16b2709f59cb532ec4538b0ec3f566cfd87da5d1b77a3`
+- Markup SHA-256 after: `f68d6f0c2da0ecbbde77d836839fc593d85cece4ac609bc2acfca52adc4834d6`
+- Revision IDs: `1523, 1524, 1525, 1526, 1527, 1528, 1529, 1530, 1531, 1532, 1533, 1534`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T072626904806.reviewer-2-comment-7.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The urban and peripheral accessibility mechanisms differed.
+~~~~
+
+- After:
+
+~~~~text
+For a post hoc comparison, we ranked the 49 reporting units by the number of residents outside modeled 10-minute driving coverage under the event-specific road scenario. The three largest counts were in Amakusa City (60,594), Kamiamakusa City (23,359), and Minamata City (23,160). Together, these cities accounted for 107,113 of the 368,580 residents beyond the threshold in the prefecture (29.1%). We included all five wards of Kumamoto City as an urban comparison to show the full range of coverage within the city.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "For a post hoc comparison, we ranked the 49 reporting units by the number of residents outside modeled 10-minute driving coverage under the event-specific road scenario. "
+  2. `insert`
+     - Before: ""
+     - After: " three largest counts were in Amakusa City (60,594), Kamiamakusa City (23,359), and Minamata City (23,160). Together, these cities accounted for 107,113 of the 368,580 residents beyond the threshold in the prefecture (29.1%). We included all five wards of Kumamoto City as an"
+  3. `replace`
+     - Before: "and"
+     - After: "comparison"
+  4. `replace`
+     - Before: "peripheral"
+     - After: "to"
+  5. `replace`
+     - Before: "accessibility"
+     - After: "show"
+  6. `replace`
+     - Before: "mechanisms"
+     - After: "the"
+  7. `replace`
+     - Before: "differed"
+     - After: "full range of coverage within the city"
+
+### P03
+
+- Location: Discussion, opening of the paragraph on peripheral communities
+- Reason: Explain why the highest counts need not coincide with the lowest coverage rates. The contrast is descriptive and does not establish a causal effect of geography or actual response performance.
+- Kila decisions: KILA-D-20261222-002, KILA-D-20261222-003
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T22:26:37Z
+- Author: Kila
+- Markup SHA-256 before: `f68d6f0c2da0ecbbde77d836839fc593d85cece4ac609bc2acfca52adc4834d6`
+- Markup SHA-256 after: `43553805bacca1b7d92fbb2834369710cd0560df7ee016029c5ac72f36665254`
+- Revision IDs: `1535`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T072637699871.reviewer-2-comment-7.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Peripheral, island, and corridor-dependent communities showed a different capability gap.
+~~~~
+
+- After:
+
+~~~~text
+Peripheral, island, and corridor-dependent communities showed a different capability gap. The three cities had the largest numbers of residents beyond a 10-minute drive, not the lowest coverage rates. For example, Amakusa had a higher coverage rate than Minamata, yet more than twice as many residents lived beyond the threshold in Amakusa.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " The three cities had the largest numbers of residents beyond a 10-minute drive, not the lowest coverage rates. For example, Amakusa had a higher coverage rate than Minamata, yet more than twice as many residents lived beyond the threshold in Amakusa."
+
