@@ -98,10 +98,43 @@ response content
 Equation (3) defines facility exposure as R(Qj), the percentile rank of the sum of facility weights in cell j. Equation (2) assigns the average rank to tied values. If many cells contain no facilities, their tied values of Qj=0 may therefore produce a positive facility-exposure score. Please clarify how the calculation handles these cells.
 
 **Response:**
-response content
+Thank you for identifying this problem. You are correct: in the original calculation, the tied zero counts received a positive average-rank percentile. We corrected Equation (3) and the calculation in “Conditional Fire Susceptibility and Exposure” so that a cell with no matched facility record receives zero facility exposure, while positive counts retain their average-rank percentiles across all 62,945 populated cells.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"Each matched record contributes one unit, regardless of facility type or capacity."
+(Pages 13–14, Lines 283–284)
+
+"We assign tied counts their average rank before setting exposure to zero for unmatched cells. Zero facility exposure indicates no match in the inventories, not necessarily the absence of a facility."
+(Page 14, Lines 287–289)
+
+The distinction between exposure and consequence matters here. We rank facility consequences only among the 5,709 cells with matched records. Otherwise, setting the other 57,236 scores to zero would place every matched cell in the top decile of the full grid. The revised “Conditional Consequence and Fire-Base Criticality” section distinguishes this map threshold from the sample used to assess fire-base removal.
+
+"We rank population consequences across all populated cells and facility consequences only across cells with at least one matched record. In each group, we use the average rank for ties and select cells with a consequence percentile of at least 0.90."
+(Page 18, Lines 375–377)
+
+"Unmatched cells have zero facility consequence and no facility percentile. For the facility objective, each base removal includes all cells with matched records, not just the top decile."
+(Page 18, Lines 377–379)
+
+The population screen is unchanged. The revised Results and Figure 2 now distinguish the two screening populations.
+
+"Figure 2a shows that the 6,295 population-priority cells cluster strongly in the Kumamoto urban area, especially Minami Ward, with smaller concentrations in other built-up centers and isolated peripheral locations."
+(Page 22, Lines 456–459)
+
+"Of the 62,945 populated cells, 57,236 had no matched facility record and received zero facility exposure. The remaining 5,709 cells contained 9,321 records. Figure 2b highlights 571 of these cells, containing 942 records across the five facility types."
+(Page 22, Lines 462–465)
+
+"Panel b shows the top 10% of cells with matched facility records by facility consequence. Both panels use event-specific road access without a water penalty."
+(Page 35, Lines 8–10)
+
+We also recalculated facility-weighted removal losses and updated the comparisons across road states in the Results, Appendix Table B1, and the Abstract.
+
+"Under the facility objective, Yatsushiro Fire Station ranked first on event roads, accounting for 7.204% of summed removal losses."
+(Page 24, Lines 506–507)
+
+"The minimum Spearman correlations were 0.960 for length-dependent failures, 0.888 for spatially clustered failures, and 0.956 for hazard-weighted failures. The corresponding minimum shares of the event-road top ten retained were 80%, 80%, and 90%."
+(Page 25, Lines 522–525)
+
+"Base rankings had a median correlation of 0.998 across 90 state–objective comparisons."
+(Page 1, Lines 20–21)
 
 ## Comment 6
 

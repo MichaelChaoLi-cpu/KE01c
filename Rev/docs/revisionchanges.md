@@ -1395,3 +1395,921 @@ Planners can use these comparisons before field reports establish which roads ar
      - Before: "evidence straightforward"
      - After: "reports"
 
+## reviewer-1/comment-5
+
+### P01
+
+- Location: Abstract, sentence beginning “Base rankings”
+- Reason: 避免读者误以为只有成簇失效才会降到 80%。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:11:48Z
+- Author: Kila
+- Markup SHA-256 before: `c7496c452c036a43cf3dbd1a0d3f9ba76bb7f9437f8e8c32a48eb9976218a8e9`
+- Markup SHA-256 after: `2aa4e29f3e58e6e824065731335fc5098147e50e5c91fa9ba68db22a71d658d2`
+- Revision IDs: `378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T091159227504.reviewer-1-comment-5.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Base rankings had a median correlation of 0.998, but clustered failures retained only 80% of the leading bases, and fixed road-restoration plans retained as little as 11% of their event-case benefit in the worst tested state.
+~~~~
+
+- After:
+
+~~~~text
+Base rankings had a median correlation of 0.998 across 90 state–objective comparisons. The minimum retention of the ten leading bases was 80% under both length-dependent and clustered failures, and fixed road-restoration plans retained as little as 11% of their event-case benefit in the worst tested state.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete`
+     - Before: ","
+     - After: ""
+  2. `replace`
+     - Before: "but"
+     - After: "across"
+  3. `replace`
+     - Before: "clustered"
+     - After: "90"
+  4. `replace`
+     - Before: "failures"
+     - After: "state–objective"
+  5. `replace`
+     - Before: "retained"
+     - After: "comparisons."
+  6. `replace`
+     - Before: "only"
+     - After: "The"
+  7. `replace`
+     - Before: "80%"
+     - After: "minimum retention"
+  8. `insert`
+     - Before: ""
+     - After: "ten "
+  9. `insert`
+     - Before: ""
+     - After: " was 80% under both length-dependent and clustered failures"
+
+### P02
+
+- Location: Data and Methods > Conditional Fire Susceptibility and Exposure, immediately before Eq. (3)
+- Reason: 明确零值不使用正的平均秩得分，正计数格也没有改为在 5,709 格内计算暴露。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:47:57Z
+- Author: Kila
+- Markup SHA-256 before: `2aa4e29f3e58e6e824065731335fc5098147e50e5c91fa9ba68db22a71d658d2`
+- Markup SHA-256 after: `7fedbb1e40af616858cac351385ae68e58aec0322ac0c01ddc4833a81dc97852`
+- Revision IDs: `393, 394, 395, 396`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T094821641233.reviewer-1-comment-5.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Critical-facility pressure Qj sums declared weights νf for retained facilities f in cell j. Population exposure Ej(P) is the percentile of log population, vulnerability exposure Ej(V) averages population exposure with the percentile of the older-population share Oj, and facility exposure Ej(F) is the percentile of Qj.
+~~~~
+
+- After:
+
+~~~~text
+Critical-facility pressure Qj sums declared weights νf for retained facilities f in cell j. Each matched record contributes one unit, regardless of facility type or capacity. Population exposure Ej(P) is the percentile of log population, vulnerability exposure Ej(V) averages population exposure with the percentile of the older-population share Oj, and facility exposure Ej(F) is zero when no record matches the cell and otherwise equals the percentile of Qj across all 62,945 populated cells. We assign tied counts their average rank before setting exposure to zero for unmatched cells. Zero facility exposure indicates no match in the inventories, not necessarily the absence of a facility.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: ". Each matched record contributes one unit, regardless of facility type or capacity"
+  2. `insert`
+     - Before: ""
+     - After: "zero when no record matches the cell and otherwise equals "
+  3. `insert`
+     - Before: ""
+     - After: " across all 62,945 populated cells"
+  4. `insert`
+     - Before: ""
+     - After: " We assign tied counts their average rank before setting exposure to zero for unmatched cells. Zero facility exposure indicates no match in the inventories, not necessarily the absence of a facility."
+
+### P03
+
+- Location: Data and Methods > Conditional Fire Susceptibility and Exposure, Eq. (3), facility line between the older-population and water terms
+- Reason: 若公式仍只写 R(Qj)，按式 (2) 计算时零值会得到正得分。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `math-factor`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:48:43Z
+- Author: Kila
+- Markup SHA-256 before: `7fedbb1e40af616858cac351385ae68e58aec0322ac0c01ddc4833a81dc97852`
+- Markup SHA-256 after: `4cf7e5d0a828486399ccfb45261d18bb94979d609a48978dd5aa5469f74409ed`
+- Revision IDs: `397, 398`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T094908317744.reviewer-1-comment-5.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `024ee3dc59ead3d65391e4ca6f930e4f6815799e0501f27c35fa5653ebb43b02`
+- Formula verification: OMML inside tracked insertion
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Ej(F)&=R(Qj).
+~~~~
+
+- After:
+
+~~~~text
+E_j^{(F)}=\mathbf{1}\{Q_j>0\}\,R(Q_j).
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert-factor`
+     - Before: ""
+     - After: "\\mathbf{1}\\{Q_j>0\\}\\,"
+
+### P04
+
+- Location: Data and Methods > Conditional Consequence and Fire-Base Criticality, immediately before Eq. (6)
+- Reason: 区分设施计数的暴露秩、最终筛查的后果秩和逐站移除的计算范围。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:49:27Z
+- Author: Kila
+- Markup SHA-256 before: `4cf7e5d0a828486399ccfb45261d18bb94979d609a48978dd5aa5469f74409ed`
+- Markup SHA-256 after: `cda1bc60224eed46d992020da0bbc246270a4da4a9918fea99258a98111ee32e`
+- Revision IDs: `399`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T094950271807.reviewer-1-comment-5.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Equation 6 defines the consequence and leave-one-out estimands.
+~~~~
+
+- After:
+
+~~~~text
+Equation 6 defines the consequence and leave-one-out estimands. For Figure 2, we use event-specific road access without a water penalty. We rank population consequences across all populated cells and facility consequences only across cells with at least one matched record. In each group, we use the average rank for ties and select cells with a consequence percentile of at least 0.90. Unmatched cells have zero facility consequence and no facility percentile. For the facility objective, each base removal includes all cells with matched records, not just the top decile.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " For Figure 2, we use event-specific road access without a water penalty. We rank population consequences across all populated cells and facility consequences only across cells with at least one matched record. In each group, we use the average rank for ties and select cells with a consequence percentile of at least 0.90. Unmatched cells have zero facility consequence and no facility percentile. For the facility objective, each base removal includes all cells with matched records, not just the top decile."
+
+### P05
+
+- Location: Results > Conditional Fire Consequence and Vulnerable Exposure, opening three sentences
+- Reason: 图 2a 沿用人口目标原结果，没有施加供水惩罚。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:50:12Z
+- Author: Kila
+- Markup SHA-256 before: `cda1bc60224eed46d992020da0bbc246270a4da4a9918fea99258a98111ee32e`
+- Markup SHA-256 after: `0d2e72ba7834c4214fb58092a3e969d8236cee3a853e359aff24838377e9484b`
+- Revision IDs: `400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095035502805.reviewer-1-comment-5.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+High combined-stress consequences were geographically concentrated rather than uniformly associated with population density. Figure 2 shows that population-priority cells cluster strongly in the Kumamoto urban area, especially Minami Ward, with smaller concentrations in other built-up centers and isolated peripheral locations. These cells combine high relative spread susceptibility with population exposure, accessibility penalties, or bounded water stress.
+~~~~
+
+- After:
+
+~~~~text
+High population consequences were geographically concentrated. Figure 2a shows that the 6,295 population-priority cells cluster strongly in the Kumamoto urban area, especially Minami Ward, with smaller concentrations in other built-up centers and isolated peripheral locations. These cells reflect the combined effects of spread susceptibility, population exposure, and disrupted access.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "combined-stress"
+     - After: "population"
+  2. `delete`
+     - Before: " rather than uniformly associated with population density"
+     - After: ""
+  3. `replace`
+     - Before: "2"
+     - After: "2a"
+  4. `insert`
+     - Before: ""
+     - After: " the 6,295"
+  5. `replace`
+     - Before: "combine"
+     - After: "reflect"
+  6. `replace`
+     - Before: "high"
+     - After: "the"
+  7. `replace`
+     - Before: "relative"
+     - After: "combined effects of"
+  8. `replace`
+     - Before: " with"
+     - After: ","
+  9. `replace`
+     - Before: "accessibility"
+     - After: "and"
+  10. `replace`
+     - Before: "penalties,"
+     - After: "disrupted"
+  11. `replace`
+     - Before: "or bounded water stress"
+     - After: "access"
+
+### P06
+
+- Location: Results > Conditional Fire Consequence and Vulnerable Exposure, after the sentence ending “likely ignition points.”
+- Reason: 量化两个优先集合的交集；区分图中网格、设施记录与另行选出的 20 条记录。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:50:52Z
+- Author: Kila
+- Markup SHA-256 before: `0d2e72ba7834c4214fb58092a3e969d8236cee3a853e359aff24838377e9484b`
+- Markup SHA-256 after: `4d8b61c539036e5abb4298fc234715f2efc0e459eb27327b2f7209c4296c0682`
+- Revision IDs: `420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095110662912.reviewer-1-comment-5.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Population and critical-service priorities overlapped in central urban areas but were not spatially interchangeable. The population screen formed dense clusters of high-ranked cells, whereas the critical-service screen added medical, welfare, and designated-shelter locations in both the main urban concentration and smaller municipal centers. Several critical-service points fell outside the strongest population cluster, indicating that service continuity creates distinct verification targets. Separate exposure objectives reveal differences that would be hidden by a single composite vulnerability score. The compact facility screen contains 20 records balanced across five classes, with four records each for designated shelters, emergency evacuation sites, medical facilities, schools, and welfare facilities.
+~~~~
+
+- After:
+
+~~~~text
+Of the 62,945 populated cells, 57,236 had no matched facility record and received zero facility exposure. The remaining 5,709 cells contained 9,321 records. Figure 2b highlights 571 of these cells, containing 942 records across the five facility types. Of the 571 cells, 360 also met the population threshold and 211 did not. Table 2 ranks individual records separately by the higher of two cell percentiles: population consequence under combined road and water stress and accessibility penalty. It lists four records per class for designated shelters, emergency evacuation sites, medical facilities, schools, and welfare facilities.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Population"
+     - After: "Of the 62,945 populated cells, 57,236 had no matched facility record"
+  2. `replace`
+     - Before: "critical-service"
+     - After: "received"
+  3. `replace`
+     - Before: "priorities"
+     - After: "zero"
+  4. `replace`
+     - Before: "overlapped"
+     - After: "facility"
+  5. `replace`
+     - Before: "in central urban areas but were not spatially interchangeable"
+     - After: "exposure"
+  6. `replace`
+     - Before: "population"
+     - After: "remaining"
+  7. `replace`
+     - Before: "screen"
+     - After: "5,709"
+  8. `replace`
+     - Before: "formed"
+     - After: "cells"
+  9. `replace`
+     - Before: "dense"
+     - After: "contained"
+  10. `replace`
+     - Before: "clusters"
+     - After: "9,321 records. Figure 2b highlights 571"
+  11. `replace`
+     - Before: "high-ranked"
+     - After: "these"
+  12. `replace`
+     - Before: "whereas"
+     - After: "containing 942 records across"
+  13. `replace`
+     - Before: "critical-service"
+     - After: "five"
+  14. `replace`
+     - Before: "screen"
+     - After: "facility"
+  15. `replace`
+     - Before: "added"
+     - After: "types."
+  16. `replace`
+     - Before: "medical"
+     - After: "Of the 571 cells"
+  17. `replace`
+     - Before: "welfare,"
+     - After: "360 also met the population threshold"
+  18. `replace`
+     - Before: "designated-shelter"
+     - After: "211"
+  19. `replace`
+     - Before: "locations"
+     - After: "did"
+  20. `replace`
+     - Before: "in"
+     - After: "not."
+  21. `replace`
+     - Before: "both"
+     - After: "Table 2 ranks individual records separately by"
+  22. `replace`
+     - Before: "main"
+     - After: "higher"
+  23. `replace`
+     - Before: "urban"
+     - After: "of"
+  24. `replace`
+     - Before: "concentration"
+     - After: "two cell percentiles: population consequence under combined road"
+  25. `replace`
+     - Before: "smaller"
+     - After: "water"
+  26. `replace`
+     - Before: "municipal"
+     - After: "stress"
+  27. `replace`
+     - Before: "centers"
+     - After: "and accessibility penalty"
+  28. `replace`
+     - Before: "Several"
+     - After: "It"
+  29. `replace`
+     - Before: "critical-service points fell outside the strongest population cluster, indicating that service continuity creates distinct verification targets. Separate exposure objectives reveal differences that would be hidden by a single composite vulnerability score."
+     - After: "lists"
+  30. `delete`
+     - Before: " The compact facility screen contains 20 records balanced across five classes, with"
+     - After: ""
+  31. `replace`
+     - Before: "each"
+     - After: "per class"
+
+### P07
+
+- Location: Results > Fire-Base Accessibility Dependence, Figure 4 and Table 4 introduction
+- Reason: 防止误把设施目标下的 7.204% 写进报告人口目标的表 4。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:51:27Z
+- Author: Kila
+- Markup SHA-256 before: `4d8b61c539036e5abb4298fc234715f2efc0e459eb27327b2f7209c4296c0682`
+- Markup SHA-256 after: `e0bc1fe59eb2c8ba2c05dfb6bb9aa7a70a634e44eb1f9ec617e965526ec62241`
+- Revision IDs: `481, 482, 483`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095141786186.reviewer-1-comment-5.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Figure 4 maps all eligible bases and compares leading bases across road states. Table 4 shows that Yatsushiro Fire Station had the largest event-road share at 7.604%, followed by the Yatsushiro Shinkai branch at 5.902% and the Tamana West branch at 4.339%.
+~~~~
+
+- After:
+
+~~~~text
+Under the facility objective, Yatsushiro Fire Station ranked first on event roads, accounting for 7.204% of summed removal losses. Figure 4 maps all eligible bases and compares leading bases across road states for the population objective. For that objective, Table 4 shows that Yatsushiro Fire Station had the largest event-road share at 7.604%, followed by the Yatsushiro Shinkai branch at 5.902% and the Tamana West branch at 4.339%.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: "Under the facility objective, Yatsushiro Fire Station ranked first on event roads, accounting for 7.204% of summed removal losses. "
+  2. `insert`
+     - Before: ""
+     - After: " for the population objective"
+  3. `insert`
+     - Before: ""
+     - After: " For that objective,"
+
+### P08
+
+- Location: Results > Fire-Base Accessibility Dependence, stability comparison
+- Reason: 每项取跨目标的最小值，不是设施目标单独的结果，也不要求两个指标出现在同一个状态。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:51:58Z
+- Author: Kila
+- Markup SHA-256 before: `e0bc1fe59eb2c8ba2c05dfb6bb9aa7a70a634e44eb1f9ec617e965526ec62241`
+- Markup SHA-256 after: `968fc0845517fc28910053b53b95d4699ce9b182134f0edec5b3ff652f281fa9`
+- Revision IDs: `484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095212088025.reviewer-1-comment-5.P08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Under the spatially clustered mechanism, the worst rank correlation across the declared state-objective comparisons was 0.888 and the minimum retention of the event-road top 10 was 80%. The corresponding minimum correlations were 0.960 for length-dependent failures and 0.957 for hazard-weighted failures, with minimum top-set retention of 90% in both cases.
+~~~~
+
+- After:
+
+~~~~text
+For each mechanism, we compared ten road states with the event-road ranking for each of three exposure objectives (Appendix Table B1). The minimum Spearman correlations were 0.960 for length-dependent failures, 0.888 for spatially clustered failures, and 0.956 for hazard-weighted failures. The corresponding minimum shares of the event-road top ten retained were 80%, 80%, and 90%.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Under"
+     - After: "For"
+  2. `replace`
+     - Before: "the spatially clustered"
+     - After: "each"
+  3. `replace`
+     - Before: "the"
+     - After: "we"
+  4. `replace`
+     - Before: "worst"
+     - After: "compared"
+  5. `replace`
+     - Before: "rank"
+     - After: "ten"
+  6. `replace`
+     - Before: "correlation"
+     - After: "road"
+  7. `replace`
+     - Before: "across"
+     - After: "states"
+  8. `replace`
+     - Before: "the declared state-"
+     - After: "with"
+  9. `delete`
+     - Before: "objective comparisons was 0.888 and the minimum retention of"
+     - After: ""
+  10. `replace`
+     - Before: "top"
+     - After: "ranking"
+  11. `replace`
+     - Before: "10"
+     - After: "for"
+  12. `replace`
+     - Before: "was"
+     - After: "each"
+  13. `replace`
+     - Before: "80%"
+     - After: "of three exposure objectives (Appendix Table B1)"
+  14. `replace`
+     - Before: "corresponding"
+     - After: "minimum"
+  15. `replace`
+     - Before: "minimum"
+     - After: "Spearman"
+  16. `insert`
+     - Before: ""
+     - After: ", 0.888 for spatially clustered failures,"
+  17. `replace`
+     - Before: "957"
+     - After: "956"
+  18. `replace`
+     - Before: ","
+     - After: "."
+  19. `replace`
+     - Before: "with"
+     - After: "The corresponding"
+  20. `replace`
+     - Before: "top-set retention"
+     - After: "shares"
+  21. `insert`
+     - Before: ""
+     - After: "the event-road top ten retained were 80%, 80%, and "
+  22. `delete`
+     - Before: " in both cases"
+     - After: ""
+
+### P09
+
+- Location: Figures > Figure 2, image immediately above the caption (drawing at paragraph index 120)
+- Reason: 旧图 b 仍显示旧的优先集合，单独改图注不能修正图层。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `picture`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:52:22Z
+- Author: Kila
+- Markup SHA-256 before: `968fc0845517fc28910053b53b95d4699ce9b182134f0edec5b3ff652f281fa9`
+- Markup SHA-256 after: `027c5075bb6b97fe9d8fd49ccee1a6edb7451ec9b131b4b9b07a23c1b00093de`
+- Revision IDs: `524, 525`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095234755491.reviewer-1-comment-5.P09.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `b34960e709ce7ea73a006abb6fd05cccca2c75c2edb65a572f5ea06b040e2a8f`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Figure 2. Conditional fire consequence and vulnerable exposure
+~~~~
+
+- After:
+
+~~~~text
+data/results/ress/figures/Figure_conditional_fire_consequence_and_vulnerable_exposure.png
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace-image`
+     - Before: "aa4b9e154c9b71dd36fe6084f39d52a49c633dfb9fb7a53a91c7f4b81fcd2b68"
+     - After: "7eb1c369b6611c0e19b1732f1da08733b24d93d521699a8532851a3325706b2b"
+
+### P10
+
+- Location: Figures > Figure 2, Note
+- Reason: 两幅图使用不同的筛选母集，图上标记的类别也不是计数所用的全部类别。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:52:47Z
+- Author: Kila
+- Markup SHA-256 before: `027c5075bb6b97fe9d8fd49ccee1a6edb7451ec9b131b4b9b07a23c1b00093de`
+- Markup SHA-256 after: `4d995872c7a2d7e06f481a3a8c46cb1bc96b1b4d7618b7d9ef9e443a69c37a98`
+- Revision IDs: `526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095303323239.reviewer-1-comment-5.P10.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c21d00426c037a67b0fba1fabff610e453e3a2a5424274c5287e40c65ce00d46`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Note: Panel a maps population priority within the highest 10% of combined-stress conditional-consequence cells. Panel b maps critical-service priority within the same screened cells and locates medical facilities, welfare facilities, and designated shelters.
+~~~~
+
+- After:
+
+~~~~text
+Note: Panel a shows the top 10% of all populated cells by population consequence. Panel b shows the top 10% of cells with matched facility records by facility consequence. Both panels use event-specific road access without a water penalty. All five facility types contribute to panel b, but markers identify only medical facilities, welfare facilities, and designated shelters.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "maps population priority within"
+     - After: "shows"
+  2. `replace`
+     - Before: "highest"
+     - After: "top"
+  3. `replace`
+     - Before: "combined-stress"
+     - After: "all"
+  4. `replace`
+     - Before: "conditional-consequence"
+     - After: "populated"
+  5. `insert`
+     - Before: ""
+     - After: " by population consequence"
+  6. `replace`
+     - Before: "maps critical-service priority within"
+     - After: "shows"
+  7. `replace`
+     - Before: "same"
+     - After: "top"
+  8. `replace`
+     - Before: "screened"
+     - After: "10% of"
+  9. `replace`
+     - Before: "and"
+     - After: "with"
+  10. `replace`
+     - Before: "locates"
+     - After: "matched facility records by facility consequence. Both panels use event-specific road access without a water penalty. All five facility types contribute to panel b, but markers identify only"
+
+### P11
+
+- Location: Main manuscript > Appendix B > Appendix Table B1 > Fire-base priority > Length-dependent independent > Secondary Result (F9)
+- Reason: 该机制最低保留 8 站，不是 9 站。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:53:16Z
+- Author: Kila
+- Markup SHA-256 before: `4d995872c7a2d7e06f481a3a8c46cb1bc96b1b4d7618b7d9ef9e443a69c37a98`
+- Markup SHA-256 after: `71060a39f2e022fc63c0d86c4b9d3ab6d92e89445f61d78cc3c09aa88a51ee36`
+- Revision IDs: `545, 546`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095330217663.reviewer-1-comment-5.P11.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `beddc910a6f12b9f768df1b1d7813bfb74a1d24477294800854bf5703c1d36af`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Minimum top-10 retained 90%
+~~~~
+
+- After:
+
+~~~~text
+Minimum top-10 retained 80%
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "90"
+     - After: "80"
+
+### P12
+
+- Location: Main manuscript > Appendix B > Appendix Table B1 > Fire-base priority > Spatially clustered > Interpretation (H10)
+- Reason: 中位数为 9 站，最低仍为 8 站。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:53:43Z
+- Author: Kila
+- Markup SHA-256 before: `71060a39f2e022fc63c0d86c4b9d3ab6d92e89445f61d78cc3c09aa88a51ee36`
+- Markup SHA-256 after: `37b527737855cbbf31376e6b6e8212087bd18d2555aad3f75664a15166765e0b`
+- Revision IDs: `547, 548`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095357330875.reviewer-1-comment-5.P12.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `beddc910a6f12b9f768df1b1d7813bfb74a1d24477294800854bf5703c1d36af`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Median rank correlation 0.998; median top-10 overlap 100%.
+~~~~
+
+- After:
+
+~~~~text
+Median rank correlation 0.998; median top-10 overlap 90%.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "100"
+     - After: "90"
+
+### P13
+
+- Location: Main manuscript > Appendix B > Appendix Table B1 > Fire-base priority > Hazard-weighted > Primary Result (E11)
+- Reason: 未舍入值 0.956199，保留三位小数。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:54:10Z
+- Author: Kila
+- Markup SHA-256 before: `37b527737855cbbf31376e6b6e8212087bd18d2555aad3f75664a15166765e0b`
+- Markup SHA-256 after: `fd4e05aa7274ceda9b982aa86cd7b5b72f502dc5fc0151256cf981a093394915`
+- Revision IDs: `549, 550`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T095425369907.reviewer-1-comment-5.P13.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `beddc910a6f12b9f768df1b1d7813bfb74a1d24477294800854bf5703c1d36af`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Minimum rank correlation 0.957
+~~~~
+
+- After:
+
+~~~~text
+Minimum rank correlation 0.956
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "957"
+     - After: "956"
+
+### P14
+
+- Location: Appendix.docx (独立文件，已确认) > Appendix Table B1 > Fire-base priority > Length-dependent independent > Secondary Result (F9)
+- Reason: 该机制最低保留 8 站，不是 9 站。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:54:41Z
+- Author: Kila
+- Markup SHA-256 before: `3ab7695f2b32d3e8843326342ce3e1c3a88e6060eec7561ca9cdcf76709ba1f2`
+- Markup SHA-256 after: `c956491c8696fe788f51d10cb97fe04ffe50bb46c04e3d7f1c5844da41538541`
+- Revision IDs: `1, 2`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T095444688677.reviewer-1-comment-5.P14.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `beddc910a6f12b9f768df1b1d7813bfb74a1d24477294800854bf5703c1d36af`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Minimum top-10 retained 90%
+~~~~
+
+- After:
+
+~~~~text
+Minimum top-10 retained 80%
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "90"
+     - After: "80"
+
+### P15
+
+- Location: Appendix.docx (独立文件，已确认) > Appendix Table B1 > Fire-base priority > Spatially clustered > Interpretation (H10)
+- Reason: 中位数为 9 站，最低仍为 8 站。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:54:55Z
+- Author: Kila
+- Markup SHA-256 before: `c956491c8696fe788f51d10cb97fe04ffe50bb46c04e3d7f1c5844da41538541`
+- Markup SHA-256 after: `a15bbc9d97a5c9f92066c46202d0df7ec75285f1a5ba82893d3b657ca81c267c`
+- Revision IDs: `3, 4`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T095459390072.reviewer-1-comment-5.P15.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `beddc910a6f12b9f768df1b1d7813bfb74a1d24477294800854bf5703c1d36af`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Median rank correlation 0.998; median top-10 overlap 100%.
+~~~~
+
+- After:
+
+~~~~text
+Median rank correlation 0.998; median top-10 overlap 90%.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "100"
+     - After: "90"
+
+### P16
+
+- Location: Appendix.docx (独立文件，已确认) > Appendix Table B1 > Fire-base priority > Hazard-weighted > Primary Result (E11)
+- Reason: 未舍入值 0.956199，保留三位小数。
+- Kila decisions: KILA-D-20261221-006, KILA-D-20261221-007
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T00:55:04Z
+- Author: Kila
+- Markup SHA-256 before: `a15bbc9d97a5c9f92066c46202d0df7ec75285f1a5ba82893d3b657ca81c267c`
+- Markup SHA-256 after: `87d2e322d9fcd57754ac37a66e5f949cab23d77b3313cd4ee4dbc8bedbdf476a`
+- Revision IDs: `5, 6`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T095508217180.reviewer-1-comment-5.P16.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `beddc910a6f12b9f768df1b1d7813bfb74a1d24477294800854bf5703c1d36af`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Minimum rank correlation 0.957
+~~~~
+
+- After:
+
+~~~~text
+Minimum rank correlation 0.956
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "957"
+     - After: "956"
+
+### P17
+
+- Location: Equation (3), within P03 inserted formula, before the water term
+- Reason: Keep the final water term inside the printed page without changing any mathematical content.
+- Kila decisions: KILA-D-20261221-007, KILA-D-20261221-008
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/comment-5#P03
+- Timestamp: 2026-12-21T01:08:12Z
+- Author: Kila
+- Markup SHA-256 before: `fd4e05aa7274ceda9b982aa86cd7b5b72f502dc5fc0151256cf981a093394915`
+- Markup SHA-256 after: `8735f31321140af89b3cbc17bae092e7e3afa4809fb01c5b8a749b8c7dc1c1d7`
+- Revision IDs: `398`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T100828993480.reviewer-1-comment-5.P17.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `04fd7c2e762ec9d63927971f60cba184f685761b2fa238070cb2333f359b666a`
+- Formula verification: OMML row break only; exact inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Ej(F)&=1{Qj>0} R(Qj).;Wj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area.
+~~~~
+
+- After:
+
+~~~~text
+Ej(F)&=1{Qj>0} R(Qj).;
+Wj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area.
+~~~~
+
+- Minimal tracked fragments:
+  1. `wrap-row`
+     - Before: "Ej(F)&=1{Qj>0} R(Qj).;Wj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area."
+     - After: "Ej(F)&=1{Qj>0} R(Qj).;\nWj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area."
+
+### P18
+
+- Location: Main manuscript, last section containing Appendix Table B1 (width height left right in twips)
+- Reason: Show all eight columns within the same page width, matching the standalone appendix; table content untouched.
+- Kila decisions: KILA-D-20261221-007, KILA-D-20261221-008
+- Mode: `landscape-table`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T01:08:56Z
+- Author: Kila
+- Markup SHA-256 before: `8735f31321140af89b3cbc17bae092e7e3afa4809fb01c5b8a749b8c7dc1c1d7`
+- Markup SHA-256 after: `56454c308172a257c6e43439788c40c42d5132342649016fc37014dfc14a2e18`
+- Revision IDs: `551`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T100918059286.reviewer-1-comment-5.P18.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `29d3c8849a37fe29adf0a49cc580853a3d363511c13ac73983c40d72f99e7599`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+portrait 12240 15840 1440 1440
+~~~~
+
+- After:
+
+~~~~text
+landscape 15840 12240 720 720
+~~~~
+
+- Minimal tracked fragments:
+  1. `section-layout`
+     - Before: "portrait 12240 15840 1440 1440"
+     - After: "landscape 15840 12240 720 720"
+
