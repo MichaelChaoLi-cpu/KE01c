@@ -2728,3 +2728,153 @@ We evaluate staging, temporary water support, and road restoration separately ag
      - Before: ""
      - After: " A within-class baseline is a simple rule that selects actions from the same candidate pool as the consequence-based rule, subject to the same budget limit. We measure the benefit of both selections relative to the same pre-intervention loss."
 
+## reviewer-1/comment-1
+
+### P01
+
+- Location: Abstract, sentence introducing the 81 bases
+- Reason: 首次提及可靠性后，在首次交代 81 个基地处说明可用性和即时出车，避免读者把摘要的 10 分钟覆盖理解为实际出警表现。
+- Kila decisions: KILA-D-20261221-016
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:22:43Z
+- Author: Kila
+- Markup SHA-256 before: `b7f7d399c4682f3120d91d8c909ce125c0440918c1a736a22999134e67359a8f`
+- Markup SHA-256 after: `844a9820672c1a81eae460dd744b6edb26525163503b5b38ffa189bb9d200ef7`
+- Revision IDs: `589`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T122258069328.reviewer-1-comment-1.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The framework links populated 125 m cells to 81 eligible fire bases, combines relative fire consequence with disrupted accessibility, and evaluates one-base removal and class-specific interventions.
+~~~~
+
+- After:
+
+~~~~text
+The framework links populated 125 m cells to 81 eligible fire bases, combines relative fire consequence with disrupted accessibility, and evaluates one-base removal and class-specific interventions. We assume that each eligible base has an engine ready to depart immediately.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We assume that each eligible base has an engine ready to depart immediately."
+
+### P02
+
+- Location: Introduction > Post-Earthquake Fire and Response-System Reliability, immediately before the definition of conditional service reliability
+- Reason: 紧接原有文献总结句，在条件可靠性正式定义前说明逐格评估的假设。
+- Kila decisions: KILA-D-20261221-016
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:23:30Z
+- Author: Kila
+- Markup SHA-256 before: `844a9820672c1a81eae460dd744b6edb26525163503b5b38ffa189bb9d200ef7`
+- Markup SHA-256 after: `0a0bdc78a0a60e4d1eb1c4e3e235fed6bbb11b451690182eb21ae32a490da225`
+- Revision IDs: `590`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T122426522276.reviewer-1-comment-1.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+These studies provide a methodological basis for examining system performance across uncertain component states.
+~~~~
+
+- After:
+
+~~~~text
+These studies provide a methodological basis for examining system performance across uncertain component states. We assess each cell separately, assuming that all modeled bases are available and that engines can depart immediately.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We assess each cell separately, assuming that all modeled bases are available and that engines can depart immediately."
+
+### P03
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, first paragraph after Equation (5)
+- Reason: 解释式 (5) 的计时起点；以相同总时限说明整备时间的影响，不引入未经观测的整备时长。
+- Kila decisions: KILA-D-20261221-016
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:26:16Z
+- Author: Kila
+- Markup SHA-256 before: `0a0bdc78a0a60e4d1eb1c4e3e235fed6bbb11b451690182eb21ae32a490da225`
+- Markup SHA-256 after: `ebfbf0195a0dd87b93cd221777c35c68cd9e0b27783e43e9b5e7b07f33bdfc44`
+- Revision IDs: `591`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T122632844682.reviewer-1-comment-1.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Reliability outputs distinguish timely arrival, delayed arrival, and disconnection.
+~~~~
+
+- After:
+
+~~~~text
+Reliability outputs distinguish timely arrival, delayed arrival, and disconnection. Equation 5 measures travel time from departure. If the 10-minute limit also included turnout time, each minute spent preparing to depart would leave one minute less for travel.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " Equation 5 measures travel time from departure. If the 10-minute limit also included turnout time, each minute spent preparing to depart would leave one minute less for travel."
+
+### P04
+
+- Location: Discussion > Interpretation Boundaries and Transferability, after the list of unavailable operational data
+- Reason: 说明并发任务缩小实际可出动车辆集合，不把一辆车被占用等同于整个基地失效。
+- Kila decisions: KILA-D-20261221-016
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T03:27:07Z
+- Author: Kila
+- Markup SHA-256 before: `ebfbf0195a0dd87b93cd221777c35c68cd9e0b27783e43e9b5e7b07f33bdfc44`
+- Markup SHA-256 after: `f2efdb09857c640eed01901153280eee2bc7ee15a06d4391d966091d85c18ef5`
+- Revision IDs: `592`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T122752429021.reviewer-1-comment-1.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Road passability, post-event speeds, hydrant function, water pressure, vehicles, crews, dispatch queues, simultaneous incidents, building materials, wind, and suppression dynamics were unavailable at the resolution required for direct modeling.
+~~~~
+
+- After:
+
+~~~~text
+Road passability, post-event speeds, hydrant function, water pressure, vehicles, crews, dispatch queues, simultaneous incidents, building materials, wind, and suppression dynamics were unavailable at the resolution required for direct modeling. An engine already responding to another incident may be unavailable, and simultaneous fires may compete for the same engine. Crews may then have to respond from a more distant base, or an incident may have to wait for an engine. The modeled probability measures travel-time coverage, not the probability of arrival within 10 minutes of a call or of successful suppression.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " An engine already responding to another incident may be unavailable, and simultaneous fires may compete for the same engine. Crews may then have to respond from a more distant base, or an incident may have to wait for an engine. The modeled probability measures travel-time coverage, not the probability of arrival within 10 minutes of a call or of successful suppression."
+

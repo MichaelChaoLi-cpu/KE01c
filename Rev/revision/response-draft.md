@@ -46,10 +46,25 @@ response content
 Equation (5) estimates the probability that a fire engine can reach a grid cell within 10 minutes under a specified road-failure mechanism, assuming that the modeled bases are available and vehicles can depart immediately. Please state these conditions when the metric first appears and explain how vehicles already committed elsewhere, simultaneous fires, and turnout time affect its operational interpretation.
 
 **Response:**
-response content
+Thank you for asking us to clarify when the 10-minute interval begins and which engines are available. Equation (5) estimates the probability of reaching a cell within 10 minutes of departure under the specified road-failure scenario. We assess one cell at a time, so coverage of several cells does not imply that crews can serve them simultaneously.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Abstract and Introduction now state the availability and immediate-departure assumptions:
+
+"We assume that each eligible base has an engine ready to depart immediately."
+(Page 1, Lines 13–14)
+
+"We assess each cell separately, assuming that all modeled bases are available and that engines can depart immediately."
+(Page 4, Lines 62–63)
+
+The Methods section explains how turnout time would reduce the time available for travel:
+
+"Equation 5 measures travel time from departure. If the 10-minute limit also included turnout time, each minute spent preparing to depart would leave one minute less for travel."
+(Page 17, Lines 358–359)
+
+The Discussion explains why an engine committed elsewhere or competing calls can delay arrival even when a route meets the travel-time threshold:
+
+"An engine already responding to another incident may be unavailable, and simultaneous fires may compete for the same engine. Crews may then have to respond from a more distant base, or an incident may have to wait for an engine. The modeled probability measures travel-time coverage, not the probability of arrival within 10 minutes of a call or of successful suppression."
+(Page 32, Lines 689–694)
 
 ## Comment 2
 
