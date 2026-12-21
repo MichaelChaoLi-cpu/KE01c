@@ -4832,3 +4832,330 @@ Table 6. Intervention performance by budget (staging assumes external reinforcem
      - Before: "5"
      - After: "6"
 
+## reviewer-1/comment-7
+
+### P01
+
+- Location: Main manuscript > Conditional Fire Susceptibility and Exposure，末段第 2 句
+- Reason: 区分全样本平均秩相关与前十分位集合相似性；只改方法定义。
+- Kila decisions: KILA-D-20261221-039
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T09:28:58Z
+- Author: Kila
+- Markup SHA-256 before: `097a96b2101cf83aded1760883a69c8cdfb6a8b0441773b8ccb9806c14c20c90`
+- Markup SHA-256 after: `d22a449b465b4219315f74573dfb9f92cfc03e144efb5b84071c50d79e7032e2`
+- Revision IDs: `836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T182913155228.reviewer-1-comment-7.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Each built-form component is deleted in turn and the resulting ranks and high-priority membership are compared with the equal-weight reference.
+~~~~
+
+- After:
+
+~~~~text
+For each omitted component, we compare susceptibility scores with the equal-weight reference using Spearman’s rank correlation across all cells, assigning average ranks to ties. We measure overlap between the two sets of top-decile cells using the Jaccard index, the number of cells in both sets divided by the number in their union.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Each"
+     - After: "For"
+  2. `replace`
+     - Before: "built-form"
+     - After: "each omitted"
+  3. `insert`
+     - Before: ""
+     - After: ","
+  4. `replace`
+     - Before: "is"
+     - After: "we"
+  5. `replace`
+     - Before: "deleted"
+     - After: "compare"
+  6. `replace`
+     - Before: "in"
+     - After: "susceptibility"
+  7. `delete`
+     - Before: "turn"
+     - After: ""
+  8. `replace`
+     - Before: " and the resulting ranks and high-priority membership are compared"
+     - After: "scores"
+  9. `insert`
+     - Before: ""
+     - After: " using Spearman’s rank correlation across all cells, assigning average ranks to ties"
+  10. `insert`
+     - Before: ""
+     - After: " We measure overlap between the two sets of top-decile cells using the Jaccard index, the number of cells in both sets divided by the number in their union."
+
+### P02
+
+- Location: Main manuscript > Discussion > Operational Implications for Earthquake Support and Preparedness，第一段末句
+- Reason: 保留现有末句，补入跌出比例及解释边界，不把易蔓延性排序等同于调配结果。
+- Kila decisions: KILA-D-20261221-039
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T09:29:38Z
+- Author: Kila
+- Markup SHA-256 before: `d22a449b465b4219315f74573dfb9f92cfc03e144efb5b84071c50d79e7032e2`
+- Markup SHA-256 after: `5d57da05cdf8af0162b5ce34c1f73e15e8e1cfc614984de00409abce3c734c01`
+- Revision IDs: `852`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T182952895113.reviewer-1-comment-7.P02.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The analysis is most useful when these outputs are considered together, because a location may require attention for high exposure, poor access, limited substitution, or more than one of these reasons.
+~~~~
+
+- After:
+
+~~~~text
+The analysis is most useful when these outputs are considered together, because a location may require attention for high exposure, poor access, limited substitution, or more than one of these reasons. When we omit the firebreak component, the overall susceptibility rankings remain strongly correlated (Spearman’s rank correlation = 0.931), yet 45.1% of the cells in the original top decile leave it (Appendix Table B1). This comparison concerns susceptibility alone. It does not establish whether the same neighborhoods would receive resources.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " When we omit the firebreak component, the overall susceptibility rankings remain strongly correlated (Spearman’s rank correlation = 0.931), yet 45.1% of the cells in the original top decile leave it (Appendix Table B1). This comparison concerns susceptibility alone. It does not establish whether the same neighborhoods would receive resources."
+
+### P03
+
+- Location: Main manuscript > Appendix B > Scenario, Parameter, and Decision Robustness，第一段末两句
+- Reason: 用集合计数和两个不同分母替代笼统的空间稳定性概括。
+- Kila decisions: KILA-D-20261221-039
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T09:30:34Z
+- Author: Kila
+- Markup SHA-256 before: `5d57da05cdf8af0162b5ce34c1f73e15e8e1cfc614984de00409abce3c734c01`
+- Markup SHA-256 after: `f5d78300b85194406fceef22256f9610a88ad6182b2a3ffab99b6a7e3c570ef2`
+- Revision IDs: `853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261221T183048573010.reviewer-1-comment-7.P03.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Susceptibility ablation retained high overall rank correlations but showed larger variation in high-priority membership, especially when the limited-firebreak component was omitted. These results support the main spatial patterns while identifying the components and mechanisms most likely to change local ordering.
+~~~~
+
+- After:
+
+~~~~text
+When we omit the firebreak component, Spearman’s rank correlation across the 62,945 populated cells is 0.931 (Table B1). Each top decile contains 6,295 cells, with no tie at either cutoff. The two sets share 3,455 of the 9,135 cells in their union (Jaccard index = 0.378). Thus, 3,455 of the original 6,295 cells remain in the top decile (54.9%), while 2,840 leave and 2,840 enter.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Susceptibility"
+     - After: "When"
+  2. `replace`
+     - Before: "ablation"
+     - After: "we"
+  3. `replace`
+     - Before: "retained"
+     - After: "omit"
+  4. `replace`
+     - Before: "high"
+     - After: "the"
+  5. `replace`
+     - Before: "overall"
+     - After: "firebreak component, Spearman’s"
+  6. `replace`
+     - Before: "correlations"
+     - After: "correlation"
+  7. `replace`
+     - Before: "but"
+     - After: "across"
+  8. `replace`
+     - Before: "showed"
+     - After: "the"
+  9. `replace`
+     - Before: "larger"
+     - After: "62,945"
+  10. `replace`
+     - Before: "variation"
+     - After: "populated cells is 0.931 (Table B1). Each top decile contains 6,295 cells, with no tie at either cutoff. The two sets share 3,455 of the 9,135 cells"
+  11. `replace`
+     - Before: "high-priority"
+     - After: "their"
+  12. `replace`
+     - Before: "membership"
+     - After: "union (Jaccard index = 0.378). Thus"
+  13. `replace`
+     - Before: "especially"
+     - After: "3,455"
+  14. `replace`
+     - Before: "when"
+     - After: "of"
+  15. `replace`
+     - Before: "limited-firebreak"
+     - After: "original"
+  16. `replace`
+     - Before: "component"
+     - After: "6,295"
+  17. `replace`
+     - Before: "was"
+     - After: "cells"
+  18. `replace`
+     - Before: "omitted."
+     - After: "remain"
+  19. `replace`
+     - Before: "These results support"
+     - After: "in"
+  20. `replace`
+     - Before: "main"
+     - After: "top"
+  21. `replace`
+     - Before: "spatial"
+     - After: "decile"
+  22. `replace`
+     - Before: "patterns"
+     - After: "(54.9%),"
+  23. `replace`
+     - Before: "identifying"
+     - After: "2,840"
+  24. `replace`
+     - Before: "the components"
+     - After: "leave"
+  25. `replace`
+     - Before: "mechanisms"
+     - After: "2,840"
+  26. `replace`
+     - Before: "most likely to change local ordering"
+     - After: "enter"
+
+### P04
+
+- Location: Separate Appendix.docx > Appendix B > Scenario, Parameter, and Decision Robustness，第一段末两句
+- Reason: 与主稿内附录保持逐字一致。
+- Kila decisions: KILA-D-20261221-039
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-21T09:31:25Z
+- Author: Kila
+- Markup SHA-256 before: `fa3d9f7bd189b0ad477fdfb9f573e5b1794428abba1c967e54e37126798bc452`
+- Markup SHA-256 after: `0597bbf8680b50e2833375e3309979b90d0808531ac5d484670afcbd3cc4766e`
+- Revision IDs: `69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120`
+- Backup: `Rev/revision/.kila-backups/Appendix.20261221T183129141350.reviewer-1-comment-7.P04.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Susceptibility ablation retained high overall rank correlations but showed larger variation in high-priority membership, especially when the limited-firebreak component was omitted. These results support the main spatial patterns while identifying the components and mechanisms most likely to change local ordering.
+~~~~
+
+- After:
+
+~~~~text
+When we omit the firebreak component, Spearman’s rank correlation across the 62,945 populated cells is 0.931 (Table B1). Each top decile contains 6,295 cells, with no tie at either cutoff. The two sets share 3,455 of the 9,135 cells in their union (Jaccard index = 0.378). Thus, 3,455 of the original 6,295 cells remain in the top decile (54.9%), while 2,840 leave and 2,840 enter.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "Susceptibility"
+     - After: "When"
+  2. `replace`
+     - Before: "ablation"
+     - After: "we"
+  3. `replace`
+     - Before: "retained"
+     - After: "omit"
+  4. `replace`
+     - Before: "high"
+     - After: "the"
+  5. `replace`
+     - Before: "overall"
+     - After: "firebreak component, Spearman’s"
+  6. `replace`
+     - Before: "correlations"
+     - After: "correlation"
+  7. `replace`
+     - Before: "but"
+     - After: "across"
+  8. `replace`
+     - Before: "showed"
+     - After: "the"
+  9. `replace`
+     - Before: "larger"
+     - After: "62,945"
+  10. `replace`
+     - Before: "variation"
+     - After: "populated cells is 0.931 (Table B1). Each top decile contains 6,295 cells, with no tie at either cutoff. The two sets share 3,455 of the 9,135 cells"
+  11. `replace`
+     - Before: "high-priority"
+     - After: "their"
+  12. `replace`
+     - Before: "membership"
+     - After: "union (Jaccard index = 0.378). Thus"
+  13. `replace`
+     - Before: "especially"
+     - After: "3,455"
+  14. `replace`
+     - Before: "when"
+     - After: "of"
+  15. `replace`
+     - Before: "limited-firebreak"
+     - After: "original"
+  16. `replace`
+     - Before: "component"
+     - After: "6,295"
+  17. `replace`
+     - Before: "was"
+     - After: "cells"
+  18. `replace`
+     - Before: "omitted."
+     - After: "remain"
+  19. `replace`
+     - Before: "These results support"
+     - After: "in"
+  20. `replace`
+     - Before: "main"
+     - After: "top"
+  21. `replace`
+     - Before: "spatial"
+     - After: "decile"
+  22. `replace`
+     - Before: "patterns"
+     - After: "(54.9%),"
+  23. `replace`
+     - Before: "identifying"
+     - After: "2,840"
+  24. `replace`
+     - Before: "the components"
+     - After: "leave"
+  25. `replace`
+     - Before: "mechanisms"
+     - After: "2,840"
+  26. `replace`
+     - Before: "most likely to change local ordering"
+     - After: "enter"
+

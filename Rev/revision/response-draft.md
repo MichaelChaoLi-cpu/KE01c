@@ -208,10 +208,27 @@ We also clarify how resident counts enter site selection in the Intervention Eva
 Table B1 shows that omitting the firebreak component yields a rank correlation of 0.931 across all cells, yet the Jaccard similarity between the two sets of top-decile cells is only 0.378. Resource allocation depends on which areas receive the highest priority. The high overall correlation therefore provides limited evidence that the same areas would be selected under both specifications.
 
 **Response:**
-response content
+Thank you for pointing out that a high correlation across all cells can mask substantial changes in which cells receive the highest scores. We agree. The revised Methods distinguish overall rank agreement from top-decile overlap, Appendix B reports the cell counts behind both measures, and the Discussion limits the interpretation to susceptibility screening.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Methods define the two comparisons:
+
+"For each omitted component, we compare susceptibility scores with the equal-weight reference using Spearman’s rank correlation across all cells, assigning average ranks to ties. We measure overlap between the two sets of top-decile cells using the Jaccard index, the number of cells in both sets divided by the number in their union."
+(Page 16, Lines 319–322)
+
+Appendix B in the manuscript gives the sample size and the cutoff rule:
+
+"When we omit the firebreak component, Spearman’s rank correlation across the 62,945 populated cells is 0.931 (Table B1). Each top decile contains 6,295 cells, with no tie at either cutoff."
+(Page 56, Lines 193–195)
+
+The Jaccard index uses all cells that appear in either set as its denominator. To show how many of the original priorities remain, we also report the share retained from the reference set. The separate Appendix provides the counts:
+
+"The two sets share 3,455 of the 9,135 cells in their union (Jaccard index = 0.378). Thus, 3,455 of the original 6,295 cells remain in the top decile (54.9%), while 2,840 leave and 2,840 enter."
+(Page 2, Lines 30–32)
+
+The Discussion explains why this sensitivity check cannot establish that resource allocation would remain unchanged:
+
+"When we omit the firebreak component, the overall susceptibility rankings remain strongly correlated (Spearman’s rank correlation = 0.931), yet 45.1% of the cells in the original top decile leave it (Appendix Table B1). This comparison concerns susceptibility alone. It does not establish whether the same neighborhoods would receive resources."
+(Pages 35–36, Lines 755–759)
 
 ## Comment 8
 
