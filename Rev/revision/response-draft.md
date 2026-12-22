@@ -485,45 +485,45 @@ The Discussion illustrates why section count alone is a poor guide to low retent
 The paper does not report the number of populated 125 m cells, the number of road sections, or the number of candidate staging and water-support actions. Without these, the reviewer cannot judge the computational scale or the granularity of the results.Please add a table of data counts in the manuscript.
 
 **Response:**
-Thank you for asking us to report the scale of the network and the number of choices available for each intervention. We add Table 1 to Data Sources and Units of Analysis. It distinguishes the 62,945 populated 125 m cells from the 390,234 routable edges and 343,844 junction-to-junction road sections. Edges carry travel times, whereas sections are the units of simulated closure and restoration. The model uses 81 eligible response bases. Before budget selection, both rules can choose among 35 staging sites, 25 water-support centers and 16 road sections for restoration.
+Thank you for asking us to report the scale of the network and the number of choices available for each intervention. We report the counts in Table 1 at the start of the Tables section and cite it in Data Sources and Units of Analysis. It distinguishes the 62,945 populated 125 m cells from the 390,234 routable edges and 343,844 junction-to-junction road sections. Edges carry travel times, whereas sections are the units of simulated closure and restoration. The model uses 81 eligible response bases. Before budget selection, both rules can choose among 35 staging sites, 25 water-support centers and 16 road sections for restoration.
 
 "Table 1 summarizes the analysis units and the candidate actions available to both selection rules before a budget is applied."
-(Page 11, Lines 232–233)
+(Page 11, Lines 237–238)
 
 The table note explains how screening narrows these choices:
 
 "Note: Network counts precede event exclusions. Candidate counts refer to the choices available to both selection rules before applying a budget. Screening retains 35 of 4,645 network-eligible sites from 6,105 records and 25 centers from 2,985 populated cells in Minami Ward. Of 24 shortlisted road sections, 16 reduce modeled loss when restored individually."
-(Page 12, Lines 235–238)
+(Page 48, Lines 4–6)
 
 The number of candidates is distinct from the number selected under a given budget. The Methods and Results clarify the common evaluation objective and the limits of budget comparisons:
 
 "We evaluate every strategy under the population objective."
-(Page 23, Line 466)
+(Page 23, Line 470)
 
 "Table 6 provides the paired benefits and clarifies that budget units are comparable only within action class."
-(Pages 30–31, Lines 640–641)
+(Page 31, Lines 659–660)
 
 We also distinguish the scale of the cell-level analysis from the municipal reporting units:
 
 "Table 4 shows that these deficits coexist with substantial municipal differences in population exposure and aggregate conditional consequence."
-(Page 28, Lines 575–576)
+(Page 28, Lines 588–589)
 
-With the new table first, the subsequent tables and their references follow the order in which readers encounter them:
+Tables 2–6 follow the order of their first citations in the text:
 
 "Table 2. Scenario definitions and interpretation boundaries"
-(Page 45, Line 3)
+(Page 49, Line 7)
 
 "Table 3. Priority critical-facility screening summary"
-(Page 46, Line 2)
+(Page 50, Line 2)
 
 "Table 4. Municipality fire consequence and accessibility summary"
-(Page 47, Line 2)
+(Page 51, Line 2)
 
 "Table 5. Fire-base leave-one-out criticality"
-(Page 49, Line 2)
+(Page 53, Line 2)
 
 "Table 6. Intervention performance by budget (staging assumes external reinforcement)"
-(Page 50, Line 2)
+(Page 54, Line 2)
 
 ## Comment 7
 

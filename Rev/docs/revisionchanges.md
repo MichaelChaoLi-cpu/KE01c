@@ -4832,6 +4832,64 @@ Table 6. Intervention performance by budget (staging assumes external reinforcem
      - Before: "5"
      - After: "6"
 
+### P16
+
+- Location: Data Sources and Units of Analysis → Tables, after heading and before Table 2
+- Reason: Group all main tables in order; move original insertions 414–425 without editing their contents. Transfer the caption page break to Table 2.
+- Kila decisions: KILA-D-20261222-019
+- Mode: `relocate-inserted-table`
+- Revises prior parts: reviewer-2/comment-6#P02, reviewer-2/comment-6#P11
+- Timestamp: 2026-12-22T03:03:05Z
+- Author: Kila
+- Markup SHA-256 before: `ac557c459b97f186a83d3aa1584638dfce6654606d989e5b3a0f724a6adccfb6`
+- Markup SHA-256 after: `921f4e8dfc8a1fb233b22c3653470192ccbd976ab43bfe5216ba5674d6d4c132`
+- Revision IDs: `1970`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T120328172913.reviewer-2-comment-6.P16.docx`
+- Paragraph properties preserved: `except approved pagebreakbefore transfer (exact inverse verified)`
+- Run style source SHA-256: `9dd1b2240b07bf7eb5804132f0e31078f3cf6575de6985c6cb31151bb65fba35`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Table 1. Data scale and candidate intervention counts
+Component | Counting unit | Count
+Population | Populated 125 m cells | 62,945
+Road network | Routable edges | 390,234
+Road network | Junction-to-junction sections | 343,844
+Fire service | Eligible response bases | 81
+Staging | Candidate sites | 35
+Water support | Candidate area centers | 25
+Road restoration | Candidate sections | 16
+Note: Network counts precede event exclusions. Candidate counts refer to the choices available to both selection rules before applying a budget. Screening retains 35 of 4,645 network-eligible sites from 6,105 records and 25 centers from 2,985 populated cells in Minami Ward. Of 24 shortlisted road sections, 16 reduce modeled loss when restored individually.
+~~~~
+
+- After:
+
+~~~~text
+Table 1. Data scale and candidate intervention counts
+Component | Counting unit | Count
+Population | Populated 125 m cells | 62,945
+Road network | Routable edges | 390,234
+Road network | Junction-to-junction sections | 343,844
+Fire service | Eligible response bases | 81
+Staging | Candidate sites | 35
+Water support | Candidate area centers | 25
+Road restoration | Candidate sections | 16
+Note: Network counts precede event exclusions. Candidate counts refer to the choices available to both selection rules before applying a budget. Screening retains 35 of 4,645 network-eligible sites from 6,105 records and 25 centers from 2,985 populated cells in Minami Ward. Of 24 shortlisted road sections, 16 reduce modeled loss when restored individually.
+~~~~
+
+- Minimal tracked fragments:
+  1. `relocate-existing-insertions`
+     - Before: "Table 1 summarizes the analysis units and the candidate actions available to both selection rules before a budget is applied."
+     - After: "Tables > Table 1. Data scale and candidate intervention counts"
+  2. `pageBreakBefore`
+     - Before: "Table 1. Data scale and candidate intervention counts"
+     - After: "Table 2. Scenario definitions and interpretation boundaries"
+
 ## reviewer-1/comment-7
 
 ### P01
