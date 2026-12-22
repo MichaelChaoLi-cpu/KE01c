@@ -34,7 +34,7 @@ PROJECTED_CRS = 6670
 GEOGRAPHIC_CRS = 6668
 FIGURE_DPI = 400
 MAIN_OBJECTIVE = "Population"
-TOP_BASES = 18
+TOP_BASES = 20  # Match the event-road ranking in Table 5 and the Figure 4 note.
 
 
 def graticule_values(lower: float, upper: float, step: float) -> list[float]:

@@ -7391,6 +7391,43 @@ loss
      - Before: "Effect"
      - After: "loss"
 
+### P06
+
+- Location: Figures > Figure 4, inline image preceding the caption
+- Reason: Show the 20 highest population-based event-road shares paired with normal-road shares, as specified in the note and Table 5.
+- Kila decisions: KILA-D-20261222-025, KILA-D-20261222-026
+- Mode: `picture`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:28:52Z
+- Author: Kila
+- Markup SHA-256 before: `be769fc5a40dd3de8bb181341fc41e4b0f6123180d484555089a89c2bdbbd1c9`
+- Markup SHA-256 after: `8869d568f91f7ff5b271936b0550394f4d2b9e6fed8cdd5b9933bab72d7971f9`
+- Revision IDs: `2022, 2023`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T142905495133.reviewer-1-comment-8.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `b34960e709ce7ea73a006abb6fd05cccca2c75c2edb65a572f5ea06b040e2a8f`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Figure 4. Fire-base dependence under road disruption
+~~~~
+
+- After:
+
+~~~~text
+/Volumes/MikesDataBackup/Research/KE01c/data/exp/figure_4_ress/Figure_4.png
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace-image`
+     - Before: "f26fe34702f6f518296ec33d3d65cc13cd91f1cbe8af2f7ae0adfdb85cf9a307"
+     - After: "460a2cfd54e5473424ef7b3fc2961c3bd03bd64ee12500cbee0df40284d3c9e7"
+
 ## reviewer-2/comment-5
 
 ### P01
