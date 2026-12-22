@@ -2530,6 +2530,335 @@ Under combined road and water stress, 48 of the 50 highest-ranked cells lie in M
      - Before: "overlap"
      - After: "that penalty (Figure 2a)"
 
+### P21
+
+- Location: Phase 3 proof correction > Equation (1), top-level rows 1, 2
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `math-punctuation`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:43:10Z
+- Author: Kila
+- Markup SHA-256 before: `8869d568f91f7ff5b271936b0550394f4d2b9e6fed8cdd5b9933bab72d7971f9`
+- Markup SHA-256 after: `142809c23b8fc481801705c7bb04302809461aec725ca7952ae0eb2e38672169`
+- Revision IDs: `2024, 2025`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144326757616.reviewer-1-comment-5.P21.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c8d43f7a7f1952271c8bb774efe5a75f1c25be664515cad5b6fe52c4309e6b76`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Cb(S,ω)=g(Spreadb(ω),Accessb(S,ω),Waterb(ω),Exposureb),;Jω(S)=b​wbCb(S,ω),;Li(ω)=Jω(N-i)-Jω(N).
+~~~~
+
+- After:
+
+~~~~text
+Cb(S,ω)=g(Spreadb(ω),Accessb(S,ω),Waterb(ω),Exposureb),Jω(S)=b​wbCb(S,ω),Li(ω)=Jω(N-i)-Jω(N).
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-1`
+     - Before: ";"
+     - After: ""
+  2. `delete-semicolon-row-2`
+     - Before: ";"
+     - After: ""
+
+### P22
+
+- Location: Phase 3 proof correction > Equation (2), top-level rows 1
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `math-punctuation`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:44:27Z
+- Author: Kila
+- Markup SHA-256 before: `142809c23b8fc481801705c7bb04302809461aec725ca7952ae0eb2e38672169`
+- Markup SHA-256 after: `978c7087a209b973d92ae177461731f9f1ca0cfde7e3089ac2bdee2442e2444e`
+- Revision IDs: `2026`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144441540199.reviewer-1-comment-5.P22.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `d5059d24b5a79315aaffb36dfa1566539d59d7d2fcee1de3624c750d73d043aa`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+R(xj)=rank(xj)-1n-1.;Sj(ω)=k=14αkzjk(ω),  αk≥0,  k=14αk=1.
+~~~~
+
+- After:
+
+~~~~text
+R(xj)=rank(xj)-1n-1.Sj(ω)=k=14αkzjk(ω),  αk≥0,  k=14αk=1.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-1`
+     - Before: ";"
+     - After: ""
+
+### P23a
+
+- Location: Phase 3 proof correction > Equation (3), top-level rows 1
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/comment-5#P03, reviewer-1/comment-5#P17
+- Timestamp: 2026-12-22T05:44:54Z
+- Author: Kila
+- Markup SHA-256 before: `978c7087a209b973d92ae177461731f9f1ca0cfde7e3089ac2bdee2442e2444e`
+- Markup SHA-256 after: `476c958f43d5a37ef28cae6dbb94c24ac17d9cc6178d9cf61c052d9251cb88a1`
+- Revision IDs: `588`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144507611965.reviewer-1-comment-5.P23a.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `a802a36c4eb4737a2f31328c424f5ed6eab928a8ddcd983e01f20107b9122d01`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Qj=f∈F​νf1f is located in j.;Ej(P)&=Rlog(1+Pj),Ej(V)&=12Ej(P)+12R(Oj),Ej(F)&=1{Qj>0} R(Qj).;Wj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area.
+~~~~
+
+- After:
+
+~~~~text
+Qj=f∈F​νf1f is located in j.Ej(P)&=Rlog(1+Pj),Ej(V)&=12Ej(P)+12R(Oj),Ej(F)&=1{Qj>0} R(Qj).;Wj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-1`
+     - Before: ";"
+     - After: ""
+
+### P23b
+
+- Location: Phase 3 proof correction > Equation (3), top-level rows 4
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/comment-5#P03, reviewer-1/comment-5#P17
+- Timestamp: 2026-12-22T05:45:22Z
+- Author: Kila
+- Markup SHA-256 before: `476c958f43d5a37ef28cae6dbb94c24ac17d9cc6178d9cf61c052d9251cb88a1`
+- Markup SHA-256 after: `05fd3dcb57c1a17b578a03f00b2e6cc87509776d2db95a217bb85c4edb361283`
+- Revision IDs: `655`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144536613967.reviewer-1-comment-5.P23b.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `a802a36c4eb4737a2f31328c424f5ed6eab928a8ddcd983e01f20107b9122d01`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Qj=f∈F​νf1f is located in j.Ej(P)&=Rlog(1+Pj),Ej(V)&=12Ej(P)+12R(Oj),Ej(F)&=1{Qj>0} R(Qj).;Wj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area.
+~~~~
+
+- After:
+
+~~~~text
+Qj=f∈F​νf1f is located in j.Ej(P)&=Rlog(1+Pj),Ej(V)&=12Ej(P)+12R(Oj),Ej(F)&=1{Qj>0} R(Qj).Wj(ω)=0,normal-reliance boundary scenario,1,network-water-unavailable boundary scenario for the affected area.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-4`
+     - Before: ";"
+     - After: ""
+
+### P24
+
+- Location: Phase 3 proof correction > Equation (4), top-level rows 1, 2, 3, 4
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `math-punctuation`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:45:49Z
+- Author: Kila
+- Markup SHA-256 before: `05fd3dcb57c1a17b578a03f00b2e6cc87509776d2db95a217bb85c4edb361283`
+- Markup SHA-256 after: `70043c47f4b880e6f6ba43d7484bde76cd59c54c0876b8b0f4bd1d230ad8886b`
+- Revision IDs: `2027, 2028, 2029, 2030`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144603908127.reviewer-1-comment-5.P24.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c9c760d1b35371d3ff109dc3abfdd682d9f8056ca2806533afc070e0c3f6a4d1`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Tij(ω)=minp∈Pij(ω)e∈p​ce(ω).;Tj(S,ω)=mini∈STij(ω).;Bj(S,ω)=max0,i∈S​1Tij(ω)≤τ-1.;Dj(S,ω)=maxe∈E(ω)i∈S​1Tij(ω)≤τ1e∈pij*(ω)i∈S​1Tij(ω)≤τ.;Aj(S,ω)=βTminTj(S,ω)Tmax,1+βB11+Bj(S,ω),  βT+βB=1.
+~~~~
+
+- After:
+
+~~~~text
+Tij(ω)=minp∈Pij(ω)e∈p​ce(ω).Tj(S,ω)=mini∈STij(ω).Bj(S,ω)=max0,i∈S​1Tij(ω)≤τ-1.Dj(S,ω)=maxe∈E(ω)i∈S​1Tij(ω)≤τ1e∈pij*(ω)i∈S​1Tij(ω)≤τ.Aj(S,ω)=βTminTj(S,ω)Tmax,1+βB11+Bj(S,ω),  βT+βB=1.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-1`
+     - Before: ";"
+     - After: ""
+  2. `delete-semicolon-row-2`
+     - Before: ";"
+     - After: ""
+  3. `delete-semicolon-row-3`
+     - Before: ";"
+     - After: ""
+  4. `delete-semicolon-row-4`
+     - Before: ";"
+     - After: ""
+
+### P25
+
+- Location: Phase 3 proof correction > Equation (5), top-level rows 1, 2, 3, 4, 5
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `math-punctuation`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:46:38Z
+- Author: Kila
+- Markup SHA-256 before: `70043c47f4b880e6f6ba43d7484bde76cd59c54c0876b8b0f4bd1d230ad8886b`
+- Markup SHA-256 after: `5a0be57d528be835a2ad13f87ff7c09c119f677d0eaa572cd116e8e0462a8fcb`
+- Revision IDs: `2031, 2032, 2033, 2034, 2035`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144653616353.reviewer-1-comment-5.P25.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `7fccdeef110837097bf4ac527a274ff6527417573dac0d184b8a5365fb27e639`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+qs(λd)=1-exp(-λdLs).;s∈S​Lsqs(λd)s∈S​Ls=d.;As=Ls-Es,;Og(d)=s​Esqs(d,g)s​Lsqs(d,g),  Dgpre(d)=s​Asqs(d,g)s​Ls,  Dgavail(d)=s​Asqs(d,g)s​As.;Zsrd=1Usr<qs(λd).;πj(d,g,τ)=1MRr=1MR1Tjr(d,g)≤τ.
+~~~~
+
+- After:
+
+~~~~text
+qs(λd)=1-exp(-λdLs).s∈S​Lsqs(λd)s∈S​Ls=d.As=Ls-Es,Og(d)=s​Esqs(d,g)s​Lsqs(d,g),  Dgpre(d)=s​Asqs(d,g)s​Ls,  Dgavail(d)=s​Asqs(d,g)s​As.Zsrd=1Usr<qs(λd).πj(d,g,τ)=1MRr=1MR1Tjr(d,g)≤τ.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-1`
+     - Before: ";"
+     - After: ""
+  2. `delete-semicolon-row-2`
+     - Before: ";"
+     - After: ""
+  3. `delete-semicolon-row-3`
+     - Before: ";"
+     - After: ""
+  4. `delete-semicolon-row-4`
+     - Before: ";"
+     - After: ""
+  5. `delete-semicolon-row-5`
+     - Before: ";"
+     - After: ""
+
+### P26
+
+- Location: Phase 3 proof correction > Equation (6), top-level rows 1, 2, 3
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `math-punctuation`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:47:56Z
+- Author: Kila
+- Markup SHA-256 before: `5a0be57d528be835a2ad13f87ff7c09c119f677d0eaa572cd116e8e0462a8fcb`
+- Markup SHA-256 after: `79fc5a5ffb76e392776c00251898ce80016fc5e6810257f63144fdd44f33ff84`
+- Revision IDs: `2036, 2037, 2038`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144811438743.reviewer-1-comment-5.P26.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `18cc979c38cb777594d5ad6ae8f05f44f4db7e01ff59383ba46dbb1e7716f278`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Cj(o)(S,ω)=Sj(ω)Ej(o)1+λAAj(S,ω)+λWWj(ω).;J(o)(S,ω)=j​qjCj(o)(S,ω).;Li(o)(ω)=J(o)(N-i,ω)-J(o)(N,ω).;li(o)(ω)=Li(o)(ω)k∈N​Lk(o)(ω).
+~~~~
+
+- After:
+
+~~~~text
+Cj(o)(S,ω)=Sj(ω)Ej(o)1+λAAj(S,ω)+λWWj(ω).J(o)(S,ω)=j​qjCj(o)(S,ω).Li(o)(ω)=J(o)(N-i,ω)-J(o)(N,ω).li(o)(ω)=Li(o)(ω)k∈N​Lk(o)(ω).
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-1`
+     - Before: ";"
+     - After: ""
+  2. `delete-semicolon-row-2`
+     - Before: ";"
+     - After: ""
+  3. `delete-semicolon-row-3`
+     - Before: ";"
+     - After: ""
+
+### P27
+
+- Location: Phase 3 proof correction > Equation (7), top-level rows 1, 2
+- Reason: Remove only redundant terminal semicolons after a period or comma; retain all notation and row breaks.
+- Kila decisions: KILA-D-20261222-028
+- Mode: `math-punctuation`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:48:25Z
+- Author: Kila
+- Markup SHA-256 before: `79fc5a5ffb76e392776c00251898ce80016fc5e6810257f63144fdd44f33ff84`
+- Markup SHA-256 after: `2b52a7bf61d4fcac98b31212f80eccad9d8866863ed509b1ecaa3098f9e7c9f2`
+- Revision IDs: `2039, 2040`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T144838928755.reviewer-1-comment-5.P27.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `089d0c34aec16e40f2204491a75e152e9b37635323578bfcbc9bdf7634ca271c`
+- Formula verification: OMML terminal punctuation only; accepted text and inverse XML verified
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Benefita(o)(ω)=J0(o)(ω)-Ja(o)(ω).;AK*(ωevent)=argmaxA'⊆AJ0(o)(ωevent)-JA'(o)(ωevent) subject to a∈A'​ca≤K.;RAK*(o)(ωr)=BenefitAK*(o)(ωr)BenefitAK*(o)(ωevent).
+~~~~
+
+- After:
+
+~~~~text
+Benefita(o)(ω)=J0(o)(ω)-Ja(o)(ω).AK*(ωevent)=argmaxA'⊆AJ0(o)(ωevent)-JA'(o)(ωevent) subject to a∈A'​ca≤K.RAK*(o)(ωr)=BenefitAK*(o)(ωr)BenefitAK*(o)(ωevent).
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete-semicolon-row-1`
+     - Before: ";"
+     - After: ""
+  2. `delete-semicolon-row-2`
+     - Before: ";"
+     - After: ""
+
 ## reviewer-1/comment-6
 
 ### P01
