@@ -535,10 +535,36 @@ The Discussion illustrates why the distinction between counts and rates matters:
 This paper proposes a conditional reliability framework for post-earthquake firefighting in Kumamoto, linking population cells to fire bases and integrating consequence weighting, road accessibility, leave-one-out base criticality, and within-class intervention evaluation. The topic fits the journal. However, the contribution to "conditional reliability assessment" is insufficient: intervention budgets are comparable only within class, absolute benefits are small, some comparisons show almost no difference, and verification and uncertainty reporting are inadequate. Revision and re-review are required.
 
 **Response:**
-response content
+Thank you for asking us to clarify what this assessment contributes and whether the differences between plans matter in practice. We agree that a higher modeled benefit alone does not establish a meaningful operational advantage.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+**Contribution to conditional reliability assessment.** The revised Introduction and Figure 1 distinguish three questions. How often can a base reach a neighborhood within ten minutes under the assumed road failures? How much does modeled loss increase when one base becomes unavailable? How much of a fixed repair plan’s benefit remains when additional roads fail? Only the first measure is a probability. Our contribution is to show why the other two questions require separate tests, not to propose a new probability estimator.
+
+For example, the median rank correlation for fire bases was 0.998 across 90 comparisons. Yet the fixed length-aware priority plan at budget level 3 retained a median of 99.00% of its event-case benefit across 300 simulated road states and only 11.16% in the worst tested state. These are separate comparisons, not a test of whether rank changes predict plan performance. The Conclusion explains the implication:
+
+"Stable fire-base rankings do not tell planners how much benefit a fixed restoration plan will retain. That requires testing the same plan under additional road failures."
+(Page 41, Lines 882–884)
+
+**Size and consistency of the gains.** We compare plans within the same intervention class and budget definition. The budgets do not represent a common monetary cost, so we cannot rank different resource types by cost-effectiveness. The Abstract reports all feasible comparisons, including ties and the slight advantage of the baseline under the road-length budget at level 5:
+
+"Of 19 feasible comparisons, 15 favored priority plans, three tied, and one favored the baseline."
+(Page 1, Lines 20–21)
+
+Table 6 distinguishes the total reduction in modeled loss from the additional reduction relative to the baseline. At budget level 3, the priority staging plan reduced loss by 1.009%, but its advantage over the baseline was only 0.002590 percentage points. For restoration under a section-count budget, the corresponding advantage was 0.077805 percentage points. The Discussion explains how often these differences persisted when the plans were held fixed:
+
+"At budget level 3, the two staging plans share two of their three sites. Staging reduces loss under both rules, but the slight advantage of the priority plan in the event case reverses in 26% of simulated states. For section-count restoration, the advantage is small in absolute terms but persists in 294 of 300 states."
+(Page 34, Lines 714–717)
+
+**Verification and uncertainty.** We compared the modeled exclusions with ten independently documented closures. Only 33.9% of the mapped closure length aligned exclusively with roads the model excluded, while 64.0% aligned exclusively with roads it retained. This limited agreement supports treating the road scenario as a stress test rather than a reconstruction. The Discussion identifies a further limit:
+
+"We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
+(Page 39, Lines 839–841)
+
+We also clarify why the base-removal measure captures access and backup coverage rather than the ability to suppress a fire during a water outage:
+
+"The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses."
+(Page 22, Lines 454–455)
+
+The paired comparisons in Table B4 and the retention distributions in Figure B2 of the separate Appendix describe variation across the specified road scenarios. They do not estimate how often those scenarios occur. We therefore use the results to identify where planners should verify access, backup options, and proposed repairs before committing resources.
 
 ## Comment 2
 
