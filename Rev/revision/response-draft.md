@@ -20,7 +20,7 @@ The responses below explain these revisions and the remaining limitations.
 Associate Editor: The paper addresses a topic relevant to the journal’s scope. However, the reviewers raised substantial concerns regarding the methodological contribution to conditional reliability assessment, the justification and calibration of key modelling assumptions, and the lack of independent validation of the proposed framework. Particular attention should be given to the formulation of fire-base criticality, the representation of interactions among the different infrastructure systems, and the robustness and practical significance of the reported intervention benefits. The authors should also clarify the original scientific contribution beyond the integration of existing methodologies and ensure that the conclusions are adequately supported by the numerical results. A major revision is therefore necessary. The authors are expected to thoroughly address all reviewer concerns and revise the manuscript accordingly. The revised manuscript will be sent to the same referees for re-review; a detailed point-by-point response to their comments and a version of the manuscript with highlighted changes must accompany the resubmission.
 
 **Response:**
-Thank you for asking us to clarify what a planner can learn from this assessment beyond combining existing methods. The revised Introduction and Figure 1 explain how we distinguish the probability of timely access from dependence on a particular base and the performance of a repair plan. In particular, stable base rankings do not establish that a repair plan will keep its benefit. We test that question directly by holding the selected road sections fixed and comparing loss with and without their restoration in each simulated state. The contribution lies in showing which decisions each measure can support under incomplete observations, not in a new sampling algorithm.
+Thank you for asking us to clarify what a planner can learn from this assessment beyond combining existing methods. The revised Introduction and Figure 1 explain how we distinguish the probability of timely access from dependence on a particular base and the performance of a repair plan. In particular, stable base rankings do not establish that a repair plan will keep its benefit. We test that question directly by holding the selected road sections fixed and comparing loss with and without their restoration in each simulated state. The Discussion now contrasts these questions with our earlier Kumamoto study of ambulance dispatch and transport to hospital (Li & Managi, 2026c). The contribution lies in showing which decisions each measure can support under incomplete observations, not in a new sampling algorithm.
 
 "The three outputs distinguish service reliability, fire-base criticality, and the robustness of a fixed restoration plan."
 (Page 8, Lines 163–164)
@@ -28,22 +28,22 @@ Thank you for asking us to clarify what a planner can learn from this assessment
 In Data and Methods, we distinguish the assumptions we vary from quantities we can estimate from observations. For example, we calibrate failure intensity to reproduce a specified share of road length in expectation before applying the event exclusions. We do not infer that share from earthquake damage.
 
 "The 3% target is a study design choice, not an estimate from earthquake observations or a fragility curve."
-(Page 18, Lines 384–385)
+(Page 18, Lines 387–388)
 
-The independent closure map provides a partial check on the road exclusions, and the disagreement is substantial. Most of the mapped closure length aligned only with roads that the model retained. We report this result in the accessibility analysis. The map lacks a representative sample of open roads, and we have no paired departure and arrival records for fire engines. We therefore cannot establish network-wide accuracy or validate travel times.
+The independent closure map provides a partial check on the road exclusions, and the disagreement is substantial. Most of the mapped closure length aligned only with roads that the model retained. The two expressway closures account for 82.4% of the length aligned only with excluded roads. We therefore report the comparison by road class as well as for the full set of closures. The map lacks a representative sample of open roads, and we have no paired departure and arrival records for fire engines. We therefore cannot establish network-wide accuracy or validate travel times.
 
 "Of the 27.11 km traced on the closure map, 9.18 km (33.9%) aligned only with roads excluded by the warning-zone rule and 17.35 km (64.0%) only with roads the model retained. A further 0.48 km aligned with both groups and 0.10 km with neither."
-(Page 28, Lines 594–596)
+(Page 28, Lines 597–599)
 
 We also clarify the limits of the infrastructure interactions in Equation 6 and Table 5. Removing a base changes travel times and backup coverage through rerouting. Water stress can change neighborhood priorities, but the model does not allow it to change a crew’s ability to suppress a fire. We therefore interpret criticality as dependence on a response origin for access.
 
 "The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses. Only the change in the accessibility penalty contributes to the removal loss."
-(Page 22, Lines 465–467)
+(Page 22, Lines 468–470)
 
 Finally, the Results and Discussion now quantify how much the choice of sites or sections adds to the benefit of intervening. At budget level 3 in the event case, priority selection improves the reduction in system loss by 0.002590 percentage points for staging and 0.077805 percentage points for section-count restoration. The paired comparisons show why we limit our conclusions to the specified alternatives within each class. The budgets do not establish equal costs across classes.
 
 "At budget level 3, the two staging plans share two of their three sites. Staging reduces loss under both rules, but the slight advantage of the priority plan in the event case reverses in 26% of simulated states. For section-count restoration, the advantage is small in absolute terms but persists in 294 of 300 states."
-(Page 34, Lines 728–731)
+(Page 34, Lines 735–738)
 
 # Reviewer 1
 
@@ -54,28 +54,28 @@ Using the 2026 Kumamoto earthquake as a case study, this paper assesses how road
 **Response:**
 Thank you for identifying these two limitations. We agree that the road scenario needs an independent check and that the fire-base ranking cannot show how a water outage affects suppression. We now distinguish what we can check against observations from what follows from the model assumptions.
 
-**Road conditions and travel times.** We compared the roads excluded by the landslide warning-zone rule with ten documented closures that we did not use to define the exclusions. The Methods describe the comparison, and the Results show that most of the mapped closure length aligned only with roads the model retained.
+**Road conditions and travel times.** We compared the roads excluded by the landslide warning-zone rule with ten documented closures that we did not use to define the exclusions. At 20 m, 33.9% of the mapped closure length aligned only with excluded roads and 64.0% only with retained roads. To show how the two long expressway closures affect the pooled result, we now distinguish the share of mapped closure length from the share of eligible network length in each class:
 
-"For an independent spatial check, we measure all ten closure lines from the 2 August map in a common projection (JGD2011, Japan Plane Rectangular CS II)."
-(Pages 17–18, Lines 367–369)
+"At 20 m, we also calculate the share of mapped closure length aligned only with excluded roads for each road class. For comparison, we divide the excluded length in each class by its total eligible length across the prefecture."
+(Page 18, Lines 373–376)
 
-"Of the 27.11 km traced on the closure map, 9.18 km (33.9%) aligned only with roads excluded by the warning-zone rule and 17.35 km (64.0%) only with roads the model retained. A further 0.48 km aligned with both groups and 0.10 km with neither."
-(Page 28, Lines 594–596)
+"At 20 m, this share was 38.2% for the two expressway closures and 22.1% for the eight prefectural road closures. The expressways accounted for 82.4% of the 9.18 km aligned only with excluded roads. Across the prefecture, the model excluded 15.7% of eligible expressway length and 31.5% of eligible prefectural road length."
+(Page 28, Lines 600–604)
 
-This limited agreement is why we interpret the road scenario as a stress test, not a reconstruction of actual closures. We cannot estimate accuracy across the road network or validate fire-engine travel times with the available records. The Discussion states both limitations:
+The comparison differs by road class. The share of mapped closure length aligned only with excluded roads was higher than the network exclusion share for expressways and lower for prefectural roads. The Discussion explains why the pooled percentage cannot establish network-wide accuracy or validate fire-engine travel times:
 
-"Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
-(Pages 39–40, Lines 853–856)
+"The share aligned only with excluded roads exceeded the network exclusion share for expressways but fell below it for prefectural roads. The pooled share gives greater weight to the two long expressway closures and does not measure network-wide accuracy. Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
+(Page 40, Lines 865–871)
 
 "Broader empirical validation would require observed passability, travel, water, and dispatch outcomes; physical calibration would require hazard and component-fragility information and, for suppression, hydraulic and fire-process inputs."
-(Page 40, Lines 871–874)
+(Page 41, Lines 886–889)
 
-**Water supply and fire-base criticality.** We agree that the water term cancels in Equation (6). For a given road state and exposure objective, we hold the water constraint fixed when we remove a base. It therefore adds the same amount to system loss with and without that base (Page 22, Lines 464–467). We checked this implication across both road conditions and all three exposure objectives:
+**Water supply and fire-base criticality.** We agree that the water term cancels in Equation (6). For a given road state and exposure objective, we hold the water constraint fixed when we remove a base. It therefore adds the same amount to system loss with and without that base (Page 22, Lines 467–470). We checked this implication across both road conditions and all three exposure objectives:
 
 "For both normal and event roads, the bounded water constraint increased total conditional consequence under all three exposure objectives. Removal losses and shares were unchanged to numerical precision, and all 81 bases retained their ranks within each comparison."
-(Page 31, Lines 655–658)
+(Page 31, Lines 662–665)
 
-The ranking measures how difficult it is for other bases to maintain travel-time coverage and backup access. The unchanged rankings follow from the additive formulation. They do not imply that water shortages have no effect on firefighting. As we explain in the Discussion (Page 35, Lines 761–765), assessing that interaction would require water availability to affect the service each base can provide.
+The ranking measures how difficult it is for other bases to maintain travel-time coverage and backup access. The unchanged rankings follow from the additive formulation. They do not imply that water shortages have no effect on firefighting. As we explain in the Discussion (Page 36, Lines 773–777), assessing that interaction would require water availability to affect the service each base can provide.
 
 ## Comment 1
 
@@ -95,19 +95,19 @@ The Abstract and Introduction now state the availability and immediate-departure
 The Methods section explains how turnout time would reduce the time available for travel:
 
 "Equation 5 measures travel time from departure. If the 10-minute limit also included turnout time, each minute spent preparing to depart would leave one minute less for travel."
-(Page 19, Lines 389–390)
+(Page 19, Lines 392–393)
 
 The Discussion explains why an engine committed elsewhere or competing calls can delay arrival even when a route meets the travel-time threshold:
 
 "An engine already responding to another incident may be unavailable, and simultaneous fires may compete for the same engine. Crews may then have to respond from a more distant base, or an incident may have to wait for an engine. The modeled probability measures travel-time coverage, not the probability of arrival within 10 minutes of a call or of successful suppression."
-(Page 40, Lines 858–863)
+(Page 40, Lines 873–878)
 
 ## Comment 2
 
 Lines 289–295 describe road closures and speed reductions based on road class, emergency transport route designation, and overlap with secondary-hazard zones. Please specify the date or period represented by this scenario. Report separately the total length of roads with closures documented during that period and the total length for which restrictions were inferred from model rules.
 
 **Response:**
-Thank you for asking us to distinguish documented closures from modeled restrictions. In Data and Methods, we now distinguish the ten documented closures we could identify in Kumamoto Prefecture at 14:00 Japan Standard Time on 2 August 2026 (approximately 27.0 km) from the 7,896.84 km excluded by the landslide warning-zone rule in our early-response stress test. For the spatial comparison, we measure all ten lines on the same map (27.11 km), whereas the approximate total of 27.0 km uses reported lengths where available. Only 33.9% of the mapped length aligned exclusively with excluded roads. We also correct the earlier description of speed reductions: retained roads keep their baseline speeds. Figure 3 and Table 2 distinguish this rule from additional random road-section failures.
+Thank you for asking us to distinguish documented closures from modeled restrictions. In Data and Methods, we now distinguish the ten documented closures we could identify in Kumamoto Prefecture at 14:00 Japan Standard Time on 2 August 2026 (approximately 27.0 km) from the 7,896.84 km excluded by the landslide warning-zone rule in our early-response stress test. For the spatial comparison, we measure all ten lines on the same map (27.11 km), whereas the approximate total of 27.0 km uses reported lengths where available. Only 33.9% of the mapped length aligned exclusively with excluded roads. We now report this share separately for expressways (38.2%) and prefectural roads (22.1%). We also correct the earlier description of speed reductions: retained roads keep their baseline speeds. Figure 3 and Table 2 distinguish this rule from additional random road-section failures.
 
 "The road scenario is a conservative stress test for the early response to the 28 July 2026 earthquake, not a reconstruction of conditions on a particular day."
 (Page 10, Lines 199–201)
@@ -118,8 +118,8 @@ Thank you for asking us to distinguish documented closures from modeled restrict
 "The event-specific scenario excludes all eligible road edges classified as lying in a landslide warning zone or special warning zone. This rule alone removes 47,997 edges totaling 7,896.84 km, or 18.39% of the 42,949.40 km eligible network. Reported closures do not determine which edges we remove. Retained edges keep their baseline speeds."
 (Page 17, Lines 359–363)
 
-"The closure records do not establish a prefecture-wide total. Most of the mapped closure length aligned only with roads the model retained, so the warning-zone scenario should not be used to reconstruct actual closures. Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
-(Pages 39–40, Lines 851–856)
+"The closure records do not establish a prefecture-wide total. Most of the mapped closure length aligned only with roads the model retained, so the warning-zone scenario should not be used to reconstruct actual closures. The share aligned only with excluded roads exceeded the network exclusion share for expressways but fell below it for prefectural roads. The pooled share gives greater weight to the two long expressway closures and does not measure network-wide accuracy. Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
+(Page 40, Lines 863–871)
 
 "Panel d maps the modeled chance of response within 10 minutes under additional random failures of junction-to-junction road sections."
 (Page 45, Lines 17–18)
@@ -134,17 +134,17 @@ Thank you for pointing out that the water term cancels in Equation (6). We agree
 The Methods section now explains the cancellation and the condition for reporting normalized shares and ranks:
 
 "For each removal, we hold road conditions, exposure, cell weights, and the water constraint fixed. The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses. Only the change in the accessibility penalty contributes to the removal loss. We report shares and ranks only when the sum of removal losses is positive."
-(Page 22, Lines 464–468)
+(Page 22, Lines 467–471)
 
 We checked this result by comparing normal water reliance with bounded water stress for each of the 81 bases under two road conditions and three exposure objectives. The Results section reports the outcome:
 
 "For both normal and event roads, the bounded water constraint increased total conditional consequence under all three exposure objectives. Removal losses and shares were unchanged to numerical precision, and all 81 bases retained their ranks within each comparison."
-(Page 31, Lines 655–658)
+(Page 31, Lines 662–665)
 
 The Discussion now distinguishes the ability of other bases to maintain access from the ability of crews to suppress a fire during a water outage:
 
 "A high rank identifies a base that is difficult to replace in terms of travel time and backup coverage. It does not show how effectively crews can suppress a fire during a water outage. Assessing that interaction would require a model in which water availability affects the service each base can provide."
-(Page 35, Lines 761–765)
+(Page 36, Lines 773–777)
 
 ## Comment 4
 
@@ -161,7 +161,7 @@ The reported disruptions motivate the stress test, but they do not establish a w
 We hold the event-specific road network and the ward boundary fixed. Of the cells in the top decile under normal supply, 5,275 of 6,295 for population, 5,287 of 6,295 for older-population vulnerability, and 337 of 571 for critical facilities remain in the top decile under both disruption scenarios. The Results summarize the contrast:
 
 "With event-specific road conditions held fixed, top-decile membership varies most for the critical-facility objective. The share of top-decile cells common to all three water scenarios is 59.0% for critical facilities, 83.8% for population, and 84.0% for older-population vulnerability (Appendix Table B2)."
-(Page 28, Lines 588–591)
+(Page 28, Lines 591–594)
 
 Appendix B defines partial disruption as an intermediate penalty rather than an estimate of the proportion of failed hydrants:
 
@@ -189,18 +189,18 @@ Thank you for identifying this problem. You are correct: in the original calcula
 The distinction between exposure and consequence matters here. We rank facility consequences only among the 5,709 cells with matched records. Otherwise, setting the other 57,236 scores to zero would place every matched cell in the top decile of the full grid. The revised “Conditional Consequence and Fire-Base Criticality” section distinguishes this map threshold from the sample used to assess fire-base removal.
 
 "We rank population consequences across all populated cells and facility consequences only across cells with at least one matched record. In each group, we use the average rank for ties and select cells with a consequence percentile of at least 0.90."
-(Page 21, Lines 440–443)
+(Page 21, Lines 443–446)
 
 "Unmatched cells have zero facility consequence and no facility percentile. For the facility objective, each base removal includes all cells with matched records, not just the top decile."
-(Page 21, Lines 443–445)
+(Page 21, Lines 446–448)
 
 The population screen is unchanged. The revised Results and Figure 2 now distinguish the two screening populations.
 
 "Figure 2a shows the 6,295 population-priority cells without a water penalty. Kumamoto City’s five wards account for 1,616 cells (25.7%). Yatsushiro City has the most cells (536), followed by Higashi Ward (443); Minami Ward has 307 (Table 4)."
-(Page 27, Lines 569–572)
+(Page 27, Lines 572–575)
 
 "Of the 62,945 populated cells, 57,236 had no matched facility record and received zero facility exposure. The remaining 5,709 cells contained 9,321 records. Figure 2b highlights 571 of these cells, containing 942 records across the five facility types."
-(Page 27, Lines 575–578)
+(Page 27, Lines 578–581)
 
 "Panel b shows the top 10% of cells with matched facility records by facility consequence. Both panels use event-specific road access without a water penalty."
 (Page 44, Lines 8–10)
@@ -208,10 +208,10 @@ The population screen is unchanged. The revised Results and Figure 2 now disting
 We also recalculated facility-weighted removal losses and updated the comparisons across road states in the Results, Appendix Table B1, and the Abstract.
 
 "Under the facility objective, Yatsushiro Fire Station ranked first on event roads, accounting for 7.204% of summed removal losses."
-(Page 30, Lines 637–638)
+(Page 30, Lines 644–645)
 
 "The minimum Spearman correlations were 0.960 for length-dependent failures, 0.888 for spatially clustered failures, and 0.956 for hazard-weighted failures. The corresponding minimum shares of the event-road top ten retained were 80%, 80%, and 90%."
-(Page 31, Lines 661–664)
+(Page 31, Lines 668–671)
 
 "Base rankings had a median correlation of 0.998 across 90 state–objective comparisons."
 (Page 1, Lines 21–22)
@@ -229,15 +229,15 @@ The Analytical Framework and Conditional Consequence sections now state how we a
 (Page 12, Lines 245–246)
 
 "For the population, older-population vulnerability, and critical-facility objectives, we set every cell weight to one. Equation 3 already accounts for exposure, so we apply no additional population or facility-count multiplier when summing the scores. Each sum is a dimensionless measure of total conditional consequence under the chosen objective, not a count of people or facilities. A cell without a matched facility contributes zero through its exposure, not through its aggregation weight."
-(Page 21, Lines 431–437)
+(Page 21, Lines 434–440)
 
 We also clarify how resident counts enter site selection in the Intervention Evaluation section and coverage percentages in the Results:
 
 "We evaluate every strategy under the population objective. The population-based comparison rules for staging and water support use resident counts to select sites or areas, not to weight the resulting cell scores. Percentage reductions use the same pre-intervention loss as their denominator."
-(Page 23, Lines 482–485)
+(Page 23, Lines 485–488)
 
 "The coverage percentages weight cells by their resident counts, whereas the municipal consequence total sums the population-objective scores without further weighting."
-(Pages 28–29, Lines 604–606)
+(Page 29, Lines 611–613)
 
 ## Comment 7
 
@@ -264,7 +264,7 @@ The Jaccard index uses all cells that appear in either set as its denominator. T
 The Discussion explains why this sensitivity check cannot establish that resource allocation would remain unchanged:
 
 "When we omit the firebreak component, the overall susceptibility rankings remain strongly correlated (Spearman’s rank correlation = 0.931), yet 45.1% of the cells in the original top decile leave it (Appendix Table B1). This comparison concerns susceptibility alone. It does not establish whether the same neighborhoods would receive resources."
-(Pages 38–39, Lines 829–833)
+(Page 39, Lines 841–845)
 
 ## Comment 8
 
@@ -276,7 +276,7 @@ Thank you for pointing out that the denominator changes across road scenarios. W
 The Methods clarify which measure supports each comparison:
 
 "For each exposure objective and road state, we divide each base’s removal loss by the sum of the 81 individual removal losses. Because this sum can change across road states, we use raw losses to compare the magnitude of the removal effect and shares to compare relative importance."
-(Pages 22–23, Lines 468–471)
+(Pages 22–23, Lines 471–474)
 
 The last two columns of Table 5 now give the removal losses on normal and event roads for each of the 20 bases, alongside their shares. The table appears under the following heading:
 
@@ -286,7 +286,7 @@ The last two columns of Table 5 now give the removal losses on normal and event 
 For the population objective, the denominator fell by 21.0%. At ten of the 20 bases, the share rose even though the removal loss fell. The Results contrast two bases in Yatsushiro:
 
 "For the population objective, the sum of all 81 removal losses fell from 3,507.236 on normal roads to 2,770.279 on event roads. Among the 20 highest-ranked bases on event roads (Table 5), 19 gained share, but only nine had larger removal losses. At Yatsushiro Fire Station, removal loss fell from 214.001 to 210.646 even as its share rose from 6.102% to 7.604% (+1.502 percentage points). By contrast, at the Yatsushiro Shinkai branch, both removal loss (161.833 to 163.490) and share (4.614% to 5.902%) increased."
-(Pages 30–31, Lines 648–653)
+(Page 31, Lines 655–660)
 
 The Abstract now reports both changes for Yatsushiro Fire Station:
 
@@ -306,7 +306,7 @@ Lines 364–367 treat temporary staging sites as additional response origins. If
 Thank you for pointing out that adding a response origin and relocating an existing one have different implications for coverage. We now distinguish these scenarios in the Methods, Results, and Discussion and identify external reinforcement as the assumption behind Figure 5 and Tables 2 and 6. The Intervention Evaluation section specifies the resources and their assumed availability:
 
 "In the main staging scenario, each selected site receives one additional fire engine and crew from outside the modeled 81-base system. We assume that the crew and engine are already on site and ready to depart immediately throughout the assessment period. No original base gives up an engine or crew. We do not model mobilization time or assume that such reinforcements were actually available after the earthquake."
-(Page 24, Lines 499–504)
+(Page 24, Lines 502–507)
 
 We also compare the two scenarios at the same selected sites. Because we lack base-level fleet and staffing records, we hold the number of modeled response origins fixed, not a verified number of vehicles or personnel. Section B of the separate Appendix describes the comparison:
 
@@ -321,12 +321,12 @@ We recompute travel times and backup coverage for all 62,945 populated cells and
 The distinction matters because the road scenario excludes the access links of 17 bases. Replacing one of them increases the number of connected origins from 64 to 65. We report those 34 comparisons separately, without assuming that crews can leave disconnected bases. The Results compare reinforcement with the 128 relocations that keep 64 origins connected:
 
 "At budget level 1, we test 162 one-for-one relocations at the two selected sites (Appendix Table B3). Across the 64 bases connected to the event road network, the mean reduction in system loss is 0.165% for the consequence rule and 0.137% for the population rule, compared with 0.356% and 0.327% under external reinforcement. In 74 of these 128 relocations, system loss falls but fewer residents are within a 10-minute drive of a response origin."
-(Pages 32–33, Lines 695–700)
+(Page 33, Lines 702–707)
 
 Of the 107 relocations that reduce system loss in this group, only 33 also increase the population covered within 10 minutes. The Discussion explains why the two measures can diverge:
 
 "Relocation also requires checking which neighborhoods lose coverage when a crew leaves its original base. Shorter trips or more backup options in high-consequence cells can lower system loss even if other neighborhoods lose their only response origin within a 10-minute drive. A lower score alone therefore cannot establish that a move protects more residents within the time threshold."
-(Page 39, Lines 839–843)
+(Page 39, Lines 851–855)
 
 ## Comment 10
 
@@ -341,12 +341,12 @@ Thank you for pointing out that the original wording obscures both the near tie 
 The Methods distinguish the baseline plan’s gain from the system loss before any intervention:
 
 "We subtract the baseline plan’s gain from the priority plan’s gain and report the difference in score units. The difference between the two percentage reductions is the gap in percentage points. We divide the gain difference by the baseline plan’s gain to express relative gain as a percentage. This percentage is undefined when the baseline gain is zero."
-(Page 23, Lines 485–489)
+(Page 23, Lines 488–492)
 
 The Results account for all 20 budget comparisons, including the one in which neither rule can select a road section. These counts refer to the event scenario, not the 300 simulated road states in Appendix Table B4:
 
 "Across budget levels 1–5 in the event scenario, the priority plan yielded a larger reduction in 15 of 19 feasible comparisons. Both rules selected the same actions at staging levels 2 and 5 and water support level 1. Under the length budget, no road section fit at level 1. At level 5, the priority plan reduced loss by 21.363 score units versus 21.368 for the baseline, a shortfall of 0.0050 units (0.000022 percentage points, or 0.024% of the baseline gain)."
-(Page 32, Lines 675–680)
+(Page 32, Lines 682–687)
 
 Table 6 shows the paired values at budget levels 1, 3, and 5. Its note explains the sign convention and why differences calculated before rounding can differ from those obtained by subtracting the displayed values:
 
@@ -356,7 +356,7 @@ Table 6 shows the paired values at budget levels 1, 3, and 5. Its note explains 
 For three staging sites, subtracting the displayed percentages gives 0.002 percentage points. Using the original values before rounding gives 0.002590 percentage points. Figure 5b now displays three decimal places so that the two bars no longer both read 1.01%. The Discussion puts the staging and road-section comparisons on the same scale:
 
 "For staging, the priority plan reduces loss by only 0.5907 additional score units (0.002590 percentage points), a gain of 0.257% over the baseline. For section-count restoration, the additional reduction is 17.7410 units (0.077805 percentage points). The relative gain of 287.289% reflects the small baseline gain of 6.175 units, not a comparable percentage reduction in total loss."
-(Page 36, Lines 777–781)
+(Pages 36–37, Lines 789–793)
 
 The Conclusion now limits the staging and section-count comparison to budget level 3 and explicitly notes the slight advantage of the baseline under the road length budget at level 5.
 
@@ -372,7 +372,7 @@ Thank you for your careful review. We revised the Abstract and Methods to distin
 We added a Results subsection on how much benefit fixed road-restoration plans retain under additional road closures. The 11% reported in the Abstract is the rounded minimum for the length-aware priority plan at budget level 3. The comparison with the section-count plan shows why the minimum alone can be misleading:
 
 "Across the same 300 simulated road states, median retention was 98.79% for the section-count plan and 99.00% for the length-aware plan. The length-aware plan had a higher P5 (87.10% versus 84.66%) but a lower minimum (11.16% versus 22.65%)."
-(Page 33, Lines 703–706)
+(Page 33, Lines 710–713)
 
 Figure B2 in the separate Appendix shows the full distributions, and Table B5 examines how retention varies with the number and exposed length of selected road sections. We address each of your seven comments below.
 
@@ -404,12 +404,12 @@ The Methods section now explains this choice and defines the two coverage criter
 We also clarify that we varied the threshold for the coverage comparison only. The consequence model still uses 10 minutes for the backup penalty:
 
 "We vary the time threshold only for the coverage comparison. We count reachable bases on the fixed event road network and estimate timely access over the same 1,000 simulated road states in the formal 3% case. The backup penalty in the consequence model retains the 10-minute threshold."
-(Page 19, Lines 396–399)
+(Page 19, Lines 399–402)
 
 The Results section now reports population coverage at all three thresholds, distinguishing simulated road failures from the fixed event road network:
 
 "At 5, 10, and 15 minutes, population-weighted coverage in the formal 3% case was 55.74%, 78.04%, and 81.63%, respectively. On the fixed event road network, the corresponding population shares within reach of at least one base were 56.66%, 78.80%, and 82.25%. The shares within reach of at least two bases were 19.90%, 58.60%, and 72.56%."
-(Pages 29–30, Lines 625–629)
+(Page 30, Lines 632–636)
 
 ## Comment 3
 
@@ -421,12 +421,12 @@ Thank you for asking how we chose 3%. We selected it as the intermediate scenari
 The Methods section now explains this distinction immediately before Equation (5):
 
 "We use 3% as the midpoint of the 1%, 3%, and 5% sensitivity levels and reserve 10% for a stress test. The 3% target is a study design choice, not an estimate from earthquake observations or a fragility curve. We calibrate the failure intensity to this target using the total eligible road length before applying the event mask."
-(Page 18, Lines 383–386)
+(Page 18, Lines 386–389)
 
 The Results section also explains why the 3% target does not imply a further 3% loss of road length. Some simulated failures affect roads already excluded under the event scenario:
 
 "Under the independent 3% scenario, 22.96% of the expected failed length overlapped with roads already excluded by the event mask. The expected additional loss was therefore 2.31% of the original eligible road length, or 2.83% of the length still available after the exclusions (Appendix Table B1)."
-(Page 29, Lines 619–622)
+(Page 29, Lines 625–629)
 
 ## Comment 4
 
@@ -438,12 +438,12 @@ Thank you for asking how we generate spatially clustered failures. We use a Gaus
 The Methods section now explains how we generate these scores while preserving each road section’s marginal failure probability:
 
 "We model clustering with a grid of 5 km × 5 km squares in EPSG:6670. Each road section belongs to the square containing its centroid. In each replicate, we draw independent standard normal variables for every square and every section. We multiply the shared square draw by the square root of 0.70 and the section draw by the square root of 0.30, then add them. We apply the standard normal cumulative distribution function to this score and close the section if the result falls below its length-dependent probability in Equation (5). This preserves each section’s marginal failure probability. Within a square, 0.70 is the correlation between scores, not between binary closure indicators. Scores in different squares are independent. The block size and correlation are stress-test assumptions, not estimates from the earthquake."
-(Page 20, Lines 406–415)
+(Page 20, Lines 409–418)
 
 The reported 80% is the minimum retention across the 30 comparisons for clustered failures. In the least stable comparisons, eight of the ten leading bases on the event road network remained in the top ten. This is not the probability that a given base retains its rank. The subsection on robustness now explains how we select road states and why Appendix Table B1 and Appendix Figure B1b summarize different sets of comparisons:
 
 "For each mechanism at the nominal 3% input, we select ten of 100 simulated states. We select the unused state closest to each successive percentile of population-weighted 10-minute coverage (5th, 15th, …, 95th). For each exposure objective, retention is the fraction of the ten leading bases on the event road network that remain in the top ten in a selected state. Appendix Table B1 reports the minimum across 30 state–objective comparisons per mechanism, whereas Appendix Figure B1b shows the median and range for the population objective alone."
-(Pages 25–26, Lines 532–538)
+(Pages 25–26, Lines 535–541)
 
 ## Comment 5
 
@@ -460,7 +460,7 @@ The 11% figure is the rounded minimum for one priority plan at one budget. The A
 In the new Results subsection, “Retention of Fixed Road-Restoration Benefits,” we compare the two plans without changing the selected sections between states. The fifth percentile (P5) and the minimum rank the plans differently:
 
 "Across the same 300 simulated road states, median retention was 98.79% for the section-count plan and 99.00% for the length-aware plan. The length-aware plan had a higher P5 (87.10% versus 84.66%) but a lower minimum (11.16% versus 22.65%). This contrast held under all three failure mechanisms (Appendix Figure B2). The same seven states ranked lowest for both plans. In the other 293 states, each plan retained at least 70% of its event-case benefit."
-(Page 33, Lines 703–708)
+(Page 33, Lines 710–715)
 
 Figure B2 in the separate Appendix shows the full cumulative distributions and enlarges the lower tail so that readers can see where the two plans diverge:
 
@@ -475,7 +475,7 @@ To examine plan characteristics, we compare 15 distinct plans across budget leve
 The Discussion illustrates why section count alone is a poor guide to low retention:
 
 "For example, the two single-section baseline plans had a P5 of zero despite median retention of 100%, whereas the single-section priority plan had a P5 of 92.99%. Because the 15 plans drew on only eight sections, these associations do not establish that restoring more or longer sections improves reliability."
-(Page 37, Lines 792–796)
+(Page 37, Lines 804–808)
 
 ## Comment 6
 
@@ -495,15 +495,15 @@ The table note explains how screening narrows these choices:
 The number of candidates is distinct from the number selected under a given budget. The Methods and Results clarify the common evaluation objective and the limits of budget comparisons:
 
 "We evaluate every strategy under the population objective."
-(Page 23, Line 482)
+(Page 23, Line 485)
 
 "Table 6 provides the paired benefits and clarifies that budget units are comparable only within action class."
-(Page 32, Lines 674–675)
+(Page 32, Lines 681–682)
 
 We also distinguish the scale of the cell-level analysis from the municipal reporting units:
 
 "Table 4 shows that these deficits coexist with substantial municipal differences in population exposure and aggregate conditional consequence."
-(Page 28, Lines 603–604)
+(Page 29, Lines 609–611)
 
 Tables 2–6 follow the order of their first citations in the text:
 
@@ -537,12 +537,12 @@ The Abstract now states:
 The Results explain how we selected the examples and report their share of the prefecture’s population beyond the threshold:
 
 "For a post hoc comparison, we ranked the 49 reporting units by the number of residents outside modeled 10-minute driving coverage under the event-specific road scenario. The three largest counts were in Amakusa City (60,594), Kamiamakusa City (23,359), and Minamata City (23,160). Together, these cities accounted for 107,113 of the 368,580 residents beyond the threshold in the prefecture (29.1%). We included all five wards of Kumamoto City as an urban comparison to show the full range of coverage within the city."
-(Page 29, Lines 606–612)
+(Page 29, Lines 613–619)
 
 The Discussion illustrates why the distinction between counts and rates matters:
 
 "The three cities had the largest numbers of residents beyond a 10-minute drive, not the lowest coverage rates. For example, Amakusa had a higher coverage rate than Minamata, yet more than twice as many residents lived beyond the threshold in Amakusa."
-(Page 38, Lines 810–813)
+(Page 38, Lines 822–825)
 
 # Reviewer 3
 
@@ -558,7 +558,7 @@ Thank you for asking us to clarify what this assessment contributes and whether 
 For example, the median rank correlation for fire bases was 0.998 across 90 comparisons. Yet the fixed length-aware priority plan at budget level 3 retained a median of 99.00% of its event-case benefit across 300 simulated road states and only 11.16% in the worst tested state. These are separate comparisons, not a test of whether rank changes predict plan performance. The Conclusion explains the implication:
 
 "Stable fire-base rankings do not tell planners how much benefit a fixed restoration plan will retain. That requires testing the same plan under additional road failures."
-(Page 41, Lines 897–899)
+(Page 42, Lines 912–914)
 
 **Size and consistency of the gains.** We compare plans within the same intervention class and budget definition. The budgets do not represent a common monetary cost, so we cannot rank different resource types by cost-effectiveness. The Abstract reports all feasible comparisons, including ties and the slight advantage of the baseline under the road-length budget at level 5:
 
@@ -568,17 +568,17 @@ For example, the median rank correlation for fire bases was 0.998 across 90 comp
 Table 6 distinguishes the total reduction in modeled loss from the additional reduction relative to the baseline. At budget level 3, the priority staging plan reduced loss by 1.009%, but its advantage over the baseline was only 0.002590 percentage points. For restoration under a section-count budget, the corresponding advantage was 0.077805 percentage points. The Discussion explains how often these differences persisted when the plans were held fixed:
 
 "At budget level 3, the two staging plans share two of their three sites. Staging reduces loss under both rules, but the slight advantage of the priority plan in the event case reverses in 26% of simulated states. For section-count restoration, the advantage is small in absolute terms but persists in 294 of 300 states."
-(Page 34, Lines 728–731)
+(Page 34, Lines 735–738)
 
 **Verification and uncertainty.** We compared the modeled exclusions with ten independently documented closures. Only 33.9% of the mapped closure length aligned exclusively with roads the model excluded, while 64.0% aligned exclusively with roads it retained. This limited agreement supports treating the road scenario as a stress test rather than a reconstruction. The Discussion identifies a further limit:
 
 "We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
-(Pages 39–40, Lines 854–856)
+(Page 40, Lines 869–871)
 
 We also clarify why the base-removal measure captures access and backup coverage rather than the ability to suppress a fire during a water outage:
 
 "The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses."
-(Page 22, Lines 465–466)
+(Page 22, Lines 468–469)
 
 The paired comparisons in Table B4 and the retention distributions in Figure B2 of the separate Appendix describe variation across the specified road scenarios. They do not estimate how often those scenarios occur. We therefore use the results to identify where planners should verify access, backup options, and proposed repairs before committing resources.
 
@@ -604,17 +604,17 @@ The Introduction explains what we hold fixed and what we compare:
 The Discussion distinguishes the two sets of comparisons and limits the inference we draw from them:
 
 "Stable fire-base rankings alone cannot establish whether a fixed restoration plan will retain its benefit. Across 90 comparisons with the event-road rankings, the median Spearman correlation was 0.998. These comparisons cover 30 selected road states and three exposure objectives. Across 300 simulated road states, the length-aware priority plan at budget level 3 retained a median of 99.00% of its event-case benefit and a minimum of 11.16%. The ranking describes which bases are hardest to replace, whereas retention measures how much of the loss reduction from a particular set of repairs persists. These summaries do not test whether changes in rank predict changes in benefit within individual states."
-(Pages 34–35, Lines 736–744)
+(Pages 34–35, Lines 743–751)
 
-We also clarify that we specify the travel-time threshold and estimate the probability of meeting it:
+The Discussion now compares our analysis with our earlier study of two-stage emergency medical access in Kumamoto (Li & Managi, 2026c). The two studies share a road-failure mechanism but address different decisions:
 
-"Repeated routing estimates the probability of meeting a specified travel-time threshold, and consequence weighting identifies where access degradation matters for the chosen exposure objective (Li & Managi, 2026c, 2026d)."
-(Page 35, Lines 749–751)
+"Our earlier Kumamoto study used length-dependent road failures to assess ambulance travel from base to patient and from patient to hospital. Here, we retain the length-dependent failure mechanism but evaluate how removing each fire base changes modeled fire consequences, accounting for local spread susceptibility and exposure. We also measure how much of a fixed intervention plan’s benefit persists across road states."
+(Page 35, Lines 758–763)
 
 The Conclusion states the implication for planning:
 
 "Stable fire-base rankings do not tell planners how much benefit a fixed restoration plan will retain. That requires testing the same plan under additional road failures."
-(Page 41, Lines 897–899)
+(Page 42, Lines 912–914)
 
 ## Comment 3
 
@@ -630,10 +630,10 @@ Thank you for pointing out that our original wording conflated state inference w
 (Page 5, Lines 89–95)
 
 "A network state estimate alone does not tell a planner how much benefit the same road restoration plan retains if other roads fail. We hold the selected sections fixed and compare modeled consequence with and without restoration in each simulated state. We express the resulting reduction as a share of the gain from the same plan under the event-specific road scenario."
-(Page 36, Lines 782–786)
+(Page 37, Lines 794–798)
 
 "Planners can use these comparisons before field reports establish which roads are passable. The simulated states do not represent posterior estimates of road conditions given those reports."
-(Page 41, Lines 883–885)
+(Page 41, Lines 898–900)
 
 ## Comment 4
 
@@ -671,7 +671,7 @@ Thank you for pointing out that the original inventory did not explain how we ob
 (Page 17, Lines 351–355)
 
 "The 2012 roster contains 94 fire-service facility records. We exclude 13 headquarters records, 12 of which share a location with a retained base. All 81 retained bases (25 fire stations and 56 branches or outposts) have accepted network connections. Their inclusion does not establish operational availability in July 2026."
-(Page 22, Lines 454–457)
+(Page 22, Lines 457–460)
 
 ## Comment 6
 
@@ -700,12 +700,12 @@ We chose 10 minutes as the midpoint of the 5-, 10-, and 15-minute cutoffs, not a
 We chose 3% as the middle of the 1%, 3%, and 5% scenarios, not as an observed failure rate. The hazard-weighted scenario changes how we distribute that expected loss across sections:
 
 "In the hazard-weighted scenario, we multiply the failure intensity in Equation (5) by 2.5 for sections with positive length inside the event mask and by 1 for all other sections. At each severity, we recalibrate the common intensity to preserve the target expected fraction of failed road length before applying the mask. The multiplier is a stress-test assumption, not a probability ratio."
-(Pages 19–20, Lines 401–405)
+(Pages 19–20, Lines 404–408)
 
 We checked the stability of the 1,000-replicate estimates against the preceding checkpoint:
 
 "We use 1,000 replicates for the formal reliability estimate and assess whether this number is sufficient by comparing successive estimates of 10-minute coverage. From 750 to 1,000 replicates, the mean absolute change in cell-level timely-access probability is 0.0009 and the maximum is 0.0217 (Appendix Table B1)."
-(Page 26, Lines 538–542)
+(Page 26, Lines 541–545)
 
 For spread susceptibility, we explain why we use equal weights and how we test that assumption:
 
@@ -715,22 +715,22 @@ For spread susceptibility, we explain why we use equal weights and how we test t
 Both penalty multipliers are nonnegative and dimensionless. Setting each to 1 gives a unit increase in either penalty the same weight. We test the accessibility multiplier directly, but the water sensitivity test has a narrower scope:
 
 "With no water penalty, we test accessibility multipliers of 0.5 and 1.5, 50% below and above the reference value (Appendix Table B1). With both multipliers fixed at 1, we vary the water penalty from 0 to 0.5 to 1 in Minami Ward (Appendix Table B2). This varies the water term, not the water multiplier independently."
-(Pages 21–22, Lines 449–452)
+(Pages 21–22, Lines 452–455)
 
 Across the 81 bases on the event road network, pairwise Spearman correlations range from 0.924 to 0.990. The Results show why this overall agreement does not make the objectives interchangeable when selecting a short list:
 
 "The population and older-population vulnerability lists share nine of their ten leading bases. The critical-facility list shares five bases with the vulnerability list. A population-only selection includes six of the ten leading bases for critical facilities and misses four."
-(Page 30, Lines 645–648)
+(Pages 30–31, Lines 652–655)
 
 The intervention analysis uses the population objective. Within each comparison, the two plans face the same candidates and budget ceiling, although they may use different amounts of the length budget. The priority rule uses greedy selection, which does not guarantee a global optimum. The Methods explain the choice of baselines:
 
 "We compare staging and water support with population-based selection to test whether the consequence score adds value beyond resident counts. The road baseline represents transport priorities: it ranks sections by road class, emergency-route status, and bridge screening."
-(Page 25, Lines 515–519)
+(Page 25, Lines 518–522)
 
 Both water-support plans use the same candidate centers and coverage rule. Removing the modeled penalty does not imply that water pressure was restored:
 
 "We rank cells in Minami Ward by decreasing combined-stress consequence and retain 25 candidate centers at least 1.2 km apart. For cells with centroids in the ward and within 1 km of a selected center, we reduce the water penalty from 1 to 0. We count cells in overlapping areas only once."
-(Page 24, Lines 505–509)
+(Page 24, Lines 508–512)
 
 Table B4 in the separate Appendix compares fixed plans at budget levels 1–5 in the same 300 road states, 100 per failure mechanism at the nominal 3% input. It reports the median, 5th and 95th percentiles, and counts of positive, zero and negative differences. The table note identifies the four comparisons that yield zero differences throughout. The Appendix defines the contrast as follows:
 
@@ -740,6 +740,6 @@ Table B4 in the separate Appendix compares fixed plans at budget levels 1–5 in
 At level 3, the median additional reduction is only 0.00259 percentage points for staging (5th–95th percentiles: −0.01148 to 0.02868) and 0.07690 percentage points for section-count restoration (0.06626 to 0.08161). The Discussion explains the difference in consistency:
 
 "At budget level 3, the two staging plans share two of their three sites. Staging reduces loss under both rules, but the slight advantage of the priority plan in the event case reverses in 26% of simulated states. For section-count restoration, the advantage is small in absolute terms but persists in 294 of 300 states."
-(Page 34, Lines 728–731)
+(Page 34, Lines 735–738)
 
 We agree that the phrase “matched or exceeded” in the Abstract is too broad. Under the length budget at level 5, the priority plan falls short of the baseline in 178 of 300 states, although the median difference is only −0.00002 percentage points. For water support, fixed service areas make the absolute gain invariant to road failures in the model; the narrow range does not demonstrate reliable delivery. These comparisons support neither a uniform advantage across budgets nor a ranking of resource types by cost-effectiveness.

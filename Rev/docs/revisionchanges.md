@@ -1201,6 +1201,117 @@ Broader empirical validation would require observed passability, travel, water, 
      - Before: "Empirical"
      - After: "Broader empirical"
 
+### P05
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, Page 18, Line 373
+- Reason: Define two length denominators and distinguish the class comparison from the radius check.
+- Kila decisions: KILA-D-20261222-033
+- Mode: `replace`
+- Revises prior parts: reviewer-1/overall-comment#P01
+- Timestamp: 2026-12-22T06:45:39Z
+- Author: Kila
+- Markup SHA-256 before: `00b703ba065e65dd055f42a37c9b433ef42daa2c1d574caa4b16910b5ac5ef19`
+- Markup SHA-256 after: `8e1c45ca17a9e6e7bab9118b73681713077ff0427d3019f1ec97d0822360efad`
+- Revision IDs: `2046`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T154600923060.reviewer-1-overall-comment.P05.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+We repeat the comparison at 10 and 30 m.
+~~~~
+
+- After:
+
+~~~~text
+We repeat the comparison at 10 and 30 m. At 20 m, we also calculate the share of mapped closure length aligned only with excluded roads for each road class. For comparison, we divide the excluded length in each class by its total eligible length across the prefecture.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " At 20 m, we also calculate the share of mapped closure length aligned only with excluded roads for each road class. For comparison, we divide the excluded length in each class by its total eligible length across the prefecture."
+
+### P06
+
+- Location: Results > Post-Earthquake Fire-Service Accessibility and Reliability, Page 28, Lines 596–597
+- Reason: Explain the composition of the pooled 33.9% without replacing either the aggregate or the radius results.
+- Kila decisions: KILA-D-20261222-033
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/overall-comment#P02
+- Timestamp: 2026-12-22T06:47:17Z
+- Author: Kila
+- Markup SHA-256 before: `8e1c45ca17a9e6e7bab9118b73681713077ff0427d3019f1ec97d0822360efad`
+- Markup SHA-256 after: `d38a6df1da288093d1a3e11bb405bcdae26713258749082ac5435a27d4ce40a4`
+- Revision IDs: `992`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T154736576786.reviewer-1-overall-comment.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The share aligned only with excluded roads was 34.0% at 10 m and 32.9% at 30 m.
+~~~~
+
+- After:
+
+~~~~text
+The share aligned only with excluded roads was 34.0% at 10 m and 32.9% at 30 m. At 20 m, this share was 38.2% for the two expressway closures and 22.1% for the eight prefectural road closures. The expressways accounted for 82.4% of the 9.18 km aligned only with excluded roads. Across the prefecture, the model excluded 15.7% of eligible expressway length and 31.5% of eligible prefectural road length.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " At 20 m, this share was 38.2% for the two expressway closures and 22.1% for the eight prefectural road closures. The expressways accounted for 82.4% of the 9.18 km aligned only with excluded roads. Across the prefecture, the model excluded 15.7% of eligible expressway length and 31.5% of eligible prefectural road length."
+
+### P07
+
+- Location: Discussion > Interpretation Boundaries and Transferability, Page 39, Lines 851–853
+- Reason: Interpret the reversal without extrapolating to accuracy. Retain the following limits on road identity, missing open roads and travel times.
+- Kila decisions: KILA-D-20261222-033
+- Mode: `reedit`
+- Revises prior parts: reviewer-1/overall-comment#P03, reviewer-1/comment-2#P04
+- Timestamp: 2026-12-22T06:48:43Z
+- Author: Kila
+- Markup SHA-256 before: `d38a6df1da288093d1a3e11bb405bcdae26713258749082ac5435a27d4ce40a4`
+- Markup SHA-256 after: `b855270ab5923c62060b1697fae6e3e0ee6d93a26f7b9596faffd3ab92e9d7d6`
+- Revision IDs: `1356`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T154907095422.reviewer-1-overall-comment.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Most of the mapped closure length aligned only with roads the model retained, so the warning-zone scenario should not be used to reconstruct actual closures.
+~~~~
+
+- After:
+
+~~~~text
+Most of the mapped closure length aligned only with roads the model retained, so the warning-zone scenario should not be used to reconstruct actual closures. The share aligned only with excluded roads exceeded the network exclusion share for expressways but fell below it for prefectural roads. The pooled share gives greater weight to the two long expressway closures and does not measure network-wide accuracy.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " The share aligned only with excluded roads exceeded the network exclusion share for expressways but fell below it for prefectural roads. The pooled share gives greater weight to the two long expressway closures and does not measure network-wide accuracy."
+
 ## reviewer-3/comment-3
 
 ### P01
@@ -9751,6 +9862,80 @@ Stable fire-base rankings do not tell planners how much benefit a fixed restorat
   13. `replace`
      - Before: "states, so ranking stability cannot be used as evidence of universal decision robustness"
      - After: "failures"
+
+### P07
+
+- Location: Discussion > Comparison with Contemporary Reliability and Decision Methods, Page 35, Lines 749–751
+- Reason: Distinguish the medical transport outcome from fire-base dependence and fixed-plan retention. Preserve the existing 2026c and 2026d field.
+- Kila decisions: KILA-D-20261222-033
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T06:50:16Z
+- Author: Kila
+- Markup SHA-256 before: `b855270ab5923c62060b1697fae6e3e0ee6d93a26f7b9596faffd3ab92e9d7d6`
+- Markup SHA-256 after: `624f9b86257a8c9f73a3a761c0af8e248280b24aa71c4b03b8a694b740a0413c`
+- Revision IDs: `2047`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T155040120299.reviewer-3-comment-2.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Repeated routing estimates the probability of meeting a specified travel-time threshold, and consequence weighting identifies where access degradation matters for the chosen exposure objective (Li & Managi, 2026c, 2026d).
+~~~~
+
+- After:
+
+~~~~text
+Repeated routing estimates the probability of meeting a specified travel-time threshold, and consequence weighting identifies where access degradation matters for the chosen exposure objective (Li & Managi, 2026c, 2026d). Our earlier Kumamoto study used length-dependent road failures to assess ambulance travel from base to patient and from patient to hospital. Here, we retain the length-dependent failure mechanism but evaluate how removing each fire base changes modeled fire consequences, accounting for local spread susceptibility and exposure. We also measure how much of a fixed intervention plan’s benefit persists across road states.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " Our earlier Kumamoto study used length-dependent road failures to assess ambulance travel from base to patient and from patient to hospital. Here, we retain the length-dependent failure mechanism but evaluate how removing each fire base changes modeled fire consequences, accounting for local spread susceptibility and exposure. We also measure how much of a fixed intervention plan’s benefit persists across road states."
+
+### P08
+
+- Location: Empty paragraph after Acknowledgment, directly before the Figures section break
+- Reason: Author approved only compacting the blank line that overflowed after the phase 5 additions; preserve section break and all prior revisions.
+- Kila decisions: KILA-D-20261222-033
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T06:57:47Z
+- Author: Kila
+- Markup SHA-256 before: `624f9b86257a8c9f73a3a761c0af8e248280b24aa71c4b03b8a694b740a0413c`
+- Markup SHA-256 after: `e0dd75397ba3a29ce3a936ca23b3768ab8271a85e338a6b66698ce3f30a8caf0`
+- Revision IDs: `2048`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T155812156610.reviewer-3-comment-2.P08.docx`
+- Paragraph properties preserved: `except approved empty paragraph spacing (exact inverse verified)`
+- Run style source SHA-256: `4dc24241e26ab6183f0b6161c94260c36032c814a98259890184cf3be04ecae5`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Empty paragraph with inherited spacing
+~~~~
+
+- After:
+
+~~~~text
+Empty paragraph, 1 pt exact line height and 0 pt before/after
+~~~~
+
+- Minimal tracked fragments:
+  1. `spacing`
+     - Before: "Empty paragraph with inherited spacing"
+     - After: "Empty paragraph, 1 pt exact line height and 0 pt before/after"
 
 ## reviewer-3/comment-6
 
