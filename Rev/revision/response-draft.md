@@ -612,10 +612,12 @@ Thank you for pointing out that the original data inventory did not explain how 
 A framework diagram or flowchart should be added to Methods to show how the three research questions and contributions map to and are realized by the Methods.
 
 **Response:**
-response content
+Thank you for suggesting a clearer link between the research questions and the methods. We redesigned Figure 1 as a flowchart with one branch for each research question. The first branch shows how we assess service reliability by mapping modeled fire consequences alongside the probability of reaching each neighborhood within a 10-minute drive. The second shows how we assess fire-base criticality by removing one base at a time and measuring the increase in system loss. The third shows how we assess decision robustness by comparing interventions within each class and testing how much benefit a fixed road-repair plan retains under additional closures.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+The Methods subsection “Analytical Framework and Scenario Design” directs readers to the flowchart (Page 12, Lines 242–243). The revised figure appears under the following caption:
+
+"Figure 1. Integrated fire consequence and response-system dependence framework"
+(Page 43, Lines 3–4)
 
 ## Comment 7
 

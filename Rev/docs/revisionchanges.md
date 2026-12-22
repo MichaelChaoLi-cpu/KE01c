@@ -8926,3 +8926,41 @@ Stable fire-base rankings do not tell planners how much benefit a fixed restorat
      - Before: "states, so ranking stability cannot be used as evidence of universal decision robustness"
      - After: "failures"
 
+## reviewer-3/comment-6
+
+### P01
+
+- Location: Figures > Figure 1, inline image preceding the caption cited in Methods > Analytical Framework
+- Reason: Map each research question to its methods and contribution in the approved illustrated flowchart.
+- Kila decisions: KILA-D-20261222-012
+- Mode: `picture`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T00:07:22Z
+- Author: Kila
+- Markup SHA-256 before: `7b7e498d9ffc38afd86dcc4d31d976166499139a7dea4eb551fe3b03b5de670d`
+- Markup SHA-256 after: `d40b96d4baa0840eb2e58195bcb4c74e30107ab58a37e5000b9fc7f218d99602`
+- Revision IDs: `1720, 1721`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T090742395298.reviewer-3-comment-6.P01.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `b34960e709ce7ea73a006abb6fd05cccca2c75c2edb65a572f5ea06b040e2a8f`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Figure 1. Integrated fire consequence and response-system dependence framework
+~~~~
+
+- After:
+
+~~~~text
+/Volumes/MikesDataBackup/Research/KE01c/data/exp/figure_1_flowchart_illustrated/Figure_1_word.png
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace-image`
+     - Before: "4a99e7bd0a898196eb7f4c0568d6e4cd01668f392b9441ec4d5ffd1fc65e4904"
+     - After: "ba79ee29b4e2387d3dde92e3bf429efa9421858fccdb70be77656719dd12daa3"
