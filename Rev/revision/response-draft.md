@@ -351,10 +351,14 @@ The Conclusion now limits the staging and section-count comparison to budget lev
 This paper presents a conditional scenario framework for assessing post-earthquake firefighting reliability and fire-base criticality in Kumamoto Prefecture. Several issues need to be addressed.
 
 **Response:**
-response content
+Thank you for your careful review. We revised the Abstract and Methods to distinguish the 28 July 2026 Kumamoto earthquake from the road disruptions we simulate. We explain why we chose the 10-minute driving threshold and the nominal 3% share of failed road length, and how we generate spatially clustered failures. Table 1 reports the scale of the analysis and the number of candidate interventions. The Results also explain why we highlight the three cities with the most residents outside 10-minute driving coverage and use all five wards of Kumamoto City for comparison.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+We added a Results subsection on how much benefit fixed road-restoration plans retain under additional road closures. The 11% reported in the Abstract is the rounded minimum for the length-aware priority plan at budget level 3. The comparison with the section-count plan shows why the minimum alone can be misleading:
+
+"Across the same 300 simulated road states, median retention was 98.79% for the section-count plan and 99.00% for the length-aware plan. The length-aware plan had a higher P5 (87.10% versus 84.66%) but a lower minimum (11.16% versus 22.65%)."
+(Page 33, Lines 689–692)
+
+Figure B2 in the separate Appendix shows the full distributions, and Table B5 examines how retention varies with the number and exposed length of selected road sections. We address each of your seven comments below.
 
 ## Comment 1
 
