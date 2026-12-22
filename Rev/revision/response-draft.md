@@ -2,19 +2,18 @@
 
 # Revision Summary
 
-Thanks for the editor and reviewers' careful review. We hereby resubmit a substantially revised version of our manuscript that addresses all points raised by the editor and reviewers.
+We thank the Associate Editor and the three reviewers for asking us to clarify what the assessment adds to reliability analysis and how far the evidence supports its use in Kumamoto. We made eight main revisions.
 
-The main changes in the revised manuscript are:
+- We reorganized the Introduction and Figure 1 around three questions: Can a fire base reach a neighborhood within 10 minutes? How much does modeled loss increase if one base becomes unavailable? How much benefit does a fixed road repair plan retain if other roads fail?
+- We added Table 1 to document the 62,945 populated cells, 81 eligible fire bases, road network, and candidate actions. We explain why we chose the 10-minute threshold and the 3% nominal failed-length target, and identify the 5 km blocks and 0.70 correlation between closure scores as stress-test assumptions.
+- We compared the modeled road exclusions with ten closures mapped independently on 2 August 2026. Of the mapped closure length, 33.9% aligned only with excluded roads and 64.0% only with roads the model retained. We explain why these discrepancies limit operational interpretation.
+- We revised the facility exposure score so that cells with no matching facility record receive zero exposure and recalculated the affected results. We also tested how priorities change across three water supply scenarios. Only 59.0% of the top-decile cells for the facility objective appeared in all three scenarios (Table B2).
+- We now report both the loss from removing each fire base and its share of summed removal losses (Table 5). We show why water stress increases total modeled loss but leaves the removal losses and rankings unchanged when the water penalty is held fixed.
+- We distinguish bringing in an additional engine and crew from moving an existing unit. We tested 162 one-for-one relocations. In 74 of the 128 cases involving a donor base connected to the event road network, modeled loss fell but fewer residents remained within a 10-minute drive of a response origin (Table B3).
+- We separate each intervention’s total benefit from the additional benefit of priority selection over a baseline in the same class (Table 6). Of 19 feasible comparisons, 15 favored priority selection, three tied, and one favored the baseline. We also compared the plans in the same 300 simulated road states at budget level 3 (Table B4).
+- We added a Results subsection and expanded the Discussion to distinguish stable fire-base rankings from the robustness of a particular repair plan. At budget level 3, the length-aware priority plan retained a median of 99.00% of its event-case benefit but as little as 11.16% in the worst of the 300 states (Figure B2). Table B5 examines how retention varies with section count and total length exposed to the event across 15 distinct plans.
 
-- [Revision summary item 1: describe the major manuscript-level change.]
-- [Revision summary item 2: describe the major theoretical or conceptual change.]
-- [Revision summary item 3: describe the major methodological or robustness-check change.]
-- [Revision summary item 4: describe the major results, discussion, table, or figure change.]
-- [Revision summary item 5: describe language polishing, consistency checks, or formatting changes.]
-
-The revised manuscript also addresses the editor's and reviewers' other comments, and detailed responses to each reviewer follow.
-
-Finally, we would like to express our sincere gratitude to the editor and reviewers. We hope that these changes meet your expectations, and we look forward to receiving your decision on the improved version of our manuscript.
+The responses below explain these revisions and the remaining limitations.
 
 # Editor
 
@@ -24,10 +23,30 @@ Read your reviewers’ comments in our peer review platform.
 Before you can submit your revision, you must respond to reviews in our peer review platform.
 
 **Response:**
-response content
+Thank you for asking us to clarify what a planner can learn from this assessment beyond combining existing methods. The revised Introduction and Figure 1 explain how we distinguish the probability of timely access from dependence on a particular base and the performance of a repair plan. In particular, stable base rankings do not establish that a repair plan will keep its benefit. We test that question directly by holding the selected road sections fixed and comparing loss with and without their restoration in each simulated state. The contribution lies in showing which decisions each measure can support under incomplete observations, not in a new sampling algorithm.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+"The three outputs distinguish service reliability, fire-base criticality, and the robustness of a fixed restoration plan."
+(Page 8, Lines 160–161)
+
+In Data and Methods, we distinguish the assumptions we vary from quantities we can estimate from observations. For example, we calibrate failure intensity to reproduce a specified share of road length in expectation before applying the event exclusions. We do not infer that share from earthquake damage.
+
+"The 3% target is a study design choice, not an estimate from earthquake observations or a fragility curve."
+(Page 18, Lines 377–378)
+
+The independent closure map provides a partial check on the road exclusions, and the disagreement is substantial. Most of the mapped closure length aligned only with roads that the model retained. We report this result in the accessibility analysis. The map lacks a representative sample of open roads, and we have no paired departure and arrival records for fire engines. We therefore cannot establish network-wide accuracy or validate travel times.
+
+"Of the 27.11 km traced on the closure map, 9.18 km (33.9%) aligned only with roads excluded by the warning-zone rule and 17.35 km (64.0%) only with roads the model retained. A further 0.48 km aligned with both groups and 0.10 km with neither."
+(Page 28, Lines 580–582)
+
+We also clarify the limits of the infrastructure interactions in Equation 6 and Table 5. Removing a base changes travel times and backup coverage through rerouting. Water stress can change neighborhood priorities, but the model does not allow it to change a crew’s ability to suppress a fire. We therefore interpret criticality as dependence on a response origin for access.
+
+"The additive water term in Equation 6 is identical with and without the base and cancels when we subtract the two system losses. Only the change in the accessibility penalty contributes to the removal loss."
+(Page 22, Lines 454–456)
+
+Finally, the Results and Discussion now quantify how much the choice of sites or sections adds to the benefit of intervening. At budget level 3 in the event case, priority selection improves the reduction in system loss by 0.002590 percentage points for staging and 0.077805 percentage points for section-count restoration. The paired comparisons show why we limit our conclusions to the specified alternatives within each class. The budgets do not establish equal costs across classes.
+
+"At budget level 3, the two staging plans share two of their three sites. Staging reduces loss under both rules, but the slight advantage of the priority plan in the event case reverses in 26% of simulated states. For section-count restoration, the advantage is small in absolute terms but persists in 294 of 300 states."
+(Page 34, Lines 714–717)
 
 # Reviewer 1
 
