@@ -19,9 +19,6 @@ The responses below explain these revisions and the remaining limitations.
 
 Associate Editor: The paper addresses a topic relevant to the journal’s scope. However, the reviewers raised substantial concerns regarding the methodological contribution to conditional reliability assessment, the justification and calibration of key modelling assumptions, and the lack of independent validation of the proposed framework. Particular attention should be given to the formulation of fire-base criticality, the representation of interactions among the different infrastructure systems, and the robustness and practical significance of the reported intervention benefits. The authors should also clarify the original scientific contribution beyond the integration of existing methodologies and ensure that the conclusions are adequately supported by the numerical results. A major revision is therefore necessary. The authors are expected to thoroughly address all reviewer concerns and revise the manuscript accordingly. The revised manuscript will be sent to the same referees for re-review; a detailed point-by-point response to their comments and a version of the manuscript with highlighted changes must accompany the resubmission.
 
-Read your reviewers’ comments in our peer review platform.
-Before you can submit your revision, you must respond to reviews in our peer review platform.
-
 **Response:**
 Thank you for asking us to clarify what a planner can learn from this assessment beyond combining existing methods. The revised Introduction and Figure 1 explain how we distinguish the probability of timely access from dependence on a particular base and the performance of a repair plan. In particular, stable base rankings do not establish that a repair plan will keep its benefit. We test that question directly by holding the selected road sections fixed and comparing loss with and without their restoration in each simulated state. The contribution lies in showing which decisions each measure can support under incomplete observations, not in a new sampling algorithm.
 
@@ -68,10 +65,10 @@ Thank you for identifying these two limitations. We agree that the road scenario
 This limited agreement is why we interpret the road scenario as a stress test, not a reconstruction of actual closures. We cannot estimate accuracy across the road network or validate fire-engine travel times with the available records. The Discussion states both limitations:
 
 "Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
-(Page 39, Lines 836–839)
+(Pages 39–40, Lines 838–841)
 
 "Broader empirical validation would require observed passability, travel, water, and dispatch outcomes; physical calibration would require hazard and component-fragility information and, for suppression, hydraulic and fire-process inputs."
-(Page 40, Lines 854–857)
+(Page 40, Lines 856–859)
 
 **Water supply and fire-base criticality.** We agree that the water term cancels in Equation (6). For a given road state and exposure objective, we hold the water constraint fixed when we remove a base. It therefore adds the same amount to system loss with and without that base (Page 22, Lines 452–455). We checked this implication across both road conditions and all three exposure objectives:
 
@@ -103,7 +100,7 @@ The Methods section explains how turnout time would reduce the time available fo
 The Discussion explains why an engine committed elsewhere or competing calls can delay arrival even when a route meets the travel-time threshold:
 
 "An engine already responding to another incident may be unavailable, and simultaneous fires may compete for the same engine. Crews may then have to respond from a more distant base, or an incident may have to wait for an engine. The modeled probability measures travel-time coverage, not the probability of arrival within 10 minutes of a call or of successful suppression."
-(Page 40, Lines 841–846)
+(Page 40, Lines 843–848)
 
 ## Comment 2
 
@@ -122,9 +119,9 @@ Thank you for asking us to distinguish documented closures from modeled restrict
 (Page 17, Lines 351–354)
 
 "The closure records do not establish a prefecture-wide total. Most of the mapped closure length aligned only with roads the model retained, so the warning-zone scenario should not be used to reconstruct actual closures. Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
-(Page 39, Lines 834–839)
+(Pages 39–40, Lines 836–841)
 
-"Panel d maps the modelled chance of response within 10 minutes under additional random failures of junction-to-junction road sections."
+"Panel d maps the modeled chance of response within 10 minutes under additional random failures of junction-to-junction road sections."
 (Page 45, Lines 17–18)
 
 ## Comment 3
@@ -164,7 +161,7 @@ The reported disruptions motivate the stress test, but they do not establish a w
 We hold the event-specific road network and the ward boundary fixed. Of the cells in the top decile under normal supply, 5,275 of 6,295 for population, 5,287 of 6,295 for older-population vulnerability, and 337 of 571 for critical facilities remain in the top decile under both disruption scenarios. The Results summarize the contrast:
 
 "With event-specific road conditions held fixed, top-decile membership varies most for the critical-facility objective. The share of top-decile cells common to all three water scenarios is 59.0% for critical facilities, 83.8% for population, and 84.0% for older-population vulnerability (Appendix Table B2)."
-(Page 27, Lines 572–576)
+(Page 27, Lines 573–576)
 
 Appendix B defines partial disruption as an intermediate penalty rather than an estimate of the proportion of failed hydrants:
 
@@ -199,7 +196,7 @@ The distinction between exposure and consequence matters here. We rank facility 
 
 The population screen is unchanged. The revised Results and Figure 2 now distinguish the two screening populations.
 
-"Figure 2a shows that the 6,295 population-priority cells cluster strongly in the Kumamoto urban area, especially Minami Ward, with smaller concentrations in other built-up centers and isolated peripheral locations."
+"Figure 2a shows the 6,295 population-priority cells without a water penalty. Kumamoto City’s five wards account for 1,616 cells (25.7%). Yatsushiro City has the most cells (536), followed by Higashi Ward (443); Minami Ward has 307 (Table 4)."
 (Pages 26–27, Lines 554–557)
 
 "Of the 62,945 populated cells, 57,236 had no matched facility record and received zero facility exposure. The remaining 5,709 cells contained 9,321 records. Figure 2b highlights 571 of these cells, containing 942 records across the five facility types."
@@ -267,7 +264,7 @@ The Jaccard index uses all cells that appear in either set as its denominator. T
 The Discussion explains why this sensitivity check cannot establish that resource allocation would remain unchanged:
 
 "When we omit the firebreak component, the overall susceptibility rankings remain strongly correlated (Spearman’s rank correlation = 0.931), yet 45.1% of the cells in the original top decile leave it (Appendix Table B1). This comparison concerns susceptibility alone. It does not establish whether the same neighborhoods would receive resources."
-(Page 38, Lines 812–816)
+(Pages 38–39, Lines 814–818)
 
 ## Comment 8
 
@@ -329,7 +326,7 @@ The distinction matters because the road scenario excludes the access links of 1
 Of the 107 relocations that reduce system loss in this group, only 33 also increase the population covered within 10 minutes. The Discussion explains why the two measures can diverge:
 
 "Relocation also requires checking which neighborhoods lose coverage when a crew leaves its original base. Shorter trips or more backup options in high-consequence cells can lower system loss even if other neighborhoods lose their only response origin within a 10-minute drive. A lower score alone therefore cannot establish that a move protects more residents within the time threshold."
-(Page 39, Lines 822–826)
+(Page 39, Lines 824–828)
 
 ## Comment 10
 
@@ -545,7 +542,7 @@ The Results explain how we selected the examples and report their share of the p
 The Discussion illustrates why the distinction between counts and rates matters:
 
 "The three cities had the largest numbers of residents beyond a 10-minute drive, not the lowest coverage rates. For example, Amakusa had a higher coverage rate than Minamata, yet more than twice as many residents lived beyond the threshold in Amakusa."
-(Pages 37–38, Lines 793–796)
+(Page 38, Lines 795–798)
 
 # Reviewer 3
 
@@ -561,7 +558,7 @@ Thank you for asking us to clarify what this assessment contributes and whether 
 For example, the median rank correlation for fire bases was 0.998 across 90 comparisons. Yet the fixed length-aware priority plan at budget level 3 retained a median of 99.00% of its event-case benefit across 300 simulated road states and only 11.16% in the worst tested state. These are separate comparisons, not a test of whether rank changes predict plan performance. The Conclusion explains the implication:
 
 "Stable fire-base rankings do not tell planners how much benefit a fixed restoration plan will retain. That requires testing the same plan under additional road failures."
-(Page 41, Lines 880–882)
+(Page 41, Lines 882–884)
 
 **Size and consistency of the gains.** We compare plans within the same intervention class and budget definition. The budgets do not represent a common monetary cost, so we cannot rank different resource types by cost-effectiveness. The Abstract reports all feasible comparisons, including ties and the slight advantage of the baseline under the road-length budget at level 5:
 
@@ -576,7 +573,7 @@ Table 6 distinguishes the total reduction in modeled loss from the additional re
 **Verification and uncertainty.** We compared the modeled exclusions with ten independently documented closures. Only 33.9% of the mapped closure length aligned exclusively with roads the model excluded, while 64.0% aligned exclusively with roads it retained. This limited agreement supports treating the road scenario as a stress test rather than a reconstruction. The Discussion identifies a further limit:
 
 "We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
-(Page 39, Lines 837–839)
+(Pages 39–40, Lines 839–841)
 
 We also clarify why the base-removal measure captures access and backup coverage rather than the ability to suppress a fire during a water outage:
 
@@ -617,7 +614,7 @@ We also clarify that we specify the travel-time threshold and estimate the proba
 The Conclusion states the implication for planning:
 
 "Stable fire-base rankings do not tell planners how much benefit a fixed restoration plan will retain. That requires testing the same plan under additional road failures."
-(Page 41, Lines 880–882)
+(Page 41, Lines 882–884)
 
 ## Comment 3
 
@@ -636,7 +633,7 @@ Thank you for pointing out that our original wording conflated state inference w
 (Page 36, Lines 767–771)
 
 "Planners can use these comparisons before field reports establish which roads are passable. The simulated states do not represent posterior estimates of road conditions given those reports."
-(Page 41, Lines 866–868)
+(Page 41, Lines 868–870)
 
 ## Comment 4
 
@@ -670,8 +667,8 @@ Thank you for pointing out that the original data inventory did not explain how 
 "For spacing and continuity, we assign buildings by an interior point and search for the nearest other footprint without restricting the search to the same cell. We compute the mean separation and the fraction of buildings with a neighbor within 6 m."
 (Page 14, Lines 286–289)
 
-"We connect bases and demand cells to retained edges at their mapped access points, using the edge speed to convert connector distance to travel time. The 48 populated cells without an accepted connection remain in the analysis at the 30-minute unmet-service cap in both deterministic scenarios and count as disconnected in the stochastic reliability analysis."
-(Page 17, Lines 347–351)
+"Assumed speeds depend on road category and width. We connect bases and demand cells to retained edges at their mapped access points, using the edge speed to convert connector distance to travel time. The 48 populated cells without an accepted connection remain in the analysis at the 30-minute unmet-service cap in both deterministic scenarios and count as disconnected in the stochastic reliability analysis."
+(Page 17, Lines 346–351)
 
 "The 2012 roster contains 94 fire-service facility records. We exclude 13 headquarters records, 12 of which share a location with a retained base. All 81 retained bases (25 fire stations and 56 branches or outposts) have accepted network connections. Their inclusion does not establish operational availability in July 2026."
 (Page 21, Lines 442–445)

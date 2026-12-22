@@ -490,6 +490,46 @@ The 2012 roster contains 94 fire-service facility records. We exclude 13 headqua
      - Before: ""
      - After: " Their inclusion does not establish operational availability in July 2026."
 
+### P06
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability
+- Reason: Retained edges keep baseline speeds. Within each observed category and width class, speed does not vary with Road State.
+- Kila decisions: KILA-D-20261222-022, KILA-D-20261222-023
+- Mode: `replace`
+- Revises prior parts: reviewer-3/comment-5#P04
+- Timestamp: 2026-12-22T05:09:39Z
+- Author: Kila
+- Markup SHA-256 before: `7e8a4cdc0d9f75b26d880b2c22b51c554a1b85727e8d98f3fe56a4f29a00a01c`
+- Markup SHA-256 after: `8c10d139d115b8587cce9647c39ba5a0b23b813058ca2e3df1cadcc0f162f464`
+- Revision IDs: `2017, 2018, 2019`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T140953228439.reviewer-3-comment-5.P06.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Assumed speeds depend on road category, width, and state.
+~~~~
+
+- After:
+
+~~~~text
+Assumed speeds depend on road category and width.
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete`
+     - Before: ", width,"
+     - After: ""
+  2. `replace`
+     - Before: "state"
+     - After: "width"
+
 ## reviewer-1/comment-2
 
 ### P01
@@ -839,6 +879,43 @@ R0 normal roads; RE warning-zone edge exclusions; RF stochastic section failures
   5. `replace`
      - Before: "states"
      - After: "failures"
+
+### P07
+
+- Location: Figures > Figure 3 note, panel d
+- Reason: Keep American spelling consistent in the figure note and its quotation.
+- Kila decisions: KILA-D-20261222-022, KILA-D-20261222-023
+- Mode: `replace`
+- Revises prior parts: reviewer-1/comment-2#P05
+- Timestamp: 2026-12-22T05:10:09Z
+- Author: Kila
+- Markup SHA-256 before: `8c10d139d115b8587cce9647c39ba5a0b23b813058ca2e3df1cadcc0f162f464`
+- Markup SHA-256 after: `be769fc5a40dd3de8bb181341fc41e4b0f6123180d484555089a89c2bdbbd1c9`
+- Revision IDs: `2020, 2021`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T141023170843.reviewer-1-comment-2.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `c21d00426c037a67b0fba1fabff610e453e3a2a5424274c5287e40c65ce00d46`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Panel d maps the modelled chance of response within 10 minutes under additional random failures of junction-to-junction road sections.
+~~~~
+
+- After:
+
+~~~~text
+Panel d maps the modeled chance of response within 10 minutes under additional random failures of junction-to-junction road sections.
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "modelled"
+     - After: "modeled"
 
 ## reviewer-1/overall-comment
 
@@ -2312,6 +2389,146 @@ landscape 15840 12240 720 720
   1. `section-layout`
      - Before: "portrait 12240 15840 1440 1440"
      - After: "landscape 15840 12240 720 720"
+
+### P19
+
+- Location: Results > Conditional Fire Consequence and Vulnerable Exposure
+- Reason: The original emphasis on Minami Ward conflates two scenarios. Table 4 reports counts, not local densities. Replace the unsupported geographic ranking with independently verifiable counts.
+- Kila decisions: KILA-D-20261222-022, KILA-D-20261222-023
+- Mode: `replace`
+- Revises prior parts: reviewer-1/comment-5#P05
+- Timestamp: 2026-12-22T05:07:54Z
+- Author: Kila
+- Markup SHA-256 before: `921f4e8dfc8a1fb233b22c3653470192ccbd976ab43bfe5216ba5674d6d4c132`
+- Markup SHA-256 after: `7f08b596fc1df70166c52dd4182f55361e4d02d13c850ff2526c6efdf9d8be3d`
+- Revision IDs: `1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T140810099972.reviewer-1-comment-5.P19.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Figure 2a shows that the 6,295 population-priority cells cluster strongly in the Kumamoto urban area, especially Minami Ward, with smaller concentrations in other built-up centers and isolated peripheral locations.
+~~~~
+
+- After:
+
+~~~~text
+Figure 2a shows the 6,295 population-priority cells without a water penalty. Kumamoto City’s five wards account for 1,616 cells (25.7%). Yatsushiro City has the most cells (536), followed by Higashi Ward (443); Minami Ward has 307 (Table 4).
+~~~~
+
+- Minimal tracked fragments:
+  1. `delete`
+     - Before: " that"
+     - After: ""
+  2. `replace`
+     - Before: "cluster"
+     - After: "without"
+  3. `replace`
+     - Before: "strongly"
+     - After: "a"
+  4. `replace`
+     - Before: "in"
+     - After: "water penalty. Kumamoto City’s five wards account for 1,616 cells (25.7%). Yatsushiro City has"
+  5. `replace`
+     - Before: "Kumamoto"
+     - After: "most"
+  6. `replace`
+     - Before: "urban"
+     - After: "cells"
+  7. `replace`
+     - Before: "area"
+     - After: "(536)"
+  8. `replace`
+     - Before: "especially"
+     - After: "followed by Higashi Ward (443);"
+  9. `delete`
+     - Before: ","
+     - After: ""
+  10. `replace`
+     - Before: "with"
+     - After: "has"
+  11. `replace`
+     - Before: "smaller"
+     - After: "307"
+  12. `replace`
+     - Before: "concentrations"
+     - After: "(Table"
+  13. `replace`
+     - Before: "in other built-up centers and isolated peripheral locations"
+     - After: "4)"
+
+### P20
+
+- Location: Discussion > Geographic Mechanisms of Firefighting Capability Gaps
+- Reason: The municipal counts alone do not identify a mechanism. The combined-stress ranking uses a different cutoff and the ward-specific water assumption. Avoid attributing the full difference to water or equating the top 50 with the top decile.
+- Kila decisions: KILA-D-20261222-022, KILA-D-20261222-023
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T05:09:10Z
+- Author: Kila
+- Markup SHA-256 before: `7f08b596fc1df70166c52dd4182f55361e4d02d13c850ff2526c6efdf9d8be3d`
+- Markup SHA-256 after: `7e8a4cdc0d9f75b26d880b2c22b51c554a1b85727e8d98f3fe56a4f29a00a01c`
+- Revision IDs: `1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T140924916495.reviewer-1-comment-5.P20.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+The concentration of priority cells in Kumamoto's urban area reflects this overlap.
+~~~~
+
+- After:
+
+~~~~text
+Under combined road and water stress, 48 of the 50 highest-ranked cells lie in Minami Ward (Appendix Table A1), the only ward assigned a water penalty. This concentration should not be generalized to the population screen without that penalty (Figure 2a).
+~~~~
+
+- Minimal tracked fragments:
+  1. `replace`
+     - Before: "The"
+     - After: "Under combined road and water stress, 48 of the 50 highest-ranked cells lie in Minami Ward (Appendix Table A1), the only ward assigned a water penalty. This"
+  2. `replace`
+     - Before: "of"
+     - After: "should"
+  3. `replace`
+     - Before: "priority"
+     - After: "not"
+  4. `replace`
+     - Before: "cells"
+     - After: "be"
+  5. `replace`
+     - Before: "in"
+     - After: "generalized"
+  6. `replace`
+     - Before: "Kumamoto's"
+     - After: "to"
+  7. `replace`
+     - Before: "urban"
+     - After: "the"
+  8. `replace`
+     - Before: "area"
+     - After: "population"
+  9. `replace`
+     - Before: "reflects"
+     - After: "screen"
+  10. `replace`
+     - Before: "this"
+     - After: "without"
+  11. `replace`
+     - Before: "overlap"
+     - After: "that penalty (Figure 2a)"
 
 ## reviewer-1/comment-6
 
