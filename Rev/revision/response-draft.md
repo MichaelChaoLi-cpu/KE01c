@@ -251,10 +251,10 @@ The Methods define the two comparisons:
 "For each omitted component, we compare susceptibility scores with the equal-weight reference using Spearman’s rank correlation across all cells, assigning average ranks to ties. We measure overlap between the two sets of top-decile cells using the Jaccard index, the number of cells in both sets divided by the number in their union."
 (Pages 15–16, Lines 321–324)
 
-Appendix B in the manuscript gives the sample size and the cutoff rule:
+The separate Appendix (Section B) gives the sample size and the cutoff rule:
 
 "When we omit the firebreak component, Spearman’s rank correlation across the 62,945 populated cells is 0.931 (Table B1). Each top decile contains 6,295 cells, with no tie at either cutoff."
-(Page 61, Lines 216–218)
+(Page 2, Lines 28–30)
 
 The Jaccard index uses all cells that appear in either set as its denominator. To show how many of the original priorities remain, we also report the share retained from the reference set. The separate Appendix provides the counts:
 
