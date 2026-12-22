@@ -36,10 +36,30 @@ response content
 Using the 2026 Kumamoto earthquake as a case study, this paper assesses how road disruption affects fire-service accessibility, fire-base criticality, and the benefits of emergency interventions. Two issues require particular attention. First, the manuscript provides no independent validation of the modeled post-earthquake road conditions or fire-engine travel times. Second, the water-supply term cancels out when the loss associated with removing a fire base is calculated. This limits the model’s ability to assess interactions among the road, water-supply, and firefighting systems. I recommend major revision.
 
 **Response:**
-response content
+Thank you for identifying these two limitations. We agree that the road scenario needs an independent check and that the fire-base ranking cannot show how a water outage affects suppression. We now distinguish what we can check against observations from what follows from the model assumptions.
 
-"[Exact revised manuscript text]"
-(Page XX, Lines XX–XX)
+**Road conditions and travel times.** We compared the roads excluded by the landslide warning-zone rule with ten documented closures that we did not use to define the exclusions. The Methods describe the comparison, and the Results show that most of the mapped closure length aligned only with roads the model retained.
+
+"For an independent spatial check, we measure all ten closure lines from the 2 August map in a common projection (JGD2011, Japan Plane Rectangular CS II)."
+(Page 18, Lines 360–362)
+
+"Of the 27.11 km traced on the closure map, 9.18 km (33.9%) aligned only with roads excluded by the warning-zone rule and 17.35 km (64.0%) only with roads the model retained. A further 0.48 km aligned with both groups and 0.10 km with neither."
+(Page 28, Lines 580–582)
+
+This limited agreement is why we interpret the road scenario as a stress test, not a reconstruction of actual closures. We cannot estimate accuracy across the road network or validate fire-engine travel times with the available records. The Discussion states both limitations:
+
+"Spatial alignment cannot confirm road identity, and the snapshot lacks a representative sample of open roads. We also lack paired departure and arrival records for individual fire-engine trips and therefore cannot assess travel-time errors."
+(Page 39, Lines 838–841)
+
+"Broader empirical validation would require observed passability, travel, water, and dispatch outcomes; physical calibration would require hazard and component-fragility information and, for suppression, hydraulic and fire-process inputs."
+(Page 40, Lines 856–859)
+
+**Water supply and fire-base criticality.** We agree that the water term cancels in Equation (6). For a given road state and exposure objective, we hold the water constraint fixed when we remove a base. It therefore adds the same amount to system loss with and without that base (Page 22, Lines 453–456). We checked this implication across both road conditions and all three exposure objectives:
+
+"For both normal and event roads, the bounded water constraint increased total conditional consequence under all three exposure objectives. Removal losses and shares were unchanged to numerical precision, and all 81 bases retained their ranks within each comparison."
+(Page 31, Lines 641–644)
+
+The ranking measures how difficult it is for other bases to maintain travel-time coverage and backup access. The unchanged rankings follow from the additive formulation. They do not imply that water shortages have no effect on firefighting. As we explain in the Discussion (Page 35, Lines 748–752), assessing that interaction would require water availability to affect the service each base can provide.
 
 ## Comment 1
 
