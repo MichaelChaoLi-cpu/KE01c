@@ -530,6 +530,80 @@ Assumed speeds depend on road category and width.
      - Before: "state"
      - After: "width"
 
+### P07
+
+- Location: Data and Methods > Conditional Fire Susceptibility and Exposure, after Equation (2), firebreak sentence
+- Reason: Identify the full widths used to estimate the road contribution to firebreak area, including the fallback. Approved boundary addition only, retaining reviewer-3/comment-5#P03.
+- Kila decisions: KILA-D-20261222-031
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T06:20:55Z
+- Author: Kila
+- Markup SHA-256 before: `2b52a7bf61d4fcac98b31212f80eccad9d8866863ed509b1ecaa3098f9e7c9f2`
+- Markup SHA-256 after: `260dcb3d37ce361fdd04aa274dd098adaad8e77f56cbda50633ebf4383d39469`
+- Revision IDs: `2041`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T152129782281.reviewer-3-comment-5.P07.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+We estimate firebreak area from mapped open land and road lengths multiplied by assumed widths within each cell, capping the combined share at one.
+~~~~
+
+- After:
+
+~~~~text
+We estimate firebreak area from mapped open land and road lengths multiplied by assumed widths within each cell, capping the combined share at one. For the five road width classes (<3, 3 to <5.5, 5.5 to <13, 13 to <19.5, and ≥19.5 m), we use representative widths of 2, 4.25, 9.25, 16.25, and 22 m, respectively. We use 4 m for roads of unknown width.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " For the five road width classes (<3, 3 to <5.5, 5.5 to <13, 13 to <19.5, and ≥19.5 m), we use representative widths of 2, 4.25, 9.25, 16.25, and 22 m, respectively. We use 4 m for roads of unknown width."
+
+### P08
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, first paragraph after Equation (4), speed sentence
+- Reason: Report the baseline assignments for all observed combinations. The event mask changes availability, not speed. Approved boundary addition only, retaining reviewer-3/comment-5#P04, reviewer-3/comment-5#P06.
+- Kila decisions: KILA-D-20261222-031
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T06:22:52Z
+- Author: Kila
+- Markup SHA-256 before: `260dcb3d37ce361fdd04aa274dd098adaad8e77f56cbda50633ebf4383d39469`
+- Markup SHA-256 after: `0d9538a2832ddfd19773a894dfb6d3dd78cbcf4241fd4d52f6a1f0f7aeb8bb58`
+- Revision IDs: `2042`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T152306911348.reviewer-3-comment-5.P08.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Assumed speeds depend on road category and width.
+~~~~
+
+- After:
+
+~~~~text
+Assumed speeds depend on road category and width. We use 20 km/h below 3 m and 30 km/h from 3 to under 5.5 m, except that roads classified as “Other” use 20 km/h at all widths. At widths of 5.5 m or more, we use 30 km/h for municipal roads, 40 km/h for prefectural roads, and 50 km/h for national highways. For expressways in the three widest classes, speeds increase with width from 50 to 60 to 80 km/h. The two municipal edges of unknown width use 20 km/h.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We use 20 km/h below 3 m and 30 km/h from 3 to under 5.5 m, except that roads classified as “Other” use 20 km/h at all widths. At widths of 5.5 m or more, we use 30 km/h for municipal roads, 40 km/h for prefectural roads, and 50 km/h for national highways. For expressways in the three widest classes, speeds increase with width from 50 to 60 to 80 km/h. The two municipal edges of unknown width use 20 km/h."
+
 ## reviewer-1/comment-2
 
 ### P01
@@ -4807,6 +4881,117 @@ Note: Positive values favor the priority plan. Event uses unrounded reductions o
   1. `insert`
      - Before: ""
      - After: "Appendix Table B4. Additional reduction in system loss from priority plans relative to simple baselines\nAction | Budget | Event (pp) | P5 (pp) | Median (pp) | P95 (pp) | Higher | Equal | Lower\nStaging | 1 | 0.02918 | 0.01392 | 0.02773 | 0.03457 | 293 | 0 | 7\nStaging | 3 | 0.00259 | −0.01148 | 0.00259 | 0.02868 | 222 | 0 | 78\nStaging | 4 | 0.05258 | 0.03360 | 0.05197 | 0.06505 | 295 | 0 | 5\nWater support | 2 | 0.05055 | 0.05005 | 0.05039 | 0.05050 | 300 | 0 | 0\nWater support | 3 | 0.04763 | 0.04715 | 0.04748 | 0.04758 | 300 | 0 | 0\nWater support | 4 | 0.03861 | 0.03822 | 0.03848 | 0.03856 | 300 | 0 | 0\nWater support | 5 | 0.04687 | 0.04640 | 0.04671 | 0.04682 | 300 | 0 | 0\nRoads: count | 1 | 0.06599 | 0.06106 | 0.06553 | 0.07700 | 293 | 0 | 7\nRoads: count | 2 | 0.07340 | 0.06793 | 0.07271 | 0.07425 | 293 | 1 | 6\nRoads: count | 3 | 0.07781 | 0.06626 | 0.07690 | 0.08161 | 294 | 0 | 6\nRoads: count | 4 | 0.08280 | 0.07137 | 0.08203 | 0.08498 | 300 | 0 | 0\nRoads: count | 5 | 0.08589 | 0.07402 | 0.08499 | 0.08707 | 300 | 0 | 0\nRoads: length | 2 | 0.07716 | 0.07215 | 0.07655 | 0.07868 | 293 | 0 | 7\nRoads: length | 3 | 0.00940 | 0.00332 | 0.00937 | 0.01172 | 290 | 1 | 9\nRoads: length | 4 | 0.01176 | 0.00567 | 0.01172 | 0.01404 | 296 | 0 | 4\nRoads: length | 5 | −0.00002 | −0.00009 | −0.00002 | 0.00235 | 122 | 0 | 178\nNote: Positive values favor the priority plan. Event uses unrounded reductions on the event road network. P5, median and P95 are the 5th, 50th and 95th percentiles of paired differences in percentage points (pp). Higher, Equal and Lower count states in which the priority plan provides more, the same or less benefit than the baseline (300 states per row). We count differences within 10⁻⁹ pp of zero as ties before rounding. Roads: count uses the number of sections; Roads: length uses normalized event-exposed length. Both rules select the same sites for staging at levels 2 and 5 and the same water-support area at level 1. No section fits the length budget at level 1. These four comparisons have zero differences in all 300 states."
+
+### P10
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, before Equation (4), threshold sentence
+- Reason: Distinguish the cap on the time component from the 10-minute threshold used to count backup bases.
+- Kila decisions: KILA-D-20261222-031
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T06:23:32Z
+- Author: Kila
+- Markup SHA-256 before: `0d9538a2832ddfd19773a894dfb6d3dd78cbcf4241fd4d52f6a1f0f7aeb8bb58`
+- Markup SHA-256 after: `154773eb30a2b7de4e01a838001142a273c3ebbf7bdc6eb5695839fc901558c8`
+- Revision IDs: `2043`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T152417833430.reviewer-3-comment-7.P10.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Equation 4 defines these measures; the main backup threshold is 10 minutes.
+~~~~
+
+- After:
+
+~~~~text
+Equation 4 defines these measures; the main backup threshold is 10 minutes. We give capped travel time and inverse redundancy a weight of 0.5 each. We cap travel time at 30 minutes, so unreachable cells and trips of 30 minutes or more receive the same maximum time penalty.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We give capped travel time and inverse redundancy a weight of 0.5 each. We cap travel time at 30 minutes, so unreachable cells and trips of 30 minutes or more receive the same maximum time penalty."
+
+### P11
+
+- Location: Data and Methods > Fire-Service Accessibility and Road-Section Reliability, end of first paragraph after Equation (5), before clustering
+- Reason: Define the exposure indicator, the point of application and the calibration denominator. Preserve the adjacent clustering description.
+- Kila decisions: KILA-D-20261222-031
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T06:24:54Z
+- Author: Kila
+- Markup SHA-256 before: `154773eb30a2b7de4e01a838001142a273c3ebbf7bdc6eb5695839fc901558c8`
+- Markup SHA-256 after: `e299f754dc177474cf725cdc81ea2fa96c07531e7dbda3b52f51a09da4aa9af9`
+- Revision IDs: `2044`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T152528040953.reviewer-3-comment-7.P11.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Simulated states are retained as declared stress conditions and are never reclassified as observations of actual road failure.
+~~~~
+
+- After:
+
+~~~~text
+Simulated states are retained as declared stress conditions and are never reclassified as observations of actual road failure. In the hazard-weighted scenario, we multiply the failure intensity in Equation (5) by 2.5 for sections with positive length inside the event mask and by 1 for all other sections. At each severity, we recalibrate the common intensity to preserve the target expected fraction of failed road length before applying the mask. The multiplier is a stress-test assumption, not a probability ratio.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " In the hazard-weighted scenario, we multiply the failure intensity in Equation (5) by 2.5 for sections with positive length inside the event mask and by 1 for all other sections. At each severity, we recalibrate the common intensity to preserve the target expected fraction of failed road length before applying the mask. The multiplier is a stress-test assumption, not a probability ratio."
+
+### P12
+
+- Location: Data and Methods > Intervention Evaluation, paragraph beginning “The candidate action classes”, water-support sentence
+- Reason: Specify the common candidate pool, screening radius, full removal of the modeled penalty and treatment of overlap. This does not restore actual water pressure.
+- Kila decisions: KILA-D-20261222-031
+- Mode: `replace`
+- Revises prior parts: none
+- Timestamp: 2026-12-22T06:26:13Z
+- Author: Kila
+- Markup SHA-256 before: `e299f754dc177474cf725cdc81ea2fa96c07531e7dbda3b52f51a09da4aa9af9`
+- Markup SHA-256 after: `00b703ba065e65dd055f42a37c9b433ef42daa2c1d574caa4b16910b5ac5ef19`
+- Revision IDs: `2045`
+- Backup: `Rev/revision/.kila-backups/KE01c.rev.markup.20261222T152629573843.reviewer-3-comment-7.P12.docx`
+- Paragraph properties preserved: `true`
+- Run style source SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Formula verification: not applicable
+- Endnote hyperlinks preserved: `true`
+- Endnote hyperlink count: `0`
+- Endnote hyperlink XML SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+- Endnote relationships SHA-256: `absent`
+- Before:
+
+~~~~text
+Water-support actions reduce the bounded water penalty in selected high-consequence areas rather than asserting restored network pressure.
+~~~~
+
+- After:
+
+~~~~text
+Water-support actions reduce the bounded water penalty in selected high-consequence areas rather than asserting restored network pressure. We rank cells in Minami Ward by decreasing combined-stress consequence and retain 25 candidate centers at least 1.2 km apart. For cells with centroids in the ward and within 1 km of a selected center, we reduce the water penalty from 1 to 0. We count cells in overlapping areas only once.
+~~~~
+
+- Minimal tracked fragments:
+  1. `insert`
+     - Before: ""
+     - After: " We rank cells in Minami Ward by decreasing combined-stress consequence and retain 25 candidate centers at least 1.2 km apart. For cells with centroids in the ward and within 1 km of a selected center, we reduce the water penalty from 1 to 0. We count cells in overlapping areas only once."
 
 ## reviewer-2/comment-6
 
