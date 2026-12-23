@@ -23,7 +23,7 @@ Associate Editor: The paper addresses a topic relevant to the journal’s scope.
 Thank you for asking us to clarify what a planner can learn from this assessment beyond combining existing methods. The revised Introduction and Figure 1 explain how we distinguish the probability of timely access from dependence on a particular base and the performance of a repair plan. In particular, stable base rankings do not establish that a repair plan will keep its benefit. We test that question directly by holding the selected road sections fixed and comparing loss with and without their restoration in each simulated state. The Discussion now contrasts these questions with our earlier Kumamoto study of ambulance dispatch and transport to hospital (Li & Managi, 2026c). The contribution lies in showing which decisions each measure can support under incomplete observations, not in a new sampling algorithm.
 
 "The three outputs distinguish service reliability, fire-base criticality, and the robustness of a fixed restoration plan."
-(Page 8, Lines 162–163)
+(Page 8, Lines 163–164)
 
 In Data and Methods, we distinguish the assumptions we vary from quantities we can estimate from observations. For example, we calibrate failure intensity to reproduce a specified share of road length in expectation before applying the event exclusions. We do not infer that share from earthquake damage.
 
@@ -110,7 +110,7 @@ Lines 289–295 describe road closures and speed reductions based on road class,
 Thank you for asking us to distinguish documented closures from modeled restrictions. In Data and Methods, we now distinguish the ten documented closures we could identify in Kumamoto Prefecture at 14:00 Japan Standard Time on 2 August 2026 (approximately 27.0 km) from the 7,896.84 km excluded by the landslide warning-zone rule in our early-response stress test. For the spatial comparison, we measure all ten lines on the same map (27.11 km), whereas the approximate total of 27.0 km uses reported lengths where available. Only 33.9% of the mapped length aligned exclusively with excluded roads. We now report this share separately for expressways (38.2%) and prefectural roads (22.1%). We also correct the earlier description of speed reductions: retained roads keep their baseline speeds. Figure 3 and Table 2 distinguish this rule from additional random road-section failures.
 
 "The road scenario is a conservative stress test for the early response to the 28 July 2026 earthquake, not a reconstruction of conditions on a particular day."
-(Page 10, Lines 198–200)
+(Page 10, Lines 199–201)
 
 "We count each mapped closure in Kumamoto Prefecture once and exclude reopened roads and sections open to emergency vehicles. The reported lengths of eight prefectural road sections sum to 7.20 km. For two expressway sections without reported lengths, we sum geodesic distances between successive map vertices on the WGS84 ellipsoid (19.79 km in total). The ten documented closures thus cover approximately 27.0 km in this snapshot."
 (Page 13, Lines 262–267)
@@ -386,8 +386,8 @@ Thank you for raising this question. The earthquake was an actual event that occ
 "We assess conditional service reliability and fire-base criticality in Kumamoto Prefecture, Japan, under road disruption scenarios following the 28 July 2026 Kumamoto earthquake."
 (Page 1, Lines 9–11)
 
-"The 2026 Kumamoto earthquake sequence began with a magnitude 7.1 earthquake at 16:27 Japan Standard Time on 28 July 2026 (Fukuoka District Meteorological, 2026)."
-(Page 9, Lines 192–193)
+"The 2026 Kumamoto earthquake sequence began with a magnitude 7.1 earthquake at 16:27 Japan Standard Time on 28 July 2026 (Fukuoka District Meteorological Observatory, 2026)."
+(Pages 9–10, Lines 193–195)
 
 ## Comment 2
 
@@ -599,7 +599,7 @@ The Abstract summarizes the three outputs:
 The Introduction explains what we hold fixed and what we compare:
 
 "The three outputs distinguish service reliability, fire-base criticality, and the robustness of a fixed restoration plan. First, for each populated cell, we estimate the probability that at least one eligible fire base can reach it within 10 minutes under the assumed road failures. We interpret this probability alongside conditional fire consequence because even a neighborhood with reliable access can face severe consequences if a fire occurs. Second, we hold the road state and exposure objective fixed, remove one fire base at a time, and reroute from the remaining bases. The resulting increase in system loss measures dependence on the removed base. Third, we compare interventions against within-class baselines and then test fixed road-restoration plans without re-optimization. In each road state, we compare system loss with and without restoration of the same road sections and express the reduction as a share of the plan’s event-case benefit."
-(Pages 8–9, Lines 162–172)
+(Pages 8–9, Lines 163–173)
 
 The Discussion distinguishes the two sets of comparisons and limits the inference we draw from them:
 
@@ -646,10 +646,10 @@ Thank you for asking us to define these terms. The revised Introduction distingu
 (Page 4, Lines 64–68)
 
 "We define fire-base criticality as the increase in system loss after removing one base and rerouting from the remaining bases. For a fixed road state and exposure objective, this increase is deterministic. We divide it by the sum of the losses from all single-base removals to obtain the base's share."
-(Page 7, Lines 127–130)
+(Page 7, Lines 128–131)
 
 "A within-class baseline is a simple rule that selects actions from the same candidate pool as the consequence-based rule, subject to the same budget limit. We measure the benefit of both selections relative to the same pre-intervention loss."
-(Pages 7–8, Lines 146–149)
+(Pages 7–8, Lines 147–150)
 
 ## Comment 5
 
